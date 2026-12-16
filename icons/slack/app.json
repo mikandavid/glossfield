@@ -1,0 +1,6 @@
+{
+  "name": "Slack",
+  "bundleIDs": [
+    "com.tinyspeck.slackmacgap"
+  ]
+}

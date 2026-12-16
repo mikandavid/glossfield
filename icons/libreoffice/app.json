@@ -1,0 +1,6 @@
+{
+  "name": "LibreOffice",
+  "bundleIDs": [
+    "org.libreoffice.script"
+  ]
+}

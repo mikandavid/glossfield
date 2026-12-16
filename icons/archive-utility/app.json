@@ -1,0 +1,6 @@
+{
+  "name": "Archive Utility",
+  "bundleIDs": [
+    "com.apple.archiveutility"
+  ]
+}

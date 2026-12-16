@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft Edge",
+  "bundleIDs": [
+    "com.microsoft.edgemac"
+  ]
+}

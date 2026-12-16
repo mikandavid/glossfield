@@ -1,0 +1,6 @@
+{
+  "name": "Podcasts",
+  "bundleIDs": [
+    "com.apple.podcasts"
+  ]
+}

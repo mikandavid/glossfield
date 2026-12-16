@@ -1,0 +1,6 @@
+{
+  "name": "Docker",
+  "bundleIDs": [
+    "com.docker.docker"
+  ]
+}

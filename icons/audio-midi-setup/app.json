@@ -1,0 +1,6 @@
+{
+  "name": "Audio MIDI Setup",
+  "bundleIDs": [
+    "com.apple.audio.AudioMIDISetup"
+  ]
+}

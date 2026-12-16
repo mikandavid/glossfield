@@ -1,0 +1,6 @@
+{
+  "name": "Mission Control",
+  "bundleIDs": [
+    "com.apple.exposelauncher"
+  ]
+}

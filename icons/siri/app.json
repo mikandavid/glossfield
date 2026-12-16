@@ -1,0 +1,6 @@
+{
+  "name": "Siri",
+  "bundleIDs": [
+    "com.apple.siri.launcher"
+  ]
+}

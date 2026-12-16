@@ -1,0 +1,6 @@
+{
+  "name": "Disk Utility",
+  "bundleIDs": [
+    "com.apple.DiskUtility"
+  ]
+}

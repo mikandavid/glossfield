@@ -1,0 +1,198 @@
+#!/usr/bin/python3 -I
+"""Build and manage a per-user Glossfield desktop. Never run this with sudo."""
+
+import argparse
+import json
+import os
+import platform
+import shutil
+import subprocess as sp
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
+import build
+import session as job
+from session import APP, DATA, EXE, PLIST, atomic
+
+import icons
+
+
+def doctor():
+    print(f"Glossfield {build.VERSION} • macOS {platform.mac_ver()[0]} • {platform.machine()}")
+    print("Dock:", {k: v for k, v in job.dock().items() if k in job.PREFS})
+    print("LaunchAgent:", "loaded" if job.loaded() else "not loaded")
+    print("Artwork:", len(icons.index(icons.PUBLIC)["names"]), "apps")
+    if EXE.exists():
+        build.verify(APP)
+        build.run(EXE, "--check")
+    else:
+        print("Not installed. Run ./glossfield install")
+
+
+def check_running():
+    time.sleep(1.5)
+    status = sp.check_output(["/bin/launchctl", "print", job.GUI + "/" + job.LABEL], text=True)
+    if "state = running" not in status:
+        raise ValueError(f"Glossfield did not start. See {DATA}/Glossfield.log")
+    print("Glossfield running. Click the glass orb or right-click the bar.")
+
+
+def restart():
+    if not PLIST.exists() or not EXE.exists():
+        raise ValueError("Run ./glossfield install first.")
+    build.verify(APP)
+    job.stop()
+    job.start()
+    check_running()
+
+
+def identity(args):
+    saved = DATA / "identity"
+    value = args.identity or (saved.read_text() if saved.exists() else "-")
+    if not value or value.startswith("--"):
+        raise ValueError("Choose a codesign certificate name or fingerprint.")
+    return value
+
+
+def install(args):
+    signer = identity(args)
+    first = not job.SNAPSHOT.exists()
+    if args.dry_run:
+        doctor()
+        print("Would install:", APP, "\nLogin:", PLIST, "\nDock:", job.PREFS)
+        print("Wallpaper:", args.wallpaper or ("Meadow" if first else "keep"))
+        return
+    candidate = build.build(signer)
+    APP.parent.mkdir(parents=True, exist_ok=True)
+    DATA.mkdir(parents=True, exist_ok=True)
+    running = job.loaded()
+    previous_job = PLIST.read_bytes() if PLIST.exists() else None
+    with tempfile.TemporaryDirectory(dir=APP.parent) as temp:
+        stage, backup = Path(temp) / "Glossfield.app", Path(temp) / "old.app"
+        if candidate != APP:
+            shutil.copytree(candidate, stage)
+            build.verify(stage)
+        icons.sync()
+        job.stop()
+        swapped = False
+        try:
+            if candidate != APP:
+                if APP.exists():
+                    APP.rename(backup)
+                stage.rename(APP)
+                swapped = True
+            if first:
+                job.configure()
+            job.start()
+            check_running()
+            atomic(DATA / "identity", signer.encode())
+        except BaseException:
+            print("Installation failed. Restoring previous session.", file=sys.stderr)
+            job.stop()
+            if swapped:
+                APP.rename(stage)
+            if backup.exists():
+                backup.rename(APP)
+            if first:
+                job.configure(restore=True)
+            if previous_job:
+                atomic(PLIST, previous_job)
+                if running:
+                    job.start()
+            else:
+                PLIST.unlink(missing_ok=True)
+            raise
+    wallpaper = args.wallpaper or ("Meadow" if first else "keep")
+    if wallpaper != "keep" and sp.run([EXE, "--wallpaper", wallpaper], check=False).returncode:
+        print("Installed without changing the wallpaper. Choose one from the bar on your desktop.")
+    if signer == "-":
+        print(
+            "Ad-hoc build. macOS may renew Downloads consent on binary updates, not icon-only changes."
+        )
+    print("Undo: ./glossfield uninstall")
+
+
+def uninstall():
+    job.stop()
+    job.restore_session()
+    if APP.exists():
+        if not EXE.exists() or not (APP / "Contents/Resources/build-id").is_file():
+            raise ValueError(f"Unexpected bundle: {APP}. Leaving it in place.")
+        build.run(EXE, "--restore-picture")
+        shutil.rmtree(APP)
+    print("Removed login job and app. Retained your local art and settings in", DATA)
+
+
+def weather(values):
+    config = DATA / "weather.json"
+    if values == ["off"]:
+        config.unlink(missing_ok=True)
+    elif len(values) == 3:
+        name, lat, lon = values[0], float(values[1]), float(values[2])
+        if not name.strip() or not -90 <= lat <= 90 or not -180 <= lon <= 180:
+            raise ValueError("Invalid city or coordinates")
+        place = {"name": name, "latitude": round(lat, 2), "longitude": round(lon, 2)}
+        atomic(config, json.dumps(place).encode())
+    else:
+        raise ValueError('Usage: ./glossfield weather "City" LATITUDE LONGITUDE | off')
+    (DATA / "forecast.json").unlink(missing_ok=True)
+    if PLIST.exists():
+        restart()
+
+
+def main(argv):
+    if sys.platform != "darwin" or os.getuid() == 0:
+        raise ValueError("Run on macOS as your desktop user. Do not use sudo.")
+    if tuple(map(int, platform.mac_ver()[0].split(".")[:2])) < (14, 2):
+        raise ValueError("Glossfield needs macOS 14.2 or newer.")
+    if argv[:1] == ["icons"]:
+        return icons.cli(argv[1:])
+    if argv[:1] == ["classic"]:
+        import classic
+
+        return classic.cli(argv[1:])
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest="command", required=True)
+    setup = sub.add_parser(
+        "install", help="Install or update the bar, login job, wallpapers and widgets"
+    )
+    setup.add_argument("--dry-run", action="store_true", help="Show the plan; change nothing")
+    setup.add_argument("--wallpaper", choices=["Meadow", "Afterglow", "Moonrise", "keep"])
+    compile_app = sub.add_parser("build", help="Build the app only, without installing")
+    for cmd in (setup, compile_app):
+        cmd.add_argument("--identity", help="Existing macOS signing identity or - for ad hoc")
+    sub.add_parser("doctor", help="Check the session without changing it")
+    sub.add_parser("icons", help="Local icon workshop (see icons --help)")
+    sub.add_parser("classic", help="Optional Microsoft artwork (not open source)")
+    sub.add_parser(
+        "weather", help="Optional forecast: City Latitude Longitude, or off"
+    ).add_argument("values", nargs="+")
+    sub.add_parser("restart", help="Reload installed icons and settings")
+    sub.add_parser(
+        "uninstall", help="Restore unchanged preferences and remove the app and login job"
+    )
+    args = parser.parse_args(argv)
+    job.assert_owned()
+    if args.command == "install":
+        install(args)
+    elif args.command == "build":
+        print(build.build(identity(args)))
+    elif args.command == "doctor":
+        doctor()
+    elif args.command == "uninstall":
+        uninstall()
+    elif args.command == "weather":
+        weather(args.values)
+    elif args.command == "restart":
+        restart()
+
+
+if __name__ == "__main__":
+    os.umask(0o077)
+    try:
+        main(sys.argv[1:])
+    except (OSError, ValueError, sp.CalledProcessError) as error:
+        sys.exit(f"Glossfield: {error}")

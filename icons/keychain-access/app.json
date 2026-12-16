@@ -1,0 +1,6 @@
+{
+  "name": "Keychain Access",
+  "bundleIDs": [
+    "com.apple.keychainaccess"
+  ]
+}

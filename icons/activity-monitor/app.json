@@ -1,0 +1,6 @@
+{
+  "name": "Activity Monitor",
+  "bundleIDs": [
+    "com.apple.ActivityMonitor"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Wispr Flow",
+  "bundleIDs": [
+    "com.electron.wispr-flow"
+  ]
+}

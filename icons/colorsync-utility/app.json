@@ -1,0 +1,6 @@
+{
+  "name": "ColorSync Utility",
+  "bundleIDs": [
+    "com.apple.ColorSyncUtility"
+  ]
+}

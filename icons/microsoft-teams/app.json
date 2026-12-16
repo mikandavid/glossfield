@@ -1,0 +1,6 @@
+{
+  "name": "Microsoft Teams",
+  "bundleIDs": [
+    "com.microsoft.teams2"
+  ]
+}

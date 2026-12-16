@@ -1,0 +1,6 @@
+{
+  "name": "VLC",
+  "bundleIDs": [
+    "org.videolan.vlc"
+  ]
+}

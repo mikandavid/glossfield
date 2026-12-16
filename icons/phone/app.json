@@ -1,0 +1,6 @@
+{
+  "name": "Phone",
+  "bundleIDs": [
+    "com.apple.mobilephone"
+  ]
+}

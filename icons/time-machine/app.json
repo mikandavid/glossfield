@@ -1,0 +1,6 @@
+{
+  "name": "Time Machine",
+  "bundleIDs": [
+    "com.apple.backup.launcher"
+  ]
+}

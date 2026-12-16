@@ -1,0 +1,6 @@
+{
+  "name": "Clock",
+  "bundleIDs": [
+    "com.apple.clock"
+  ]
+}

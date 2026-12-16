@@ -1,0 +1,6 @@
+{
+  "name": "Raspberry Pi Imager",
+  "bundleIDs": [
+    "com.raspberrypi.rpi-imager"
+  ]
+}

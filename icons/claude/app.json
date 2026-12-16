@@ -1,0 +1,6 @@
+{
+  "name": "Claude",
+  "bundleIDs": [
+    "com.anthropic.claudefordesktop"
+  ]
+}

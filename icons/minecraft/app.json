@@ -1,0 +1,6 @@
+{
+  "name": "Minecraft",
+  "bundleIDs": [
+    "com.mojang.minecraftlauncher"
+  ]
+}

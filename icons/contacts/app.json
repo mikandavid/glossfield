@@ -1,0 +1,6 @@
+{
+  "name": "Contacts",
+  "bundleIDs": [
+    "com.apple.AddressBook"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Citrix Workspace",
+  "bundleIDs": [
+    "com.citrix.receiver.nomas"
+  ]
+}

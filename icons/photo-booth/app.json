@@ -1,0 +1,6 @@
+{
+  "name": "Photo Booth",
+  "bundleIDs": [
+    "com.apple.PhotoBooth"
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {"kind":"oval","points":[11,9,106,108],"fill":["172752","2169BC","7BD8FF"],"stroke":"0E3052","width":3,"shadow":2.8},
+  {"kind":"oval","points":[14,12,100,102],"stroke":"BBEEFF","width":1.8},
+  {"kind":"oval","points":[23,20,82,84],"fill":["24A2F0","0453A6","021D50"],"stroke":"002454","width":2},
+  {"kind":"poly","points":[72,116,29,53,55,53,46,16,96,76,68,76],"fill":["EE7610","FFBE13","FFFF65","FFFECC"],"stroke":"713409","width":2,"shadow":3},
+  {"kind":"line","points":[69,109,34,56,59,56],"stroke":"FFFFD9","width":2},
+  {"kind":"oval","points":[22,73,81,39],"fill":["DBFAFF","FFFFFF"],"opacity":0.26},
+  {"kind":"oval","points":[31,94,31,9],"fill":["FFFFFF"],"opacity":0.65}
+]

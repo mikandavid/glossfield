@@ -1,0 +1,6 @@
+{
+  "name": "Visual Studio Code",
+  "bundleIDs": [
+    "com.microsoft.VSCode"
+  ]
+}

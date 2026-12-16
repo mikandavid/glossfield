@@ -1,0 +1,6 @@
+{
+  "name": "iPhone Mirroring",
+  "bundleIDs": [
+    "com.apple.ScreenContinuity"
+  ]
+}

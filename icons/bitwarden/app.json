@@ -1,0 +1,6 @@
+{
+  "name": "Bitwarden",
+  "bundleIDs": [
+    "com.bitwarden.desktop"
+  ]
+}

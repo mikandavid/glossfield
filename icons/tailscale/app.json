@@ -1,0 +1,6 @@
+{
+  "name": "Tailscale",
+  "bundleIDs": [
+    "io.tailscale.ipn.macsys"
+  ]
+}

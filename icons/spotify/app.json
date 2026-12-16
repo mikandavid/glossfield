@@ -1,0 +1,6 @@
+{
+  "name": "Spotify",
+  "bundleIDs": [
+    "com.spotify.client"
+  ]
+}

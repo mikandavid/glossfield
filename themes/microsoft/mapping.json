@@ -1,0 +1,1132 @@
+{
+  "shell": {
+    "orb": "orb",
+    "explorer": "W7-368",
+    "full": "W7-370",
+    "empty": "W7-371",
+    "computer": "W7-373",
+    "user": "W7-437",
+    "shortcut": "W7-231",
+    "documents": "W7-434",
+    "downloads": "W7-440",
+    "settings": "XP-Services"
+  },
+  "apps": {
+    "About This Mac": {
+      "bundleID": "com.apple.AboutThisMacLauncher",
+      "icons": [
+        "W7-261",
+        "XP-MyComputer",
+        "W7-428"
+      ]
+    },
+    "Activity Monitor": {
+      "bundleID": "com.apple.ActivityMonitor",
+      "icons": [
+        "W7-222",
+        "XP-TaskManager",
+        "XP-PerformanceMonitor",
+        "W7-124"
+      ]
+    },
+    "Adobe Creative Cloud Diagnostics": {
+      "bundleID": "com.adobe.cc.Adobe-Creative-Cloud-Diagnostics",
+      "icons": [
+        "XP-PerformanceMonitor",
+        "W7-222",
+        "W7-379"
+      ]
+    },
+    "Affinity": {
+      "bundleID": "com.canva.affinity",
+      "icons": [
+        "W7-50",
+        "W7-223",
+        "XP-Paint"
+      ],
+      "useByDefault": false
+    },
+    "AirPort Utility": {
+      "bundleID": "com.apple.airport.airportutility",
+      "icons": [
+        "W7-344",
+        "XP-WirelessNetworkConnection",
+        "W7-377"
+      ]
+    },
+    "AltTab": {
+      "bundleID": "com.lwouis.alt-tab-macos",
+      "icons": [
+        "W7-277",
+        "W7-366",
+        "W7-333",
+        "W7-517"
+      ]
+    },
+    "Amphetamine": {
+      "bundleID": "com.if.Amphetamine",
+      "icons": [
+        "XP-PowerOptions",
+        "W7-44",
+        "W7-14"
+      ],
+      "useByDefault": false
+    },
+    "App Store": {
+      "bundleID": "com.apple.AppStore",
+      "icons": [
+        "W7-367",
+        "W7-429",
+        "XP-WindowsUpdate",
+        "W7-230"
+      ]
+    },
+    "Apps": {
+      "bundleID": "com.apple.apps.launcher",
+      "icons": [
+        "XP-StartMenuPrograms",
+        "W7-429",
+        "W7-368"
+      ]
+    },
+    "Archive Utility": {
+      "bundleID": "com.apple.archiveutility",
+      "icons": [
+        "XP-Zipfolder",
+        "W7-453",
+        "XP-CAB",
+        "XP-MyDocuments"
+      ]
+    },
+    "Audacity": {
+      "bundleID": "org.audacityteam.audacity",
+      "icons": [
+        "W7-320",
+        "XP-GenericAudio"
+      ]
+    },
+    "Audio MIDI Setup": {
+      "bundleID": "com.apple.audio.AudioMIDISetup",
+      "icons": [
+        "XP-Volume",
+        "XP-GenericAudio",
+        "W7-320"
+      ],
+      "useByDefault": false
+    },
+    "Automator": {
+      "bundleID": "com.apple.Automator",
+      "icons": [
+        "W7-106",
+        "XP-ComputerManagement",
+        "XP-ComponentServices"
+      ],
+      "useByDefault": false
+    },
+    "BambuStudio": {
+      "bundleID": "com.bambulab.bambu-studio",
+      "icons": [
+        "W7-117",
+        "XP-PrintersandFaxes",
+        "W7-376"
+      ],
+      "useByDefault": false
+    },
+    "Blender": {
+      "bundleID": "org.blenderfoundation.blender",
+      "icons": [
+        "W7-191",
+        "W7-235"
+      ]
+    },
+    "Bluetooth File Exchange": {
+      "bundleID": "com.apple.BluetoothFileExchange",
+      "icons": [
+        "XP-BluetoothDevices",
+        "W7-154",
+        "W7-137"
+      ]
+    },
+    "Books": {
+      "bundleID": "com.apple.iBooksX",
+      "icons": [
+        "W7-472",
+        "XP-HLP",
+        "W7-473"
+      ],
+      "useByDefault": false
+    },
+    "Boot Camp Assistant": {
+      "bundleID": "com.apple.bootcampassistant",
+      "icons": [
+        "XP-DefaultPrograms",
+        "W7-318",
+        "XP-DiskCleanup"
+      ]
+    },
+    "CCXProcess": {
+      "bundleID": "com.adobe.CCXProcess",
+      "icons": [
+        "XP-DLL",
+        "W7-156",
+        "W7-157"
+      ]
+    },
+    "Calculator": {
+      "bundleID": "com.apple.calculator",
+      "icons": [
+        "XP-Calculator",
+        "W7-518",
+        "W7-409"
+      ]
+    },
+    "Calendar": {
+      "bundleID": "com.apple.iCal",
+      "icons": [
+        "XP-DateandTime",
+        "W7-458",
+        "W7-42",
+        "XP-ScheduledTasks"
+      ]
+    },
+    "Chess": {
+      "bundleID": "com.apple.Chess",
+      "icons": [
+        "W7-280",
+        "W7-108",
+        "W7-442"
+      ]
+    },
+    "Citrix Workspace": {
+      "bundleID": "com.citrix.receiver.nomas",
+      "icons": [
+        "XP-RemoteDesktop",
+        "W7-333",
+        "W7-336"
+      ],
+      "useByDefault": false
+    },
+    "Claude": {
+      "bundleID": "com.anthropic.claudefordesktop",
+      "icons": [
+        "W7-263",
+        "W7-285"
+      ],
+      "useByDefault": false
+    },
+    "Claude Code URL Handler": {
+      "bundleID": "com.anthropic.claude-code-url-handler",
+      "icons": [
+        "XP-HTML",
+        "W7-296",
+        "XP-XML"
+      ]
+    },
+    "Clock": {
+      "bundleID": "com.apple.clock",
+      "icons": [
+        "W7-42",
+        "W7-13",
+        "W7-425"
+      ],
+      "useByDefault": false
+    },
+    "ColorSync Utility": {
+      "bundleID": "com.apple.ColorSyncUtility",
+      "icons": [
+        "W7-223",
+        "XP-ColorProfile",
+        "XP-ColorScan"
+      ],
+      "useByDefault": false
+    },
+    "Console": {
+      "bundleID": "com.apple.Console",
+      "icons": [
+        "XP-EventViewer",
+        "W7-36",
+        "W7-49",
+        "XP-TaskManager"
+      ]
+    },
+    "Contacts": {
+      "bundleID": "com.apple.AddressBook",
+      "icons": [
+        "XP-AddressBook",
+        "W7-246",
+        "XP-UserAccounts",
+        "W7-165"
+      ]
+    },
+    "Core Sync": {
+      "bundleID": "com.adobe.accmac",
+      "icons": [
+        "W7-421",
+        "XP-Sync",
+        "W7-422"
+      ]
+    },
+    "Creative Cloud": {
+      "bundleID": "com.adobe.acc.AdobeCreativeCloud",
+      "icons": [
+        "XP-DisplayProperties",
+        "W7-223",
+        "XP-Appearance"
+      ],
+      "useByDefault": false
+    },
+    "Creative Cloud Desktop App": {
+      "bundleID": "com.adobe.Creative-Cloud-Desktop-App",
+      "icons": [
+        "W7-255",
+        "W7-235",
+        "W7-223"
+      ]
+    },
+    "Creative Cloud Helper": {
+      "bundleID": "com.adobe.ccd.helper",
+      "icons": [
+        "XP-ColorScan",
+        "XP-ColorProfile",
+        "W7-223"
+      ]
+    },
+    "Creative Cloud Installer": {
+      "bundleID": "com.adobe.Install",
+      "icons": [
+        "W7-230",
+        "W7-406",
+        "XP-CAB"
+      ]
+    },
+    "Creative Cloud Uninstaller": {
+      "bundleID": "com.adobe.ACCC.Uninstaller",
+      "icons": [
+        "W7-63",
+        "W7-230",
+        "XP-DiskCleanup"
+      ]
+    },
+    "Cursor": {
+      "bundleID": "com.todesktop.230313mzl4w4u92",
+      "icons": [
+        "W7-296",
+        "XP-XML",
+        "W7-275"
+      ],
+      "useByDefault": false
+    },
+    "DVD Player": {
+      "bundleID": "com.apple.DVDPlayer",
+      "icons": [
+        "W7-372",
+        "XP-AudioCD",
+        "W7-470"
+      ]
+    },
+    "Desk View": {
+      "bundleID": "com.apple.DeskCam",
+      "icons": [
+        "W7-291",
+        "W7-292",
+        "XP-DigitalCamera"
+      ]
+    },
+    "Developer": {
+      "bundleID": "developer.apple.wwdc-Release",
+      "icons": [
+        "W7-192",
+        "W7-156",
+        "XP-ComputerManagement"
+      ]
+    },
+    "Dia": {
+      "bundleID": "company.thebrowser.dia",
+      "icons": [
+        "XP-InternetExplorer6",
+        "W7-297",
+        "W7-305"
+      ]
+    },
+    "Dictionary": {
+      "bundleID": "com.apple.Dictionary",
+      "icons": [
+        "XP-HLP",
+        "W7-472",
+        "XP-AddressBook"
+      ],
+      "useByDefault": false
+    },
+    "Digital Color Meter": {
+      "bundleID": "com.apple.DigitalColorMeter",
+      "icons": [
+        "XP-ColorProfile",
+        "W7-255",
+        "W7-223"
+      ]
+    },
+    "Directory Utility": {
+      "bundleID": "com.apple.DirectoryUtility",
+      "icons": [
+        "XP-NetworkSetup",
+        "W7-80",
+        "W7-165"
+      ]
+    },
+    "Disk Utility": {
+      "bundleID": "com.apple.DiskUtility",
+      "icons": [
+        "W7-123",
+        "XP-DiskCleanup",
+        "W7-96",
+        "W7-470"
+      ]
+    },
+    "Docker": {
+      "bundleID": "com.docker.docker",
+      "icons": [
+        "XP-RegistryEditor",
+        "W7-191",
+        "XP-ComponentServices"
+      ],
+      "useByDefault": false
+    },
+    "Expansion Slot Utility": {
+      "bundleID": "com.apple.ExpansionSlotUtility",
+      "icons": [
+        "XP-Chip",
+        "W7-124",
+        "XP-DisplayAdaptor"
+      ]
+    },
+    "FaceTime": {
+      "bundleID": "com.apple.FaceTime",
+      "icons": [
+        "XP-Webcam",
+        "XP-Camcorder",
+        "W7-481",
+        "W7-482"
+      ]
+    },
+    "Feedback Assistant": {
+      "bundleID": "com.apple.appleseed.FeedbackAssistant",
+      "icons": [
+        "W7-1",
+        "XP-Speech",
+        "W7-6"
+      ]
+    },
+    "Figma": {
+      "bundleID": "com.figma.Desktop",
+      "icons": [
+        "XP-Paint",
+        "W7-50",
+        "W7-223"
+      ],
+      "useByDefault": false
+    },
+    "FindMy": {
+      "bundleID": "com.apple.findmy",
+      "icons": [
+        "XP-Search",
+        "W7-218",
+        "W7-379"
+      ],
+      "useByDefault": false
+    },
+    "Finder": {
+      "bundleID": "com.apple.finder",
+      "icons": [
+        "W7-368"
+      ]
+    },
+    "Folder Actions Setup": {
+      "bundleID": "com.apple.FolderActionsSetup",
+      "icons": [
+        "XP-FolderOptions",
+        "W7-103",
+        "W7-429"
+      ]
+    },
+    "Font Book": {
+      "bundleID": "com.apple.FontBook",
+      "icons": [
+        "XP-TrueType",
+        "W7-438",
+        "W7-200"
+      ],
+      "useByDefault": false
+    },
+    "Freeform": {
+      "bundleID": "com.apple.freeform",
+      "icons": [
+        "XP-Appearance",
+        "W7-185",
+        "W7-50"
+      ],
+      "useByDefault": false
+    },
+    "Games": {
+      "bundleID": "com.apple.games",
+      "icons": [
+        "W7-108",
+        "W7-285",
+        "W7-279"
+      ]
+    },
+    "Google Chrome": {
+      "bundleID": "com.google.Chrome",
+      "icons": [
+        "W7-305",
+        "W7-116"
+      ]
+    },
+    "Granola": {
+      "bundleID": "com.granola.app",
+      "icons": [
+        "XP-JournalNote",
+        "W7-460",
+        "XP-Checklist"
+      ],
+      "useByDefault": false
+    },
+    "Grapher": {
+      "bundleID": "com.apple.grapher",
+      "icons": [
+        "XP-TaskManager",
+        "W7-409",
+        "W7-222"
+      ],
+      "useByDefault": false
+    },
+    "Home": {
+      "bundleID": "com.apple.Home",
+      "icons": [
+        "XP-IEHome",
+        "W7-301",
+        "W7-437",
+        "W7-257"
+      ]
+    },
+    "IDLE": {
+      "bundleID": "org.python.IDLE",
+      "icons": [
+        "XP-VBS",
+        "XP-BAT"
+      ]
+    },
+    "Image Capture": {
+      "bundleID": "com.apple.Image_Capture",
+      "icons": [
+        "XP-DigitalCamera",
+        "W7-291",
+        "W7-178"
+      ],
+      "useByDefault": false
+    },
+    "Image Playground": {
+      "bundleID": "com.apple.GenerativePlaygroundApp",
+      "icons": [
+        "W7-50",
+        "W7-235",
+        "XP-Paint",
+        "W7-480"
+      ]
+    },
+    "Journal": {
+      "bundleID": "com.apple.journal",
+      "icons": [
+        "XP-WindowsJournal",
+        "W7-473",
+        "XP-JournalNote"
+      ],
+      "useByDefault": false
+    },
+    "KeyboardCleanTool": {
+      "bundleID": "com.hegenberg.KeyboardCleanTool",
+      "icons": [
+        "XP-Keyboard",
+        "W7-5",
+        "W7-10"
+      ],
+      "useByDefault": false
+    },
+    "Keychain Access": {
+      "bundleID": "com.apple.keychainaccess",
+      "icons": [
+        "W7-31",
+        "XP-Key",
+        "W7-147"
+      ],
+      "useByDefault": false
+    },
+    "Keynote": {
+      "bundleID": "com.apple.iWork.Keynote",
+      "icons": [
+        "W7-185",
+        "XP-Slideshow",
+        "W7-517"
+      ],
+      "useByDefault": false
+    },
+    "LibreOffice": {
+      "bundleID": "org.libreoffice.script",
+      "icons": [
+        "XP-Wordpad",
+        "W7-557",
+        "XP-MyDocuments"
+      ],
+      "useByDefault": false
+    },
+    "Magnifier": {
+      "bundleID": "com.apple.Magnifier",
+      "icons": [
+        "XP-Search",
+        "XP-Magnifier",
+        "W7-379",
+        "W7-218"
+      ]
+    },
+    "Mail": {
+      "bundleID": "com.apple.mail",
+      "icons": [
+        "XP-Email",
+        "W7-484",
+        "XP-OutlookExpress"
+      ]
+    },
+    "Maps": {
+      "bundleID": "com.apple.Maps",
+      "icons": [
+        "XP-RegionalSettings",
+        "W7-116",
+        "W7-377"
+      ],
+      "useByDefault": false
+    },
+    "Messages": {
+      "bundleID": "com.apple.MobileSMS",
+      "icons": [
+        "W7-481",
+        "W7-476",
+        "W7-6"
+      ],
+      "useByDefault": false
+    },
+    "Microsoft Defender Shim": {
+      "bundleID": "com.microsoft.wdav.shim",
+      "icons": [
+        "XP-SecurityCenter",
+        "W7-35",
+        "W7-278"
+      ]
+    },
+    "Microsoft Excel": {
+      "bundleID": "com.microsoft.Excel",
+      "icons": [
+        "XP-GraphView",
+        "W7-458"
+      ]
+    },
+    "Microsoft PowerPoint": {
+      "bundleID": "com.microsoft.Powerpoint",
+      "icons": [
+        "W7-185"
+      ]
+    },
+    "Microsoft Teams": {
+      "bundleID": "com.microsoft.teams2",
+      "icons": [
+        "XP-UserAccounts",
+        "XP-MSNMessenger",
+        "W7-481"
+      ]
+    },
+    "Microsoft Word": {
+      "bundleID": "com.microsoft.Word",
+      "icons": [
+        "W7-557",
+        "XP-Wordpad"
+      ]
+    },
+    "Migration Assistant": {
+      "bundleID": "com.apple.MigrateAssistant",
+      "icons": [
+        "W7-238",
+        "XP-BackupWizard",
+        "W7-103"
+      ]
+    },
+    "Minecraft": {
+      "bundleID": "com.mojang.minecraftlauncher",
+      "icons": [
+        "W7-191",
+        "W7-286",
+        "XP-Pinball"
+      ],
+      "useByDefault": false
+    },
+    "Mission Control": {
+      "bundleID": "com.apple.exposelauncher",
+      "icons": [
+        "W7-333",
+        "W7-277",
+        "W7-517"
+      ],
+      "useByDefault": false
+    },
+    "MsTeamsVdi.Plugin": {
+      "bundleID": "com.microsoft.vdi2.teams.citrix",
+      "icons": [
+        "XP-NetworkConnections",
+        "W7-481",
+        "XP-MSNMessenger"
+      ]
+    },
+    "Music": {
+      "bundleID": "com.apple.Music",
+      "icons": [
+        "XP-WindowsMediaPlayer10",
+        "W7-372",
+        "W7-470"
+      ],
+      "useByDefault": false
+    },
+    "News": {
+      "bundleID": "com.apple.news",
+      "icons": [
+        "W7-479",
+        "W7-307",
+        "XP-DocumentSearch"
+      ],
+      "useByDefault": false
+    },
+    "Notes": {
+      "bundleID": "com.apple.Notes",
+      "icons": [
+        "XP-Notepad",
+        "W7-51"
+      ]
+    },
+    "Numbers": {
+      "bundleID": "com.apple.iWork.Numbers",
+      "icons": [
+        "XP-GraphView",
+        "W7-458",
+        "W7-409"
+      ],
+      "useByDefault": false
+    },
+    "OneDrive": {
+      "bundleID": "com.microsoft.OneDrive",
+      "icons": [
+        "XP-SharedFolder",
+        "W7-451",
+        "W7-422"
+      ],
+      "useByDefault": false
+    },
+    "PCSX2-v2.6.3": {
+      "bundleID": "net.pcsx2.pcsx2",
+      "icons": [
+        "XP-GameController",
+        "W7-108",
+        "XP-MediaCenter"
+      ],
+      "useByDefault": false
+    },
+    "Pages": {
+      "bundleID": "com.apple.iWork.Pages",
+      "icons": [
+        "W7-557",
+        "XP-WindowsJournal",
+        "W7-473",
+        "XP-Wordpad"
+      ]
+    },
+    "Passwords": {
+      "bundleID": "com.apple.Passwords",
+      "icons": [
+        "XP-Key",
+        "W7-147",
+        "XP-Padlock"
+      ]
+    },
+    "Phone": {
+      "bundleID": "com.apple.mobilephone",
+      "icons": [
+        "W7-137",
+        "XP-Phone",
+        "XP-HyperTerminal"
+      ]
+    },
+    "Photo Booth": {
+      "bundleID": "com.apple.PhotoBooth",
+      "icons": [
+        "W7-483",
+        "XP-Webcam",
+        "W7-291"
+      ],
+      "useByDefault": false
+    },
+    "Photos": {
+      "bundleID": "com.apple.Photos",
+      "icons": [
+        "W7-480",
+        "W7-168",
+        "XP-MyPictures"
+      ],
+      "useByDefault": false
+    },
+    "Podcasts": {
+      "bundleID": "com.apple.podcasts",
+      "icons": [
+        "XP-GenericAudio",
+        "W7-320",
+        "W7-68"
+      ],
+      "useByDefault": false
+    },
+    "Preview": {
+      "bundleID": "com.apple.Preview",
+      "icons": [
+        "W7-480",
+        "W7-168",
+        "XP-Magnifier"
+      ]
+    },
+    "Print Center": {
+      "bundleID": "com.apple.printcenter",
+      "icons": [
+        "W7-376",
+        "XP-PrintersandFaxes",
+        "W7-117"
+      ]
+    },
+    "Python Launcher": {
+      "bundleID": "org.python.PythonLauncher",
+      "icons": [
+        "XP-VBS",
+        "XP-Run"
+      ]
+    },
+    "QuickTime Player": {
+      "bundleID": "com.apple.QuickTimePlayerX",
+      "icons": [
+        "W7-508",
+        "XP-WindowsMovieMaker",
+        "W7-114",
+        "W7-318"
+      ]
+    },
+    "Raspberry Pi Imager": {
+      "bundleID": "com.raspberrypi.rpi-imager",
+      "icons": [
+        "W7-148",
+        "XP-Chip",
+        "XP-OpticalDrive"
+      ],
+      "useByDefault": false
+    },
+    "Reminders": {
+      "bundleID": "com.apple.reminders",
+      "icons": [
+        "W7-459",
+        "XP-Checklist",
+        "XP-ScheduledTasks",
+        "W7-458"
+      ]
+    },
+    "Safari": {
+      "bundleID": "com.apple.Safari",
+      "icons": [
+        "XP-InternetOptions",
+        "W7-377"
+      ]
+    },
+    "Screen Sharing": {
+      "bundleID": "com.apple.ScreenSharing",
+      "icons": [
+        "XP-RemoteDesktop",
+        "W7-336",
+        "W7-333",
+        "W7-220"
+      ]
+    },
+    "Screenshot": {
+      "bundleID": "com.apple.screenshot.launcher",
+      "icons": [
+        "W7-517",
+        "XP-Desktop",
+        "W7-194"
+      ],
+      "useByDefault": false
+    },
+    "Script Editor": {
+      "bundleID": "com.apple.ScriptEditor2",
+      "icons": [
+        "XP-JavaScript",
+        "XP-VBS",
+        "W7-156"
+      ],
+      "useByDefault": false
+    },
+    "Shortcuts": {
+      "bundleID": "com.apple.shortcuts",
+      "icons": [
+        "XP-Sync",
+        "W7-421",
+        "W7-103"
+      ],
+      "useByDefault": false
+    },
+    "Signal": {
+      "bundleID": "org.whispersystems.signal-desktop",
+      "icons": [
+        "W7-476",
+        "W7-6",
+        "XP-IEDiscuss"
+      ],
+      "useByDefault": false
+    },
+    "Siri": {
+      "bundleID": "com.apple.siri.launcher",
+      "icons": [
+        "W7-6",
+        "XP-Speech",
+        "W7-476"
+      ],
+      "useByDefault": false
+    },
+    "Slack": {
+      "bundleID": "com.tinyspeck.slackmacgap",
+      "icons": [
+        "W7-476",
+        "W7-6",
+        "XP-Speech"
+      ]
+    },
+    "Stickies": {
+      "bundleID": "com.apple.Stickies",
+      "icons": [
+        "XP-StickyNotes",
+        "XP-IEDiscuss"
+      ],
+      "useByDefault": false
+    },
+    "Stocks": {
+      "bundleID": "com.apple.stocks",
+      "icons": [
+        "XP-GraphView",
+        "W7-409",
+        "W7-222",
+        "XP-PerformanceMonitor"
+      ]
+    },
+    "System Information": {
+      "bundleID": "com.apple.SystemProfiler",
+      "icons": [
+        "XP-SystemInformation",
+        "W7-428",
+        "W7-166"
+      ]
+    },
+    "System Settings": {
+      "bundleID": "com.apple.systempreferences",
+      "icons": [
+        "XP-Services",
+        "XP-AdministrativeTools",
+        "XP-ControlPanel"
+      ]
+    },
+    "TV": {
+      "bundleID": "com.apple.TV",
+      "icons": [
+        "XP-MediaCenter",
+        "W7-321",
+        "W7-443"
+      ],
+      "useByDefault": false
+    },
+    "Tailscale": {
+      "bundleID": "io.tailscale.ipn.macsys",
+      "icons": [
+        "XP-VPNConnection",
+        "W7-196"
+      ],
+      "useByDefault": false
+    },
+    "Terminal": {
+      "bundleID": "com.apple.Terminal",
+      "icons": [
+        "XP-CommandPrompt"
+      ]
+    },
+    "TextEdit": {
+      "bundleID": "com.apple.TextEdit",
+      "icons": [
+        "XP-Wordpad",
+        "W7-51",
+        "XP-Notepad",
+        "XP-WRI"
+      ]
+    },
+    "Ticket Viewer": {
+      "bundleID": "com.apple.Ticket-Viewer",
+      "icons": [
+        "W7-100",
+        "XP-Certificate",
+        "XP-ServerLicense"
+      ]
+    },
+    "Time Machine": {
+      "bundleID": "com.apple.backup.launcher",
+      "icons": [
+        "W7-422",
+        "XP-SystemRestore",
+        "W7-262",
+        "XP-BackupWizard"
+      ]
+    },
+    "Tips": {
+      "bundleID": "com.apple.helpviewer",
+      "icons": [
+        "W7-14",
+        "XP-HelpandSupport",
+        "W7-181"
+      ]
+    },
+    "Visual Studio Code": {
+      "bundleID": "com.microsoft.VSCode",
+      "icons": [
+        "XP-XML",
+        "W7-296",
+        "W7-192"
+      ],
+      "useByDefault": false
+    },
+    "VoiceMemos": {
+      "bundleID": "com.apple.VoiceMemos",
+      "icons": [
+        "W7-205",
+        "XP-GenericAudio",
+        "XP-WMECaptureAudioorVideo"
+      ],
+      "useByDefault": false
+    },
+    "VoiceOver Utility": {
+      "bundleID": "com.apple.VoiceOverUtility",
+      "icons": [
+        "XP-AccessibilityWizard",
+        "W7-0",
+        "XP-Speech"
+      ]
+    },
+    "Vorssaint": {
+      "bundleID": "com.vorssaint.utils",
+      "icons": [
+        "XP-TweakUI",
+        "W7-106",
+        "W7-192"
+      ]
+    },
+    "Warp": {
+      "bundleID": "dev.warp.Warp-Stable",
+      "icons": [
+        "XP-CommandPrompt",
+        "XP-Run"
+      ]
+    },
+    "WarpOss": {
+      "bundleID": "dev.warp.WarpOss",
+      "icons": [
+        "XP-CommandPrompt",
+        "W7-513"
+      ],
+      "useByDefault": false
+    },
+    "Weather": {
+      "bundleID": "com.apple.weather",
+      "icons": [
+        "W7-44",
+        "XP-DateandTime",
+        "W7-285"
+      ],
+      "useByDefault": false
+    },
+    "WhatsApp": {
+      "bundleID": "net.whatsapp.WhatsApp",
+      "icons": [
+        "XP-Phone",
+        "W7-481"
+      ]
+    },
+    "Wireless Diagnostics": {
+      "bundleID": "com.apple.wifi.diagnostics",
+      "icons": [
+        "XP-WirelessNetworkConnection",
+        "W7-344",
+        "XP-NetworkConnections"
+      ]
+    },
+    "Wispr Flow": {
+      "bundleID": "com.electron.wispr-flow",
+      "icons": [
+        "XP-Speech",
+        "W7-3",
+        "W7-6"
+      ],
+      "useByDefault": false
+    },
+    "Xcode": {
+      "bundleID": "com.apple.dt.Xcode",
+      "icons": [
+        "XP-AdministrativeTools",
+        "W7-517",
+        "W7-192"
+      ],
+      "useByDefault": false
+    },
+    "YapToText": {
+      "bundleID": "YapToText",
+      "icons": [
+        "W7-3",
+        "XP-Speech",
+        "W7-473"
+      ]
+    },
+    "Zen": {
+      "bundleID": "app.zen-browser.zen",
+      "icons": [
+        "W7-305",
+        "XP-InternetExplorer6"
+      ],
+      "useByDefault": false
+    },
+    "iOS App Installer": {
+      "bundleID": "com.apple.IPAInstaller",
+      "icons": [
+        "W7-174",
+        "W7-137",
+        "XP-Activation"
+      ]
+    },
+    "iPhone Mirroring": {
+      "bundleID": "com.apple.ScreenContinuity",
+      "icons": [
+        "W7-137",
+        "W7-176",
+        "XP-RemoteDesktop"
+      ],
+      "useByDefault": false
+    },
+    "iTerm": {
+      "bundleID": "com.googlecode.iterm2",
+      "icons": [
+        "W7-515",
+        "W7-49"
+      ],
+      "useByDefault": false
+    }
+  }
+}

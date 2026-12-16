@@ -1,0 +1,6 @@
+{
+  "name": "Firefox",
+  "bundleIDs": [
+    "org.mozilla.firefox"
+  ]
+}

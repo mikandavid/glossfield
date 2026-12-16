@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "bundleIDs": [
+    "com.apple.calculator"
+  ]
+}

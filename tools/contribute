@@ -1,0 +1,132 @@
+#!/usr/bin/python3 -I
+"""Send only named, approved drafts. Dry-run by default; publishing uses a separate upstream checkout."""
+
+import argparse
+import json
+import os
+import secrets
+import subprocess as sp
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import icons
+
+UPSTREAM = "mikandavid/glossfield"
+
+
+def command(*args):
+    return sp.check_output(args, cwd=icons.ROOT, text=True).strip()
+
+
+def publish(slugs):
+    # Never stage the caller's working tree or run a fork's build instructions.
+    # Use a clean, independent checkout based on upstream/main.
+    import tempfile
+
+    user = json.loads(command("gh", "api", "user"))
+    owner = user["login"]
+    branch = "icons/" + secrets.token_hex(5)
+    with tempfile.TemporaryDirectory() as work:
+        clone = Path(work) / "glossfield"
+        command(
+            "git",
+            "clone",
+            "--quiet",
+            "--branch",
+            "main",
+            "https://github.com/" + UPSTREAM + ".git",
+            str(clone),
+        )
+        icons.ROOT = clone
+        icons.PUBLIC = clone / "icons"
+        icons.export(slugs)
+        preview = icons.screenshot_path(icons.PUBLIC, slugs).relative_to(clone)
+        command("git", "switch", "-q", "-c", branch)
+        files = [str(preview)]
+        for slug in slugs:
+            files.extend(["icons/" + slug + "/app.json", "icons/" + slug + "/icon.png"])
+        command("git", "add", "--", *files)
+        title = "Icons: " + (
+            ", ".join(slugs) if len(", ".join(slugs)) < 60 else f"{len(slugs)} apps"
+        )
+        email = f"{user['id']}+{owner}@users.noreply.github.com"
+        command(
+            "git", "-c", "user.name=" + owner, "-c", "user.email=" + email, "commit", "-qm", title
+        )
+        icons.index(icons.PUBLIC)
+        icons.check_pr("origin/main")
+        sha = command("git", "rev-parse", "HEAD")
+        repo = owner + "/glossfield"
+        if repo.lower() != UPSTREAM.lower():
+            command("gh", "repo", "fork", UPSTREAM, "--clone=false", "--remote=false")
+            parent = command("gh", "api", "repos/" + repo, "--jq", ".parent.full_name")
+            icons.require(
+                parent.lower() == UPSTREAM.lower(), "Destination is not a fork of Glossfield."
+            )
+        command(
+            "git",
+            "-c",
+            "credential.helper=",
+            "-c",
+            "credential.https://github.com.helper=!gh auth git-credential",
+            "push",
+            "https://github.com/" + repo + ".git",
+            "HEAD:refs/heads/" + branch,
+        )
+        print(f"Pushed {repo}:{branch}", flush=True)
+        body = "New artwork for " + ", ".join(slugs) + ".\n\n"
+        body += f"![Icon review](https://raw.githubusercontent.com/{repo}/{sha}/{preview})\n\n"
+        body += "Reviewed on light and taskbar backgrounds. No private inventory or desktop screenshots."
+        head = branch if repo.lower() == UPSTREAM.lower() else owner + ":" + branch
+        print(
+            command(
+                "gh",
+                "pr",
+                "create",
+                "--repo",
+                UPSTREAM,
+                "--base",
+                "main",
+                "--head",
+                head,
+                "--title",
+                title,
+                "--body",
+                body,
+            )
+        )
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("slugs", nargs="+")
+    parser.add_argument(
+        "--publish",
+        action="store_true",
+        help="Publicly fork, push and open a PR. Requires explicit approval.",
+    )
+    args = parser.parse_args()
+    slugs = icons.batch(args.slugs)
+    for slug in slugs:
+        folder = icons.DRAFTS / slug
+        app = icons.record(folder)
+        icons.require(
+            not (folder / "variants").exists(), "New-app PRs must have one primary icon per app."
+        )
+        print(slug, app["name"], ", ".join(app["bundleIDs"]))
+    if args.publish:
+        publish(slugs)
+    else:
+        icons.sheet(icons.DRAFTS, slugs, icons.ROOT / ".local/review.png")
+        print(
+            "Local only. Inspect the sheet and app metadata, then ask for approval before --publish."
+        )
+
+
+if __name__ == "__main__":
+    os.umask(0o077)
+    try:
+        main()
+    except (OSError, ValueError, sp.CalledProcessError) as error:
+        sys.exit(f"Contribution stopped: {error}")

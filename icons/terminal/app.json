@@ -1,0 +1,6 @@
+{
+  "name": "Terminal",
+  "bundleIDs": [
+    "com.apple.Terminal"
+  ]
+}

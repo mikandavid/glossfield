@@ -1,0 +1,6 @@
+{
+  "name": "Image Playground",
+  "bundleIDs": [
+    "com.apple.GenerativePlaygroundApp"
+  ]
+}

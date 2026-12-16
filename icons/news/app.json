@@ -1,0 +1,6 @@
+{
+  "name": "News",
+  "bundleIDs": [
+    "com.apple.news"
+  ]
+}

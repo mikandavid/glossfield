@@ -1,0 +1,6 @@
+{
+  "name": "Calendar",
+  "bundleIDs": [
+    "com.apple.iCal"
+  ]
+}

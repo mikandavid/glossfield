@@ -1,0 +1,6 @@
+{
+  "name": "iTerm",
+  "bundleIDs": [
+    "com.googlecode.iterm2"
+  ]
+}

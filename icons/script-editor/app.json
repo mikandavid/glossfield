@@ -1,0 +1,6 @@
+{
+  "name": "Script Editor",
+  "bundleIDs": [
+    "com.apple.ScriptEditor2"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "System Settings",
+  "bundleIDs": [
+    "com.apple.systempreferences"
+  ]
+}

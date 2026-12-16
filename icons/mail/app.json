@@ -1,0 +1,6 @@
+{
+  "name": "Mail",
+  "bundleIDs": [
+    "com.apple.mail"
+  ]
+}

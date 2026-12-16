@@ -1,0 +1,6 @@
+{
+  "name": "QuickTime Player",
+  "bundleIDs": [
+    "com.apple.QuickTimePlayerX"
+  ]
+}

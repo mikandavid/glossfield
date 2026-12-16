@@ -1,0 +1,6 @@
+{
+  "name": "Photos",
+  "bundleIDs": [
+    "com.apple.Photos"
+  ]
+}

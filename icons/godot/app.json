@@ -1,0 +1,6 @@
+{
+  "name": "Godot",
+  "bundleIDs": [
+    "org.godotengine.godot"
+  ]
+}

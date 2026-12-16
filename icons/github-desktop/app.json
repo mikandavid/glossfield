@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Desktop",
+  "bundleIDs": [
+    "com.github.GitHubClient"
+  ]
+}

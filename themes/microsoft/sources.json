@@ -1,0 +1,2838 @@
+{
+  "resources": {
+    "repo": "Visnalize/resources",
+    "commit": "8a76b8b129ef3518eb693e8b9de5c806bbcf1284",
+    "files": {
+      "W7-0": [
+        "icons/win7/Accessibility/accessibilitycpl_1.ico",
+        "6c43a0ca095d4aeb62e201b29e88867d6d346fbe"
+      ],
+      "W7-1": [
+        "icons/win7/Accessibility/accessibilitycpl_320.ico",
+        "24b315dac72ff3c8f2f1c3d162e2bdf000a2328b"
+      ],
+      "W7-2": [
+        "icons/win7/Accessibility/accessibilitycpl_321.ico",
+        "48d9a8d53026dd48a506f06db53910ad7d101f04"
+      ],
+      "W7-3": [
+        "icons/win7/Accessibility/accessibilitycpl_322.ico",
+        "e9fed66f18d06ce4b0565257d475ecd4a36bfe9c"
+      ],
+      "W7-4": [
+        "icons/win7/Accessibility/accessibilitycpl_323.ico",
+        "81cbf405e9f7d21147c114faf7d0fbc6c300fafd"
+      ],
+      "W7-5": [
+        "icons/win7/Accessibility/accessibilitycpl_324.ico",
+        "0cadb0514d4aaf7621580aa53747891819cd0d42"
+      ],
+      "W7-6": [
+        "icons/win7/Accessibility/accessibilitycpl_325.ico",
+        "307d906e9b87d2c381f2da0c6cfb52719627738b"
+      ],
+      "W7-7": [
+        "icons/win7/Accessibility/accessibilitycpl_326.ico",
+        "ec33b0a0079745ae08ebeac59ad9970622df6be6"
+      ],
+      "W7-8": [
+        "icons/win7/Accessibility/accessibilitycpl_327.ico",
+        "9b67efd080daaf8e01386d9016f95e6076318dce"
+      ],
+      "W7-9": [
+        "icons/win7/Accessibility/accessibilitycpl_328.ico",
+        "24b315dac72ff3c8f2f1c3d162e2bdf000a2328b"
+      ],
+      "W7-10": [
+        "icons/win7/Accessibility/accessibilitycpl_329.ico",
+        "8d4d08a3c910a54cfefff535fda2a8c5ae3e4b63"
+      ],
+      "W7-11": [
+        "icons/win7/Accessibility/accessibilitycpl_336.ico",
+        "809f8dca69ab7de87d63c4d8e970ca429c052e0f"
+      ],
+      "W7-12": [
+        "icons/win7/Accessibility/accessibilitycpl_338.ico",
+        "9453e7041fda119e930cd930fb21c8ddfe506a7c"
+      ],
+      "W7-13": [
+        "icons/win7/Accessibility/accessibilitycpl_339.ico",
+        "9a28d2a115e767d5396ed5b6392434c78c08da63"
+      ],
+      "W7-14": [
+        "icons/win7/Accessibility/accessibilitycpl_340.ico",
+        "03b423810a00ec0afaf26520fe22e20981d6ca40"
+      ],
+      "W7-15": [
+        "icons/win7/Action Center/ActionCenter_1.ico",
+        "00b97de5eb9bb390a78f6e28c567d2124f6f80af"
+      ],
+      "W7-16": [
+        "icons/win7/Action Center/ActionCenter_2.ico",
+        "017266cdb8586bef8c575957c3f824ec46de6745"
+      ],
+      "W7-17": [
+        "icons/win7/Action Center/ActionCenter_3.ico",
+        "e4277524514836b95952bc833a6038902d3c8b8b"
+      ],
+      "W7-18": [
+        "icons/win7/Action Center/ActionCenter_4.ico",
+        "ff040d30403a8c3ee6690b3f983eb5665054d482"
+      ],
+      "W7-19": [
+        "icons/win7/Action Center/ActionCenter_5.ico",
+        "0f0ccde704ffbdd9bddd09b6ed662a017e691c91"
+      ],
+      "W7-20": [
+        "icons/win7/Action Center/ActionCenter_6.ico",
+        "8a6a09e67801184244eaf9dbc175e2e122256133"
+      ],
+      "W7-21": [
+        "icons/win7/Action Center/ActionCenter_7.ico",
+        "69ac67c0564abb99b7b953b4d9716ec4f75ee40b"
+      ],
+      "W7-22": [
+        "icons/win7/Action Center/ActionCenter_8.ico",
+        "a0f43f2a02028704fda604e4ea635028c6c422c5"
+      ],
+      "W7-23": [
+        "icons/win7/Action Center/ActionCenter_9.ico",
+        "162ee4edeba5dc73e2ee41f9bcaf810906afe01d"
+      ],
+      "W7-24": [
+        "icons/win7/Action Center/ActionCenterCPL_2.ico",
+        "5aacb13065b816e3a78854bf2ba5547c470c0d49"
+      ],
+      "W7-25": [
+        "icons/win7/Action Center/ActionCenterCPL_3.ico",
+        "d3ddbe47647b206c9c5518c8592f9123afe005e3"
+      ],
+      "W7-26": [
+        "icons/win7/Action Center/ActionCenterCPL_4.ico",
+        "2cc4ccab38f62c7de0d062a0d373ba927207ab5c"
+      ],
+      "W7-27": [
+        "icons/win7/Action Center/ActionCenterCPL_5.ico",
+        "02e2ab25c821d92a44de95326de6ad8ab9fb68ed"
+      ],
+      "W7-28": [
+        "icons/win7/Action Center/ActionCenterCPL_6.ico",
+        "3c593312c644faab85541ea9f22fc3d7b7c72a55"
+      ],
+      "W7-29": [
+        "icons/win7/Action Center/ActionCenterCPL_7.ico",
+        "9ba93e6804d4286ae2fbbd0649f773d2ae0d7d2b"
+      ],
+      "W7-30": [
+        "icons/win7/Control Panel/AuthFWGP_100.ico",
+        "02e2ab25c821d92a44de95326de6ad8ab9fb68ed"
+      ],
+      "W7-31": [
+        "icons/win7/Control Panel/baaupdate_1.ico",
+        "ed001073fcaa3a9bea6cf14b794e9c455705633b"
+      ],
+      "W7-32": [
+        "icons/win7/Control Panel/explorer_262.ico",
+        "2455b6cda0ae3bc50bfa1ab72bbff87ff8cb4546"
+      ],
+      "W7-33": [
+        "icons/win7/Control Panel/Faultrep_5201.ico",
+        "70c7ee694d8c2e2b033ed817ecc26be9d3f75b33"
+      ],
+      "W7-34": [
+        "icons/win7/Control Panel/imageres_27.ico",
+        "1ad2cdad195ea933c745b48c0cb865972247b08e"
+      ],
+      "W7-35": [
+        "icons/win7/Control Panel/imageres_78.ico",
+        "25d695eaad834d8d39bbaf955dfbe7d007c776c8"
+      ],
+      "W7-36": [
+        "icons/win7/Control Panel/imageres_80.ico",
+        "d4815485aa84dcefc6ff4263b84b6129269527f9"
+      ],
+      "W7-37": [
+        "icons/win7/Control Panel/imageres_87.ico",
+        "09b98f81c90cabcbcc238132985ff0840b01aa74"
+      ],
+      "W7-38": [
+        "icons/win7/Control Panel/powercfg_202.ico",
+        "430bb213bb54100e193b290e2596ac4a79c5a767"
+      ],
+      "W7-39": [
+        "icons/win7/Control Panel/powercpl_506.ico",
+        "954556e29c0a00465f64c0d2e831692d9e3d2716"
+      ],
+      "W7-40": [
+        "icons/win7/Control Panel/powercpl_507.ico",
+        "98bd3649a8187fada841f4f4d621fff43af2d92a"
+      ],
+      "W7-41": [
+        "icons/win7/Control Panel/powercpl_512.ico",
+        "793de44a0d6cae5d7ee6cba967820b51e6cd7d64"
+      ],
+      "W7-42": [
+        "icons/win7/Control Panel/powercpl_513.ico",
+        "6a702dfff17f5bc45ba1c99645692b97343d7688"
+      ],
+      "W7-43": [
+        "icons/win7/Control Panel/powercpl_514.ico",
+        "61d7e1bf2de39c1606c3ccfbda99ac427651520f"
+      ],
+      "W7-44": [
+        "icons/win7/Control Panel/powercpl_515.ico",
+        "327859185f9f7b69ed1beb78fafa13511d037974"
+      ],
+      "W7-45": [
+        "icons/win7/Control Panel/powercpl_516.ico",
+        "0aa429866c9d6762d98e93f5af789713d797b9fd"
+      ],
+      "W7-46": [
+        "icons/win7/Control Panel/powrprof_512.ico",
+        "cd0d44eec6288a3ff59fda563106c733516fa1e2"
+      ],
+      "W7-47": [
+        "icons/win7/Control Panel/powrprof_513.ico",
+        "807c620f2c9e5fd21603ef8bad929b47f33fcfae"
+      ],
+      "W7-48": [
+        "icons/win7/Control Panel/powrprof_514.ico",
+        "e9e9f71d8b149bd491ad197f2d86f97ef8effb68"
+      ],
+      "W7-49": [
+        "icons/win7/Default Programs/cmd_IDI_APPICON.ico",
+        "b81e427c81eb0f891996a12ede03631a0b621d05"
+      ],
+      "W7-50": [
+        "icons/win7/Default Programs/mspaint_2.ico",
+        "a1da4f879c796fb053ec3475cd22aacdeee35d18"
+      ],
+      "W7-51": [
+        "icons/win7/Default Programs/notepad_2.ico",
+        "9fbd4ad682d2b9f0b47ce0f58e62e3cb2c9e586b"
+      ],
+      "W7-52": [
+        "icons/win7/DVD Types/imagesp1_200.ico",
+        "9a8ee43ad9d50c90ac58525f0eca2e79ed255847"
+      ],
+      "W7-53": [
+        "icons/win7/DVD Types/imagesp1_201.ico",
+        "1f062bf8752eb09f077d4f962ff3146e112d111b"
+      ],
+      "W7-54": [
+        "icons/win7/DVD Types/imagesp1_202.ico",
+        "f009355ebf7b547f0430722137e0ebcf911dfca3"
+      ],
+      "W7-55": [
+        "icons/win7/DVD Types/imagesp1_203.ico",
+        "ac93ac1419f5960f6e641b1eb36b3f591951e71d"
+      ],
+      "W7-56": [
+        "icons/win7/DVD Types/imagesp1_204.ico",
+        "a5171efd877cfedca99ae30d72656ee905aa00e0"
+      ],
+      "W7-57": [
+        "icons/win7/DVD Types/imagesp1_205.ico",
+        "be51b41c63a67e78a2ebc1e577d5859e2796275b"
+      ],
+      "W7-58": [
+        "icons/win7/DVD Types/imagesp1_206.ico",
+        "ffd7bb95e139f9c8584582c388d34d5688a3e24d"
+      ],
+      "W7-59": [
+        "icons/win7/DVD Types/imagesp1_207.ico",
+        "f8d08619c1b648067679b898f3fe9439f8e8243b"
+      ],
+      "W7-60": [
+        "icons/win7/DVD Types/imagesp1_208.ico",
+        "fb9d04323e61661df5e8cabdf003c6d2375d9b6b"
+      ],
+      "W7-61": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/AdmTmpl_1.ico",
+        "a6031df0f9458e8b78a23a68a3b21b5ab96ab781"
+      ],
+      "W7-62": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/AdmTmpl_2.ico",
+        "ccacbff580c080422dffddc4b231a247bb5fe53c"
+      ],
+      "W7-63": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/AdmTmpl_3.ico",
+        "ff3abd445da4f39156fd7bbd3e4b66744f0ddcee"
+      ],
+      "W7-64": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/AdmTmpl_4.ico",
+        "0c4b4325a295f9e209fb9958619dd6e6377c67a0"
+      ],
+      "W7-65": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/AdmTmpl_6.ico",
+        "61f979b9fd60a39d632aa27dc17ac9cce4a4e1bf"
+      ],
+      "W7-66": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/appwiz_251.ico",
+        "a4dbf195ed84c9f09a36dcf0b0bb655fff567f6d"
+      ],
+      "W7-67": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/appwiz_1507.ico",
+        "5720b6211a68292ae5a2fd33839766681dfa2d17"
+      ],
+      "W7-68": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/audiosrv_203.ico",
+        "cd8769a8dde64a8345f87beb4952c607f3c9a032"
+      ],
+      "W7-69": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsquery_151.ico",
+        "94a8614046854832b53b17b3f6cf89e4a146c6f2"
+      ],
+      "W7-70": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsquery_152.ico",
+        "8b7ed3e47f632bcd24735231b083d399cf5cb60a"
+      ],
+      "W7-71": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4096.ico",
+        "fdfc33004b4570394bd0c42c533bb9c6bb4c0915"
+      ],
+      "W7-72": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4097.ico",
+        "56f40cc9b21dad9fcfafa8a5726619b4f3e95f78"
+      ],
+      "W7-73": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4098.ico",
+        "e84219f8bd7dd192863a7dcfb2c1b02f78038bf0"
+      ],
+      "W7-74": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4099.ico",
+        "f21e3ed5f4abf9849a8f7b8f8669f51b4313f11d"
+      ],
+      "W7-75": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4100.ico",
+        "fdfc33004b4570394bd0c42c533bb9c6bb4c0915"
+      ],
+      "W7-76": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4102.ico",
+        "2eef80248102c3a58237a47ea7312cbc60d05e30"
+      ],
+      "W7-77": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4106.ico",
+        "7b3d088fb0fb72f9b3d89b4e3e3d103ca58f0831"
+      ],
+      "W7-78": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4108.ico",
+        "565891f177163df6378bc8362ccc37e7bca064f5"
+      ],
+      "W7-79": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4110.ico",
+        "09961307b5784d997a856325b8780ef735b513f8"
+      ],
+      "W7-80": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4111.ico",
+        "43fa6c4a84346775f83597c9ca76d084dd274871"
+      ],
+      "W7-81": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4112.ico",
+        "db2353371bfe16c4bc1278ed4a3e1a018d217ce0"
+      ],
+      "W7-82": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4113.ico",
+        "2c867e9d85567b4e217bc4eabfe6da2bc22f71fb"
+      ],
+      "W7-83": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4114.ico",
+        "f21e3ed5f4abf9849a8f7b8f8669f51b4313f11d"
+      ],
+      "W7-84": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4115.ico",
+        "c17f3b782fd7d8ba4b35b67846f889434301b8c2"
+      ],
+      "W7-85": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4116.ico",
+        "f21e3ed5f4abf9849a8f7b8f8669f51b4313f11d"
+      ],
+      "W7-86": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4117.ico",
+        "090fd69d3cfbbfc469dfd1925e88fe0ef40d4e85"
+      ],
+      "W7-87": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4118.ico",
+        "9b9922001685f9dc29858947af14f774423bd90c"
+      ],
+      "W7-88": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4119.ico",
+        "383b23880cc590b0b28d2fdbca753100788ac7ad"
+      ],
+      "W7-89": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4120.ico",
+        "0fd6946975f5d60904d8748db315a5b0a0b0321c"
+      ],
+      "W7-90": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4121.ico",
+        "68b09f72c6eff8178824e3930ee4ef45fa9176d8"
+      ],
+      "W7-91": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4122.ico",
+        "fdfc33004b4570394bd0c42c533bb9c6bb4c0915"
+      ],
+      "W7-92": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4123.ico",
+        "2ead190eb507116b989db43bb6395046f1a7139c"
+      ],
+      "W7-93": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4124.ico",
+        "ef95b432cba516b2d7da37f5075aef6fa9fbf5a8"
+      ],
+      "W7-94": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4125.ico",
+        "fdfc33004b4570394bd0c42c533bb9c6bb4c0915"
+      ],
+      "W7-95": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4126.ico",
+        "dea7863054815986039d2c97874c1f5fc8798b5e"
+      ],
+      "W7-96": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4127.ico",
+        "e020bd2b8d257556d0466076f5a631c38b640006"
+      ],
+      "W7-97": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4128.ico",
+        "da9615cff18a756129cfb46f5289ba23db7ef95c"
+      ],
+      "W7-98": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4129.ico",
+        "249edb789af940df0b51a3713a7ff20335ee73a4"
+      ],
+      "W7-99": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4130.ico",
+        "fdfc33004b4570394bd0c42c533bb9c6bb4c0915"
+      ],
+      "W7-100": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4131.ico",
+        "2b21d0f7dd0a8279036f41fbe4b9cb7c12fbc57d"
+      ],
+      "W7-101": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4132.ico",
+        "43fa6c4a84346775f83597c9ca76d084dd274871"
+      ],
+      "W7-102": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4133.ico",
+        "35592b316d7086e75a815bd8764b789eaf66e328"
+      ],
+      "W7-103": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4134.ico",
+        "848a5c15a0b4a91405689909c13c0fdbf1bd340e"
+      ],
+      "W7-104": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4135.ico",
+        "628b2534d59ccc22ae7ff19933192f89ce59cc98"
+      ],
+      "W7-105": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4136.ico",
+        "2efc8bfbaa7b63a6190a9a7eed63e9b651296dd8"
+      ],
+      "W7-106": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/dsuiext_4137.ico",
+        "9b21005ba00dbb82f12b970142d7190c5c67bca9"
+      ],
+      "W7-107": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_2.ico",
+        "c185fcd1381da7e1ca19e73f62ed8578932ff30c"
+      ],
+      "W7-108": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_14.ico",
+        "58a38913f9d352120c37edee0e7eba3bfc261681"
+      ],
+      "W7-109": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_15.ico",
+        "a1015feacd93247ae20118521fd7f3b5273eeec5"
+      ],
+      "W7-110": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_17.ico",
+        "c700635f6759a7635c3672a90f218729cb011321"
+      ],
+      "W7-111": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_19.ico",
+        "d4c36551d3f9198d913f05a82f4b7337e123c109"
+      ],
+      "W7-112": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_21.ico",
+        "fa3d6f9b9027dc3d6758ce369eb3096d48f3f7c9"
+      ],
+      "W7-113": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_22.ico",
+        "6d6573b58729393e887b6f66dfba660ad6dda5e4"
+      ],
+      "W7-114": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_23.ico",
+        "bdec59088b9f94ee9a3ee00d73681bb765888bfe"
+      ],
+      "W7-115": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_24.ico",
+        "436391013d17d0a8e0304e9d3838ad4a0153d13e"
+      ],
+      "W7-116": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_25.ico",
+        "17dfe24ddd02bcebb4628983fa2b59bddbfc5549"
+      ],
+      "W7-117": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_26.ico",
+        "4b8fa103034a9983007deef4c2eb8031e33992a3"
+      ],
+      "W7-118": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_28.ico",
+        "b889dad868a321ea91573fe8f0c1127497e804ac"
+      ],
+      "W7-119": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_29.ico",
+        "fc4486029be1f3633a9c22b8434ac61e2624b10b"
+      ],
+      "W7-120": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_30.ico",
+        "d0ce1d667b4476ac599744c1c1a43d5bf0fa2280"
+      ],
+      "W7-121": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_31.ico",
+        "2b6c7dda7f873af5ea81d87d0c28b5f42c7b0e56"
+      ],
+      "W7-122": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_32.ico",
+        "8b28757da289ff9d3626d50fe8743f4de1fabaaa"
+      ],
+      "W7-123": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_33.ico",
+        "2dabd391c45540cf3b303a1c2e710d32067edbad"
+      ],
+      "W7-124": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_34.ico",
+        "eabec69e79edae615c4546941f9e0b4ceb53b7cb"
+      ],
+      "W7-125": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_35.ico",
+        "ff35a9e9d217eafc5ed152a419d3201d3e04af08"
+      ],
+      "W7-126": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_36.ico",
+        "5d8bec02c10b64462449c7e6bc0712ed5ba18fdb"
+      ],
+      "W7-127": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_37.ico",
+        "9dc9c2e55ac424ae87486ecc5d25d5c7c9711c40"
+      ],
+      "W7-128": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_38.ico",
+        "eba5cc73fa420831ed9c45f0c06b709d7a98dfd6"
+      ],
+      "W7-129": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_39.ico",
+        "ca2cdfad93368f45da0c4d381d6e9891403eab9a"
+      ],
+      "W7-130": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_40.ico",
+        "de53d0957f43867ebeaf8711c9e0a35668669754"
+      ],
+      "W7-131": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_41.ico",
+        "d9ba035f904866ad47a8b7114e940063b8394d10"
+      ],
+      "W7-132": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_42.ico",
+        "b4fec70a5833630d75d0b32bab76e36833b29034"
+      ],
+      "W7-133": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_43.ico",
+        "24d648b97cfd5cb1ac91b1904bff21828f1c15c3"
+      ],
+      "W7-134": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_44.ico",
+        "bc27f1424c5b8d7b7c732fa7e2a857ff2ad8243f"
+      ],
+      "W7-135": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_45.ico",
+        "dd7a4ed650f0afe5aed3c3c795afaa4651723990"
+      ],
+      "W7-136": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_46.ico",
+        "802f952c5ef11ffbe8b21390df93b58fead94af9"
+      ],
+      "W7-137": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_47.ico",
+        "491965f17db2caad582af2a16d098bcf3b707964"
+      ],
+      "W7-138": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_48.ico",
+        "8cbe60d432cf6aae6908a535be3d3e74a376b722"
+      ],
+      "W7-139": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_49.ico",
+        "9e9732ff1b35ecb5bb9d4f40f58763074a8ebe68"
+      ],
+      "W7-140": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_50.ico",
+        "39cc5f962d43adbcaf1a8cfadbc66feefd14d0da"
+      ],
+      "W7-141": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_51.ico",
+        "35ffb73ad490ca9257c6beb3ebc8b6df5e4f8767"
+      ],
+      "W7-142": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_52.ico",
+        "541ffa46e9b2d51c07463eef95fbbedddde72bf7"
+      ],
+      "W7-143": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_53.ico",
+        "530b44beb4827621c69469a11e90b9109b8ea806"
+      ],
+      "W7-144": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_56.ico",
+        "c30d8296ed4ace5388fbd0e756695d9f7f7f7f75"
+      ],
+      "W7-145": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_57.ico",
+        "3814464cce1f3a90d3c5320aac694024f753e1fb"
+      ],
+      "W7-146": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_58.ico",
+        "7c379f14a18cfd775eda8753d8792b90a661c160"
+      ],
+      "W7-147": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_59.ico",
+        "3142a232bdf9e6c21d40857b100cbb489b261027"
+      ],
+      "W7-148": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_60.ico",
+        "42dc3e02249ca80b38c4d174303b68588e2590dd"
+      ],
+      "W7-149": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_61.ico",
+        "ff79a2f1662653cb4dda5cb42a8946299e096203"
+      ],
+      "W7-150": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_62.ico",
+        "5a5f591bef7acaeb161afa3ce7f9f5fffc435e15"
+      ],
+      "W7-151": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_63.ico",
+        "cddf87a93ba5f6d0c5267eadd011cb02d54d5b32"
+      ],
+      "W7-152": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_64.ico",
+        "f68d80667982f2a3b8526d2ea51510419059f62a"
+      ],
+      "W7-153": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_65.ico",
+        "1b9d0b0055dc396bdda83d075c50b62e71ab98ac"
+      ],
+      "W7-154": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_66.ico",
+        "3ab60163dee96231c75e7972ecb7ecef78c66ef9"
+      ],
+      "W7-155": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_67.ico",
+        "df973c264d0913b78bd1c4905934dbec74d758b0"
+      ],
+      "W7-156": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_68.ico",
+        "8e85764b8f57746a0f1440bbf0f5f0a292f4f7fd"
+      ],
+      "W7-157": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_69.ico",
+        "e94f873f28eb103eceeba3cc324c6244e5f8d208"
+      ],
+      "W7-158": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_70.ico",
+        "867e0be0ec61fcf58d62acbdcdc9c379afd32838"
+      ],
+      "W7-159": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_71.ico",
+        "18752dd80a2c48a496cdeed5f487e6f67911564f"
+      ],
+      "W7-160": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_72.ico",
+        "9aca30df866bc6513506eeda85f2905986c41ed2"
+      ],
+      "W7-161": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_73.ico",
+        "81db317598030afd043f8068983879346d8f6cf3"
+      ],
+      "W7-162": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_74.ico",
+        "caea3c5654f2035f3d3f646409230307d397128c"
+      ],
+      "W7-163": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_75.ico",
+        "3ca8d7b938b8abc5a42bcd38bf60e4628a5b592a"
+      ],
+      "W7-164": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_76.ico",
+        "58c901b21b5f5899ad450ce7d31d7a0d16091ae3"
+      ],
+      "W7-165": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_79.ico",
+        "e47a4d3de1287b4157ca55e783c0824853231cdd"
+      ],
+      "W7-166": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_81.ico",
+        "e139927841da8649f2d9850030967ea746916b4b"
+      ],
+      "W7-167": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_82.ico",
+        "56179388887e37d4b7786579230802717c2d4674"
+      ],
+      "W7-168": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_83.ico",
+        "fb16cdf55745e4c0ed2f70782597adb05d751bab"
+      ],
+      "W7-169": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_84.ico",
+        "e4b1c5eaafd3d17fe7ad9fe1d5acee48b03230ac"
+      ],
+      "W7-170": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_86.ico",
+        "13f1087cb633f868abf6ac6829ab76bcb6c5c52e"
+      ],
+      "W7-171": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_88.ico",
+        "0821f5fe9d0c7af577c1514a1e6e481a885e74e3"
+      ],
+      "W7-172": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_89.ico",
+        "008673742f7d1589d74b97425d87e81e285041f1"
+      ],
+      "W7-173": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_90.ico",
+        "f93bcccb1949eeb5e67d65f24adee4e20012c268"
+      ],
+      "W7-174": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_91.ico",
+        "ebe3923a24628b2871c851db205872eaed7d76cb"
+      ],
+      "W7-175": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_92.ico",
+        "3d1d517ca6a8a184196b4b18508afa4a08c21cd2"
+      ],
+      "W7-176": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_93.ico",
+        "19c9023c8bf645ad37652ed034bfe7c7792e989e"
+      ],
+      "W7-177": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_94.ico",
+        "e3d1160b2fac970e37266b4e7022ed1b061e9836"
+      ],
+      "W7-178": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_95.ico",
+        "669bc9c089a0dc6de3f6cf54e09ca9c97adef724"
+      ],
+      "W7-179": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_96.ico",
+        "7f9c2b3b556fbc7dbaba1d61165fcfed91d12bf2"
+      ],
+      "W7-180": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_97.ico",
+        "0979a231e442d8e50729cdea1416d490c67ebaed"
+      ],
+      "W7-181": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_99.ico",
+        "b63c12058e9210b878627fe540b47ce41fc457bf"
+      ],
+      "W7-182": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_100.ico",
+        "65e4f94cf94c0454d13043e72b8085f71eff30f5"
+      ],
+      "W7-183": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_101.ico",
+        "216c53f89f4315b5acf37bf9129cb0e66ca805d9"
+      ],
+      "W7-184": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_102.ico",
+        "44d99a2fa8e6ed6d454adb108ba9e3f8e52c1957"
+      ],
+      "W7-185": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_103.ico",
+        "b1d1fc27f1f2e96dc7d0467da2be56e3609271e1"
+      ],
+      "W7-186": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_104.ico",
+        "8d86fac60c7861f3c2101b4e4c4d061827486e5e"
+      ],
+      "W7-187": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_105.ico",
+        "b15a4ba8ccea16b962abeec78a693bc865fd08f5"
+      ],
+      "W7-188": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_106.ico",
+        "49bae1a9b453d9496a314a77cb555d1e5db6be04"
+      ],
+      "W7-189": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_107.ico",
+        "df605b0a593a3629bf6b3b7ce22a361c17d782fe"
+      ],
+      "W7-190": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_110.ico",
+        "c232742806b4b3cb2405183544a6ed1743702909"
+      ],
+      "W7-191": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_111.ico",
+        "a482db09cee317cdb47c4fdb3a98a79763bd8fdb"
+      ],
+      "W7-192": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_114.ico",
+        "35972b07b2dac3461aee03b4a167d80bb2ced2c5"
+      ],
+      "W7-193": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_116.ico",
+        "3a2f6924fc328a8b338be58169ce4fa459938488"
+      ],
+      "W7-194": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_117.ico",
+        "0e30932c305b7e919ed03b66739ab1292bdf314a"
+      ],
+      "W7-195": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_119.ico",
+        "82005f78fca14b52a4176bbf72ad66b926644b94"
+      ],
+      "W7-196": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_120.ico",
+        "1852fa0e97528361fd9efad74d789f1f262857c3"
+      ],
+      "W7-197": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_121.ico",
+        "82005f78fca14b52a4176bbf72ad66b926644b94"
+      ],
+      "W7-198": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_122.ico",
+        "867e0be0ec61fcf58d62acbdcdc9c379afd32838"
+      ],
+      "W7-199": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_124.ico",
+        "467a549f3e45671ce482f7ecf503db08efa22c03"
+      ],
+      "W7-200": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_125.ico",
+        "d5806f69b6b3e015b6671f8ace3dc8509229f7a1"
+      ],
+      "W7-201": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_126.ico",
+        "d698f505ad2b5ed108e25e7b0a096bde1c721162"
+      ],
+      "W7-202": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_127.ico",
+        "6129323a07d4f9f0e5f936d3edff856f5a0ec149"
+      ],
+      "W7-203": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_128.ico",
+        "38ad48a1e842f6df4b07b49388fd2036d7315270"
+      ],
+      "W7-204": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_130.ico",
+        "c17930774b97af230e66f34931d9a7aed4858147"
+      ],
+      "W7-205": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_131.ico",
+        "056baaced4ebc17467e23e278099f17e0c2e341b"
+      ],
+      "W7-206": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_132.ico",
+        "8ecdb753480e2d140707c728a0c0b537ef218b03"
+      ],
+      "W7-207": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_133.ico",
+        "4cfe306734b775ec8e2c2158d15627eda3867107"
+      ],
+      "W7-208": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_134.ico",
+        "19f8b0331948c7b9540bb0c15304d06417e65cb9"
+      ],
+      "W7-209": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_135.ico",
+        "2fd04c410047fc15a79a9d37188ae28a8d07fbf5"
+      ],
+      "W7-210": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_136.ico",
+        "d62afa3dc6c0161b5afc540e0ddd8b2896c061e4"
+      ],
+      "W7-211": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_137.ico",
+        "b6370782b75c68897619c18a85636e83c71f9751"
+      ],
+      "W7-212": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_138.ico",
+        "d62afa3dc6c0161b5afc540e0ddd8b2896c061e4"
+      ],
+      "W7-213": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_139.ico",
+        "3772be590b39d50a46ea0b8fef6a839523cb389a"
+      ],
+      "W7-214": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_140.ico",
+        "cdcfe77b9e5d7a0ff99e09deed52e16c2820c497"
+      ],
+      "W7-215": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_141.ico",
+        "106cb0d33a215c53ffe53b257bc1ec4495552651"
+      ],
+      "W7-216": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_142.ico",
+        "8aabf94de473b2c42c156c114f875693dc6b019e"
+      ],
+      "W7-217": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_144.ico",
+        "a4ae51b473b1a157e8e6559e3560f9eb9c5a4111"
+      ],
+      "W7-218": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_145.ico",
+        "264ac1ef53073ea6f1e201fb2afd74952502e4af"
+      ],
+      "W7-219": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_146.ico",
+        "f8e6339269ae70baae5796a0bf7bd6e3ac7ac680"
+      ],
+      "W7-220": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_147.ico",
+        "50bd630bf78449e3c3a5dc0e54c1f5229725acf5"
+      ],
+      "W7-221": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_149.ico",
+        "2897eada4d7918a6be8bc946335f670822311951"
+      ],
+      "W7-222": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_150.ico",
+        "bd49e6b52a5d33111a254b8bd58457b54afee90f"
+      ],
+      "W7-223": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_151.ico",
+        "c441a3f8cb012fc1190f8ec0bc9473423bf81b0d"
+      ],
+      "W7-224": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_152.ico",
+        "43e3a9998b4290b319f98a25e155669a6932ac75"
+      ],
+      "W7-225": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_155.ico",
+        "a104795349c2544c4fb27d0e15a4068611bee7f1"
+      ],
+      "W7-226": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_157.ico",
+        "9a4a362b09f5ca883fc822a98722c5098376c5cf"
+      ],
+      "W7-227": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_158.ico",
+        "1408854029d6c63b688fd6fd4cf30e52cb5c9d21"
+      ],
+      "W7-228": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_159.ico",
+        "94ecfab4e5648def2ac803377933108574b78228"
+      ],
+      "W7-229": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_160.ico",
+        "2c4047d2e8e0c35e7d6bf6bafe386b2769e22072"
+      ],
+      "W7-230": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_161.ico",
+        "09b98f81c90cabcbcc238132985ff0840b01aa74"
+      ],
+      "W7-231": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_163.ico",
+        "55392f11c14697754b8d69d325a2ae8d1df23430"
+      ],
+      "W7-232": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_164.ico",
+        "a914ab38e3f8df7eb65fa94111fb4d6d49843f3a"
+      ],
+      "W7-233": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_165.ico",
+        "5336076c103cf7c9d2a43395861f10bc22230eb5"
+      ],
+      "W7-234": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_167.ico",
+        "e85a10349f5a85b4807dabc99969df86c004a709"
+      ],
+      "W7-235": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_168.ico",
+        "c72b2a9d824dce2d30efb4555b2c792746dff744"
+      ],
+      "W7-236": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_169.ico",
+        "e25b127ccb0eb103d9fbc0c0cfd8d642150499d9"
+      ],
+      "W7-237": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_170.ico",
+        "bc631e48e806f034284b7ad99fae24ba8d4faf18"
+      ],
+      "W7-238": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_171.ico",
+        "869e70ab76a347faa52797f55b0977857a1d3f35"
+      ],
+      "W7-239": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_172.ico",
+        "3c9a624f216666e67812d59381fb437ca21d890d"
+      ],
+      "W7-240": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_173.ico",
+        "82d91a1f5aee57d1dddda3a4ac721e8e0c8793a2"
+      ],
+      "W7-241": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_175.ico",
+        "dcfa08601d109160beacd78a53717247c4ca70c3"
+      ],
+      "W7-242": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_176.ico",
+        "027d9492bd66cc8da711ad075a34a35d2872714a"
+      ],
+      "W7-243": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_177.ico",
+        "5ddae74a984dbe2591e7ea236c0c3539088a8e55"
+      ],
+      "W7-244": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_179.ico",
+        "21cefa86942472f8e7af025e55f003dd0d1c5153"
+      ],
+      "W7-245": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_180.ico",
+        "a3fd8cc830301451de4f0d9c80b856734929e38d"
+      ],
+      "W7-246": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_181.ico",
+        "f9a94fc09236136133aa9e4e0ce582318aa4df76"
+      ],
+      "W7-247": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_182.ico",
+        "1efaef6c4446e57dc125861788f4bc51942205f6"
+      ],
+      "W7-248": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_190.ico",
+        "5d0713f6294f79934ccea6fc1b75cdd3f20ff633"
+      ],
+      "W7-249": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_191.ico",
+        "c75a5a6f17ed5b8d3265ab35dac3ae592fae7523"
+      ],
+      "W7-250": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_192.ico",
+        "28b36b62df82304e59cb02873eebcf6805f6d2de"
+      ],
+      "W7-251": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_193.ico",
+        "0668194586510af39f0e3cdfe9962c45d1aa9d52"
+      ],
+      "W7-252": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_194.ico",
+        "3b918b66813749fbff51649374b17f42488a6dde"
+      ],
+      "W7-253": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_195.ico",
+        "c9e0b642076bd8edf283272297831487d8949f8b"
+      ],
+      "W7-254": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_196.ico",
+        "cf41d71f1919174553cd0c69991e9bd531a72d1a"
+      ],
+      "W7-255": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_197.ico",
+        "4d410971b06e1067d40deff5d91456927117a702"
+      ],
+      "W7-256": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1010.ico",
+        "a1f9cbf3e7c46db161d70e7e9721982ee01a45e3"
+      ],
+      "W7-257": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1013.ico",
+        "177a9c00a5438aa03b0a335fe151868c93b99f01"
+      ],
+      "W7-258": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1015.ico",
+        "96eba70185483f30d4875d499cf2bdcc97003bcd"
+      ],
+      "W7-259": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1017.ico",
+        "9d098f68aac9ee1a949dabd64783722097794342"
+      ],
+      "W7-260": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1018.ico",
+        "9c049b01ce8fcb43b693053b62fccd7d30c3a069"
+      ],
+      "W7-261": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1021.ico",
+        "2dc7424883a99e1aa52146e7c6aa7063ce0afd11"
+      ],
+      "W7-262": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1022.ico",
+        "e6602d433d7ca359194d5ce15f448862a6f78c1d"
+      ],
+      "W7-263": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1024.ico",
+        "2d2df8dc905f7529d09e20665fcd35d28199a9cf"
+      ],
+      "W7-264": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1026.ico",
+        "50799845ae2cc2b1e44707ac3065acd080fa0b7a"
+      ],
+      "W7-265": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1027.ico",
+        "aba3daa2cfb5751cb031dac699cb49f028c90294"
+      ],
+      "W7-266": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1029.ico",
+        "cda94c53bbe39e1aad542135448d41517a4a96b3"
+      ],
+      "W7-267": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1030.ico",
+        "e4b3c713f0cde0409f13ebdd8118f99aa8bdbfdf"
+      ],
+      "W7-268": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1031.ico",
+        "c02d01255b5985cbf210a9e2517b24bcedb86ca8"
+      ],
+      "W7-269": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1032.ico",
+        "e0d70d4d89b01e7e9928db049d845662fecbe4b1"
+      ],
+      "W7-270": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1033.ico",
+        "0e86d61e187b3b1b153f228174dd53b4454e24c0"
+      ],
+      "W7-271": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1034.ico",
+        "640b9e54ab1e36e447ec2e1dda6f9ad148a1d091"
+      ],
+      "W7-272": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1035.ico",
+        "619a3d8e51316cb1707418a6f84d7f0413368a72"
+      ],
+      "W7-273": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1036.ico",
+        "8a3a79138fd744b94ab66297a115b35c0c4fb8e9"
+      ],
+      "W7-274": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_1037.ico",
+        "892cd3905c4fce6172a475cf9764f5bf8da6fb39"
+      ],
+      "W7-275": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_5100.ico",
+        "c9e513f198ea68b7fc100b2f4aa3e6f54b6ffc4f"
+      ],
+      "W7-276": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_5101.ico",
+        "624ddae26883a586c822342ae4431764729b95c5"
+      ],
+      "W7-277": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_SHIDI_FLIP3D.ico",
+        "1426a952d2f0350f52afccb1ec766e302421d40b"
+      ],
+      "W7-278": [
+        "icons/win7/Filetypes, Devices, Miscellaneous/imageres_SHIDI_SHIELD_INTERNAL.ico",
+        "1ac2e1b718906ce2894f447a3930b317906eb1a1"
+      ],
+      "W7-279": [
+        "icons/win7/Games/bckgRes_1009.ico",
+        "948bc741326e6bef97044cfa047a26a3cc4d24be"
+      ],
+      "W7-280": [
+        "icons/win7/Games/Chess_128.ico",
+        "904045c4ff8847b4b6f4145d1530372286d3fbd4"
+      ],
+      "W7-281": [
+        "icons/win7/Games/ChkrRes_1009.ico",
+        "416c9eda2886702edc9ac17d1a79f48b94960131"
+      ],
+      "W7-282": [
+        "icons/win7/Games/FreeCell_121.ico",
+        "84dce4f18eb04545d185fa36f38773ef06b8327b"
+      ],
+      "W7-283": [
+        "icons/win7/Games/Hearts_108.ico",
+        "8ca67643a2f62db2dfe822b77e26fdf32d5dd8c8"
+      ],
+      "W7-284": [
+        "icons/win7/Games/Mahjong_102.ico",
+        "3a61bdb1b881fbaa301b8a49e456031b85dee7db"
+      ],
+      "W7-285": [
+        "icons/win7/Games/MineSweeper_111.ico",
+        "0e5aea6ed628d805de62e599bf562457bb0b7ba1"
+      ],
+      "W7-286": [
+        "icons/win7/Games/MoreGames_IDI_MOREGAMES.ico",
+        "3a2305483c1a26dce92a55309209d3497924629c"
+      ],
+      "W7-287": [
+        "icons/win7/Games/PurblePlace_102.ico",
+        "e25122db5d18a49fc7c4c7fc6450be6cafdf8023"
+      ],
+      "W7-288": [
+        "icons/win7/Games/ShvlRes_1009.ico",
+        "dae797998e16b136b2255dd7a9f58e86aabcddb4"
+      ],
+      "W7-289": [
+        "icons/win7/Games/Solitaire_108.ico",
+        "fa3d6ce0b6f92495a5d627ba8df69f31bd7b010b"
+      ],
+      "W7-290": [
+        "icons/win7/Games/SpiderSolitaire_108.ico",
+        "dd7f023d00965744cb72836e5a9351fa733ad9be"
+      ],
+      "W7-291": [
+        "icons/win7/Imaging Devices/WLXPhotoAcq_1075.ico",
+        "747e90eedd965b855af737c45bb235b8b6cef17d"
+      ],
+      "W7-292": [
+        "icons/win7/Imaging Devices/WLXPhotoAcq_1076.ico",
+        "4c3207931f1e4e93b3aaad6027e6c72aedbe410f"
+      ],
+      "W7-293": [
+        "icons/win7/Imaging Devices/WLXPhotoAcq_1077.ico",
+        "669bc9c089a0dc6de3f6cf54e09ca9c97adef724"
+      ],
+      "W7-294": [
+        "icons/win7/Imaging Devices/WLXPhotoAcq_1081.ico",
+        "802f952c5ef11ffbe8b21390df93b58fead94af9"
+      ],
+      "W7-295": [
+        "icons/win7/Internet Explorer/hmmapi_1.ico",
+        "92b10c7260b61326b88e51d9dd3143542111aa05"
+      ],
+      "W7-296": [
+        "icons/win7/Internet Explorer/iedvtool_3000.ico",
+        "045d044c8ee1b456d8c3a200c02a6e1492fd0274"
+      ],
+      "W7-297": [
+        "icons/win7/Internet Explorer/iexplore_7.ico",
+        "4cdb2ae18c613d26214a78c52a8933c8a40a0005"
+      ],
+      "W7-298": [
+        "icons/win7/Internet Explorer/iexplore_32528.ico",
+        "4cdb2ae18c613d26214a78c52a8933c8a40a0005"
+      ],
+      "W7-299": [
+        "icons/win7/Internet Explorer/iexplore_32529.ico",
+        "657267d75ee636cdf14e44cc3638efe3ea45e715"
+      ],
+      "W7-300": [
+        "icons/win7/Internet Explorer/iexplore_32534.ico",
+        "82079c0480e13037db4dd16a9087499c3e2d91a8"
+      ],
+      "W7-301": [
+        "icons/win7/Internet Explorer/iexplore_32536.ico",
+        "de582faba32eda3365658341a91128443432502d"
+      ],
+      "W7-302": [
+        "icons/win7/Internet Explorer/iexplore_32537.ico",
+        "6237fdc1de75a1eb1ef4a9f41927f63523eb73a2"
+      ],
+      "W7-303": [
+        "icons/win7/Internet Explorer/iexplore_32538.ico",
+        "21c5de532e1414090611a7e1cf82310eafdd736c"
+      ],
+      "W7-304": [
+        "icons/win7/Internet Explorer/iexplore_32539.ico",
+        "6be5d4759d3eb33cdb92ee70f3b090bd785fe9f6"
+      ],
+      "W7-305": [
+        "icons/win7/Internet Explorer/iexplore_32542.ico",
+        "559d0b49475d0393b8cdd2434cb28e5ef334eb64"
+      ],
+      "W7-306": [
+        "icons/win7/Internet Explorer/iexplore_32546.ico",
+        "c4701c5b761013dc256a0e18796a0c6f9a941617"
+      ],
+      "W7-307": [
+        "icons/win7/Internet Explorer/iexplore_32552.ico",
+        "70807c8844fefdcfe6ec28e4647b2b74947201e4"
+      ],
+      "W7-308": [
+        "icons/win7/Internet Explorer/iexplore_32553.ico",
+        "00affaf093f0c02c5fcf86ccaaf28d6f7473cdc9"
+      ],
+      "W7-309": [
+        "icons/win7/Internet Explorer/iexplore_32554.ico",
+        "b19c4f8d3fd0a180965037c136aaf64992de830c"
+      ],
+      "W7-310": [
+        "icons/win7/Libraries/imageres_148.ico",
+        "24d42dbe87d7be389ce3e067570a10c1774d6564"
+      ],
+      "W7-311": [
+        "icons/win7/Libraries/imageres_1001.ico",
+        "df8025a297cc606523f1de3f602ecbff533bb588"
+      ],
+      "W7-312": [
+        "icons/win7/Libraries/imageres_1002.ico",
+        "9cf7d9fe1620f1ec5c14bacd59555a6e012ae046"
+      ],
+      "W7-313": [
+        "icons/win7/Libraries/imageres_1003.ico",
+        "19bb5f911a5835f8a89e2802cf1da0e391fcca72"
+      ],
+      "W7-314": [
+        "icons/win7/Libraries/imageres_1004.ico",
+        "5894296f456ac2909af032f4b04c154196a68530"
+      ],
+      "W7-315": [
+        "icons/win7/Libraries/imageres_1005.ico",
+        "2f1c972433dc423e6c28cdc24143a6e4f7cf92f7"
+      ],
+      "W7-316": [
+        "icons/win7/Libraries/imageres_1008.ico",
+        "be21464e689142011e08c235053442354cb82bdf"
+      ],
+      "W7-317": [
+        "icons/win7/Libraries/imageres_1014.ico",
+        "df8025a297cc606523f1de3f602ecbff533bb588"
+      ],
+      "W7-318": [
+        "icons/win7/Media Center/ehres_1.ico",
+        "469eb8cf50c9ce28d154bb70897c29506b5a7ef0"
+      ],
+      "W7-319": [
+        "icons/win7/Media Center/ehres_2.ico",
+        "785b5445d8175dada870ecb3d0440430c33460d3"
+      ],
+      "W7-320": [
+        "icons/win7/Media Center/ehres_3.ico",
+        "fabd72a1879bae091de16e213623453c058baeec"
+      ],
+      "W7-321": [
+        "icons/win7/Media Center/ehres_4.ico",
+        "9d805e67fc9966786966c2b7958d851571d4222d"
+      ],
+      "W7-322": [
+        "icons/win7/Media Center/ehres_5.ico",
+        "9c764c704370468f6171a27cfddb6658a5ac76f2"
+      ],
+      "W7-323": [
+        "icons/win7/Media Center/ehres_6.ico",
+        "0df159e2450de1adfa58466285035c442e2731ef"
+      ],
+      "W7-324": [
+        "icons/win7/Media Center/ehres_7.ico",
+        "15f9a2595861e863cc90e0e563844fc62623e82c"
+      ],
+      "W7-325": [
+        "icons/win7/Media Center/ehres_8.ico",
+        "cdaf864029769484f4102920a4846448a0c4465a"
+      ],
+      "W7-326": [
+        "icons/win7/Media Center/ehres_9.ico",
+        "c9c02548f1976ca896fc5c8270969a9e08b6b849"
+      ],
+      "W7-327": [
+        "icons/win7/Media Center/ehres_10.ico",
+        "c3977c726c2acbe2ad50bc64684dc89b4cf19176"
+      ],
+      "W7-328": [
+        "icons/win7/Media Center/ehres_EHTRAY.ICON.DOWNLOADING.ico",
+        "263ac0e158dfd339ef22c0930c97b82e7f837442"
+      ],
+      "W7-329": [
+        "icons/win7/Media Center/ehres_EHTRAY.ICON.RECORDING.ico",
+        "9785f00406042eaf1f0baa111168192aaeefa4b3"
+      ],
+      "W7-330": [
+        "icons/win7/Media Center/ehres_EHTRAY.ICON.SHUTDOWN.ico",
+        "469eb8cf50c9ce28d154bb70897c29506b5a7ef0"
+      ],
+      "W7-331": [
+        "icons/win7/Media Center/ehres_EHTRAY.ICON.WARNING.ico",
+        "66c71ff1a6c0c54fe258a9ac76386156feafb4e6"
+      ],
+      "W7-332": [
+        "icons/win7/Media Center/ehres_EHTRAY.LOG.ICON.ico",
+        "e5a0cdd806fafeec08473c8e5514c973d47fec50"
+      ],
+      "W7-333": [
+        "icons/win7/Network and Sharing Center/netcenter_1.ico",
+        "b54b38365bc329014e1772ee13e0897779936df4"
+      ],
+      "W7-334": [
+        "icons/win7/Network and Sharing Center/netcenter_6.ico",
+        "5abd27860f8c90acb3cd7fa15f5ada7ea1c2588f"
+      ],
+      "W7-335": [
+        "icons/win7/Network and Sharing Center/netcenter_7.ico",
+        "1d3336d26becf158b8b765a007eb0ca9f7bd2d22"
+      ],
+      "W7-336": [
+        "icons/win7/Network and Sharing Center/netcenter_8.ico",
+        "04115f4742c26a1d303d87b5fad92b34a21f2a34"
+      ],
+      "W7-337": [
+        "icons/win7/Network and Sharing Center/netcenter_11.ico",
+        "91dd1bc6213fa9662ef38f55869b05f5fbf2f2a6"
+      ],
+      "W7-338": [
+        "icons/win7/Network and Sharing Center/netcenter_12.ico",
+        "169ddccb1a1cf6ad3fa86abe13ff812a144f8487"
+      ],
+      "W7-339": [
+        "icons/win7/Network and Sharing Center/netcenter_14.ico",
+        "b1012fec3822b96626db61937d37600627674061"
+      ],
+      "W7-340": [
+        "icons/win7/Network and Sharing Center/netcenter_15.ico",
+        "c398fe43b5e04cb0c15400d2836008ba05bda43a"
+      ],
+      "W7-341": [
+        "icons/win7/Network and Sharing Center/netcenter_16.ico",
+        "d77e515fe3b3f8f43fa7da1374a16facfc8b0ce6"
+      ],
+      "W7-342": [
+        "icons/win7/Network and Sharing Center/netcenter_17.ico",
+        "0debb327384a74b42e361004399bac80d0bd2414"
+      ],
+      "W7-343": [
+        "icons/win7/Network and Sharing Center/netcenter_18.ico",
+        "d8eaf79f7e19a6227653264dadaf19e729f06eec"
+      ],
+      "W7-344": [
+        "icons/win7/Network and Sharing Center/netcenter_19.ico",
+        "aa2f0e6f531beb0ffb2004afe959dd73e2fbc661"
+      ],
+      "W7-345": [
+        "icons/win7/Network and Sharing Center/netcenter_22.ico",
+        "268c78c85f6cb9bac8ccb6ff4ab0c2c8045900f8"
+      ],
+      "W7-346": [
+        "icons/win7/Network and Sharing Center/netcenter_23.ico",
+        "64b2528117dcc553b18568ff353942bec01e19a4"
+      ],
+      "W7-347": [
+        "icons/win7/Network and Sharing Center/netcenter_27.ico",
+        "5570713ee60fa8f343e0f45d00afbe017606f687"
+      ],
+      "W7-348": [
+        "icons/win7/Network and Sharing Center/netcenter_28.ico",
+        "105e334c7e36895c1aa0e156afafe86262bde8e0"
+      ],
+      "W7-349": [
+        "icons/win7/Network and Sharing Center/netcenter_504.ico",
+        "ff1aaffb1177895e968701a048d807de519033ee"
+      ],
+      "W7-350": [
+        "icons/win7/Network and Sharing Center/netcenter_505.ico",
+        "1e366c1ad55f59d4f5d7203f0be25753cafb7c51"
+      ],
+      "W7-351": [
+        "icons/win7/Network and Sharing Center/netcenter_506.ico",
+        "ecd539390797e6adefee2380776ff6551d85978a"
+      ],
+      "W7-352": [
+        "icons/win7/Printers/prnfldr_17.ico",
+        "f23c67c86e7819d0eee294350878aada1d2ccb05"
+      ],
+      "W7-353": [
+        "icons/win7/Printers/prnfldr_139.ico",
+        "0884085a586c4f562c9a38a08e4f5f69325ac437"
+      ],
+      "W7-354": [
+        "icons/win7/Printers/prnfldr_168.ico",
+        "f242cb079058813a94575c0578f721c610c7a2b6"
+      ],
+      "W7-355": [
+        "icons/win7/Printers/prnfldr_240.ico",
+        "ad5e1cb9129799f14aa6e712854409898fbfade8"
+      ],
+      "W7-356": [
+        "icons/win7/Printers/prnfldr_242.ico",
+        "8ce9179494bb9470518b9a220f01bafa733789a8"
+      ],
+      "W7-357": [
+        "icons/win7/Printers/prnfldr_244.ico",
+        "30f016f4fc89762c1dacb9401f1c3d1cf40d4025"
+      ],
+      "W7-358": [
+        "icons/win7/Printers/prnfldr_5000.ico",
+        "8c4beecdb597ce4ab280a05fec9cc5296126eaf1"
+      ],
+      "W7-359": [
+        "icons/win7/Printers/prnfldr_5001.ico",
+        "1077d61d944f136bf5378994b9d404b05ebfae95"
+      ],
+      "W7-360": [
+        "icons/win7/Printers/prnfldr_5002.ico",
+        "7dce60f45dc7706573e3968d7b25946fa87abe43"
+      ],
+      "W7-361": [
+        "icons/win7/Printers/prnfldr_5003.ico",
+        "50f4d1a4a9a14f8795590187a3e63ccbb7ca73b5"
+      ],
+      "W7-362": [
+        "icons/win7/Printers/prnfldr_5004.ico",
+        "32ce91ad6f566e1dc3e41bdcdc137666914357d8"
+      ],
+      "W7-363": [
+        "icons/win7/Printers/prnfldr_5005.ico",
+        "f692cab25507f9a905fb1e89a29fe4b27cab19f6"
+      ],
+      "W7-364": [
+        "icons/win7/Printers/prnfldr_5006.ico",
+        "f692cab25507f9a905fb1e89a29fe4b27cab19f6"
+      ],
+      "W7-365": [
+        "icons/win7/Printers/prnfldr_5007.ico",
+        "73d6324bcb979a4578c649870c2a83c8b8bb953a"
+      ],
+      "W7-366": [
+        "icons/win7/Shell32.dll/explorer_258.ico",
+        "1426a952d2f0350f52afccb1ec766e302421d40b"
+      ],
+      "W7-367": [
+        "icons/win7/Shell32.dll/explorer_259.ico",
+        "cb9234e87a6a637a29acb8537a6e9bbdbb21fed5"
+      ],
+      "W7-368": [
+        "icons/win7/Shell32.dll/explorer_ICO_MYCOMPUTER.ico",
+        "3e935e3815e81765e6037172a023b39fb6d77eef"
+      ],
+      "W7-369": [
+        "icons/win7/Shell32.dll/imageres_20.ico",
+        "5b9e0248860bb0e642583c3bb28f591073656f70"
+      ],
+      "W7-370": [
+        "icons/win7/Shell32.dll/imageres_54.ico",
+        "4f85a96ec5e5c5ee9f488c9d85e3a9727a707794"
+      ],
+      "W7-371": [
+        "icons/win7/Shell32.dll/imageres_55.ico",
+        "3748bc9732d966d5758882036e876139e40de58b"
+      ],
+      "W7-372": [
+        "icons/win7/Shell32.dll/imageres_85.ico",
+        "b6370782b75c68897619c18a85636e83c71f9751"
+      ],
+      "W7-373": [
+        "icons/win7/Shell32.dll/imageres_109.ico",
+        "76d3342f1624d5beeabb51ebc3207fd4b9f1fc8c"
+      ],
+      "W7-374": [
+        "icons/win7/Shell32.dll/shell32_2.ico",
+        "a5f8c9da3b3336c93ddd13ee21b9a9a0da969b10"
+      ],
+      "W7-375": [
+        "icons/win7/Shell32.dll/shell32_16.ico",
+        "365c13826ebb73c62fb0a2ded56e8421352aad90"
+      ],
+      "W7-376": [
+        "icons/win7/Shell32.dll/shell32_17.ico",
+        "f23c67c86e7819d0eee294350878aada1d2ccb05"
+      ],
+      "W7-377": [
+        "icons/win7/Shell32.dll/shell32_18.ico",
+        "4f6f1d5efc93bd3f2263d0b610b7824a1f759941"
+      ],
+      "W7-378": [
+        "icons/win7/Shell32.dll/shell32_22.ico",
+        "eb8e701f6959eceba470ae9b37d4ccd3c3bf95c1"
+      ],
+      "W7-379": [
+        "icons/win7/Shell32.dll/shell32_23.ico",
+        "79475a15fd63591900005e922f9008dfced7b753"
+      ],
+      "W7-380": [
+        "icons/win7/Shell32.dll/shell32_24.ico",
+        "cbea874aac8734cbcbf56fc7ad348c1f344c576a"
+      ],
+      "W7-381": [
+        "icons/win7/Shell32.dll/shell32_25.ico",
+        "3effc4fe38bfdf28dc274d61804214128eb5db1f"
+      ],
+      "W7-382": [
+        "icons/win7/Shell32.dll/shell32_27.ico",
+        "34595bad92b550775d0b1cdc53d00104402a531c"
+      ],
+      "W7-383": [
+        "icons/win7/Shell32.dll/shell32_40.ico",
+        "3a6be9ec2e919f3f642bd7d8ef5a352277c74097"
+      ],
+      "W7-384": [
+        "icons/win7/Shell32.dll/shell32_41.ico",
+        "3d5a24cfc552f0fcf495fd6cd1934bc9f519c8ff"
+      ],
+      "W7-385": [
+        "icons/win7/Shell32.dll/shell32_47.ico",
+        "142a2cd619fdb9ddfbfc96c90ab09ce6f37bc80b"
+      ],
+      "W7-386": [
+        "icons/win7/Shell32.dll/shell32_151.ico",
+        "8bb439f81ce0399f30f9498a3b168fd015cdc2d2"
+      ],
+      "W7-387": [
+        "icons/win7/Shell32.dll/shell32_152.ico",
+        "835269104ac2526200b6cebd3c8868853099d519"
+      ],
+      "W7-388": [
+        "icons/win7/Shell32.dll/shell32_153.ico",
+        "a628b08fcd58f99f34699717d9327c2d9127e488"
+      ],
+      "W7-389": [
+        "icons/win7/Shell32.dll/shell32_154.ico",
+        "39de9744220c9278b5f8ad85c93885d073a1c5f3"
+      ],
+      "W7-390": [
+        "icons/win7/Shell32.dll/shell32_155.ico",
+        "e50a3fefdb0bb36d0ebe07775c20b6fe996821ac"
+      ],
+      "W7-391": [
+        "icons/win7/Shell32.dll/shell32_156.ico",
+        "e935cb8f8e4e10fc1c5da2ebcbb788afd88b656a"
+      ],
+      "W7-392": [
+        "icons/win7/Shell32.dll/shell32_157.ico",
+        "fcb26e1426e7df28e7b7daa9b067ebaebe7a5855"
+      ],
+      "W7-393": [
+        "icons/win7/Shell32.dll/shell32_231.ico",
+        "8472720ff66ce7f53fee5da36eb31ae5f2021c28"
+      ],
+      "W7-394": [
+        "icons/win7/Shell32.dll/shell32_240.ico",
+        "ad5e1cb9129799f14aa6e712854409898fbfade8"
+      ],
+      "W7-395": [
+        "icons/win7/Shell32.dll/shell32_252.ico",
+        "5171e7f4373c0d50679e59236ea6e3c132c90441"
+      ],
+      "W7-396": [
+        "icons/win7/Shell32.dll/shell32_253.ico",
+        "b2ec9176c6243a10b96b42fa807dc564dce3dd3c"
+      ],
+      "W7-397": [
+        "icons/win7/Shell32.dll/shell32_260.ico",
+        "c2cba5f47bbc4abd0778209c7744dade39ad1d1c"
+      ],
+      "W7-398": [
+        "icons/win7/Shell32.dll/shell32_261.ico",
+        "19bb354adb225091f08b22b67b2e2a995dcbeadd"
+      ],
+      "W7-399": [
+        "icons/win7/Shell32.dll/shell32_262.ico",
+        "384294ff75793a5fca3f9d0284274bdffe1b851a"
+      ],
+      "W7-400": [
+        "icons/win7/Shell32.dll/shell32_264.ico",
+        "e5cd1fb4065262ea8be49af2fcbd964efe50a86d"
+      ],
+      "W7-401": [
+        "icons/win7/Shell32.dll/shell32_265.ico",
+        "0cde234d725502a4b8eac258dacdc0ba5686239c"
+      ],
+      "W7-402": [
+        "icons/win7/Shell32.dll/shell32_267.ico",
+        "9e83a65bd6eae1b055c4537f37f23d3ba752a165"
+      ],
+      "W7-403": [
+        "icons/win7/Shell32.dll/shell32_268.ico",
+        "6f52639bf139f1e4740dbd8d8d6f758ac982fd38"
+      ],
+      "W7-404": [
+        "icons/win7/Shell32.dll/shell32_269.ico",
+        "e47a4d3de1287b4157ca55e783c0824853231cdd"
+      ],
+      "W7-405": [
+        "icons/win7/Shell32.dll/shell32_270.ico",
+        "e6d2e5de75a84d71480d92eef459cef6b5367c6a"
+      ],
+      "W7-406": [
+        "icons/win7/Shell32.dll/shell32_271.ico",
+        "09b98f81c90cabcbcc238132985ff0840b01aa74"
+      ],
+      "W7-407": [
+        "icons/win7/Shell32.dll/shell32_272.ico",
+        "b758c5dd129c044beea673420fa39cbd2dee551f"
+      ],
+      "W7-408": [
+        "icons/win7/Shell32.dll/shell32_274.ico",
+        "ad57a755c296190e559bbee1983e790d7d09cadb"
+      ],
+      "W7-409": [
+        "icons/win7/Shell32.dll/shell32_275.ico",
+        "f2ce3c157294efb5392b70a1cd01d7fbff878f87"
+      ],
+      "W7-410": [
+        "icons/win7/Shell32.dll/shell32_276.ico",
+        "b201203514c8b5f83bc64d75af489f2324c52864"
+      ],
+      "W7-411": [
+        "icons/win7/Shell32.dll/shell32_278.ico",
+        "82e606cab561797729c83619e516fdda99f859f4"
+      ],
+      "W7-412": [
+        "icons/win7/Shell32.dll/shell32_279.ico",
+        "e47a4d3de1287b4157ca55e783c0824853231cdd"
+      ],
+      "W7-413": [
+        "icons/win7/Shell32.dll/shell32_283.ico",
+        "9f0bb97c2635bcb8af97df055679f77925a661c7"
+      ],
+      "W7-414": [
+        "icons/win7/Shell32.dll/shell32_292.ico",
+        "a3fd8cc830301451de4f0d9c80b856734929e38d"
+      ],
+      "W7-415": [
+        "icons/win7/Shell32.dll/shell32_294.ico",
+        "9774ab9230afdb46df34b42de8b38e0da96987e8"
+      ],
+      "W7-416": [
+        "icons/win7/Shell32.dll/shell32_302.ico",
+        "f22a4a0e70be9a9c6a3ad41f80e833b8946cdea8"
+      ],
+      "W7-417": [
+        "icons/win7/Shell32.dll/shell32_319.ico",
+        "5988429b3907b76ddc6c601b0d0d2a8c8d84113f"
+      ],
+      "W7-418": [
+        "icons/win7/Shell32.dll/shell32_320.ico",
+        "c2cba5f47bbc4abd0778209c7744dade39ad1d1c"
+      ],
+      "W7-419": [
+        "icons/win7/Shell32.dll/shell32_1003.ico",
+        "7dce60f45dc7706573e3968d7b25946fa87abe43"
+      ],
+      "W7-420": [
+        "icons/win7/Shell32.dll/shell32_16715.ico",
+        "6abaf02d60a24d3ce4e4a59e29bbfa009d9ce64b"
+      ],
+      "W7-421": [
+        "icons/win7/Shell32.dll/shell32_16739.ico",
+        "23c6f77db4061bf9bb986999df97ff84fbaefe49"
+      ],
+      "W7-422": [
+        "icons/win7/Shell32.dll/shell32_16741.ico",
+        "6bc6bce319ab61d67d12ad3d866ed8cc0be99355"
+      ],
+      "W7-423": [
+        "icons/win7/Shell32.dll/shell32_16767.ico",
+        "9fce11ef3bc7bdeb4386f2549bae2612840c9ede"
+      ],
+      "W7-424": [
+        "icons/win7/Shell32.dll/shell32_16769.ico",
+        "5a3ef2a75a24764c5d9dd4ec773ff5fa28deae18"
+      ],
+      "W7-425": [
+        "icons/win7/Shell32.dll/shell32_16771.ico",
+        "55a07f6cad7d26443ef59317bd79248e9cdb0b18"
+      ],
+      "W7-426": [
+        "icons/win7/Shell32.dll/shell32_16772.ico",
+        "5e4d653af967d0cc2e511e315871469c9eb65e60"
+      ],
+      "W7-427": [
+        "icons/win7/Shell32.dll/shell32_16782.ico",
+        "db62394708195292550ec88c32386bc1d33515ee"
+      ],
+      "W7-428": [
+        "icons/win7/Shell32.dll/shell32_16783.ico",
+        "bcd2a17bd19cc891c0d8b46b235c55cf5d8d7350"
+      ],
+      "W7-429": [
+        "icons/win7/Shell32.dll/shell32_16784.ico",
+        "5269c8e45b751c64fc631234febf162a61aa56be"
+      ],
+      "W7-430": [
+        "icons/win7/Shell32.dll/shell32_16785.ico",
+        "09130aeef2272bc8bc9ebe80a5bfac7f95004ab2"
+      ],
+      "W7-431": [
+        "icons/win7/Shell32.dll/shell32_16786.ico",
+        "c8fb55b1df04f8f75b21dddeef43444d444c8430"
+      ],
+      "W7-432": [
+        "icons/win7/Special Folders/imageres_8.ico",
+        "1d82b6b2525bc68718e11c9702c6566e21d34181"
+      ],
+      "W7-433": [
+        "icons/win7/Special Folders/imageres_108.ico",
+        "7b74d2ecd1fa06a0205e28a9602010eee51802d1"
+      ],
+      "W7-434": [
+        "icons/win7/Special Folders/imageres_112.ico",
+        "801948f822cbbd30ba262bedd11274cff3f672dc"
+      ],
+      "W7-435": [
+        "icons/win7/Special Folders/imageres_113.ico",
+        "7f1039f813bf46e9ea78ce22243ddd0e6ace7bca"
+      ],
+      "W7-436": [
+        "icons/win7/Special Folders/imageres_115.ico",
+        "1d0adcb7ee2b45ecef8f03cc7c30516b03f1dacf"
+      ],
+      "W7-437": [
+        "icons/win7/Special Folders/imageres_123.ico",
+        "3b78eb8788c77f59f5f1f3334b98cb17d05a82d6"
+      ],
+      "W7-438": [
+        "icons/win7/Special Folders/imageres_129.ico",
+        "3fadac314e714e422bcbdd0823fabaa04a0ac9c8"
+      ],
+      "W7-439": [
+        "icons/win7/Special Folders/imageres_162.ico",
+        "fc912e1e9729ef2c0792827a79c4febb6822929c"
+      ],
+      "W7-440": [
+        "icons/win7/Special Folders/imageres_184.ico",
+        "7e342958197267d3dfd034a5c3cea179d884a3c9"
+      ],
+      "W7-441": [
+        "icons/win7/Special Folders/imageres_185.ico",
+        "52974bb1f8564203cec34e23a481bac63140abaf"
+      ],
+      "W7-442": [
+        "icons/win7/Special Folders/imageres_186.ico",
+        "6279207350c65096f338ffa9664cfad870fa225f"
+      ],
+      "W7-443": [
+        "icons/win7/Special Folders/imageres_189.ico",
+        "0c4e25b495253d8a1e0d17a56346092ea5dba99e"
+      ],
+      "W7-444": [
+        "icons/win7/Standard Folders/imageres_3.ico",
+        "5c7aa43e24d6b4635c57f105b82252ab76927b4e"
+      ],
+      "W7-445": [
+        "icons/win7/Standard Folders/imageres_5.ico",
+        "0c8cec3af4b59f0507e3d31fbcaae9dc9e0a598f"
+      ],
+      "W7-446": [
+        "icons/win7/Standard Folders/imageres_6.ico",
+        "abe154e21de4043e9d420938ec32c52c74b93996"
+      ],
+      "W7-447": [
+        "icons/win7/Standard Folders/imageres_9.ico",
+        "620a9a795c2bda8dfc8ce07e32b8e503afc3ca54"
+      ],
+      "W7-448": [
+        "icons/win7/Standard Folders/imageres_10.ico",
+        "96c55f73cc719daf4ccd5cee8aae0422ee25e5b0"
+      ],
+      "W7-449": [
+        "icons/win7/Standard Folders/imageres_18.ico",
+        "f9b3b0ebc43f2972487aa51020dc7685a7d4af56"
+      ],
+      "W7-450": [
+        "icons/win7/Standard Folders/imageres_77.ico",
+        "3fadac314e714e422bcbdd0823fabaa04a0ac9c8"
+      ],
+      "W7-451": [
+        "icons/win7/Standard Folders/imageres_143.ico",
+        "f3440a5159cf416e16575a1eb67917db7300f7d6"
+      ],
+      "W7-452": [
+        "icons/win7/Standard Folders/imageres_166.ico",
+        "50433aa54ccdeef83a917903cb7d52be246928af"
+      ],
+      "W7-453": [
+        "icons/win7/Standard Folders/imageres_174.ico",
+        "b39623c906a512ac64423a8503682a278ade6a32"
+      ],
+      "W7-454": [
+        "icons/win7/Standard Folders/imageres_178.ico",
+        "5b90c5258f6d553c85f9aa8a7fbd5838ccc7d6ff"
+      ],
+      "W7-455": [
+        "icons/win7/Standard Folders/imageres_183.ico",
+        "439b7e527050aeefa3ed48218c97c3befd4fa80b"
+      ],
+      "W7-456": [
+        "icons/win7/Standard Folders/imageres_1020.ico",
+        "1d0adcb7ee2b45ecef8f03cc7c30516b03f1dacf"
+      ],
+      "W7-457": [
+        "icons/win7/Standard Folders/imageres_1025.ico",
+        "aef6ae99b734a3868eaa9edeefae22f5c78fb536"
+      ],
+      "W7-458": [
+        "icons/win7/Tasks/DxpTaskSync_50.ico",
+        "f47ab6c0af939abcbfbf74520a5182938967fc8d"
+      ],
+      "W7-459": [
+        "icons/win7/Tasks/DxpTaskSync_52.ico",
+        "fad26c1827045f2aba9d8014d688c133a42e9bc2"
+      ],
+      "W7-460": [
+        "icons/win7/Tasks/DxpTaskSync_53.ico",
+        "c61db4ba014998f7c6f8e934f252c94411e1456a"
+      ],
+      "W7-461": [
+        "icons/win7/Tasks/DxpTaskSync_60.ico",
+        "69ef8027af54523c442f2bcb62dc1822fa82c48e"
+      ],
+      "W7-462": [
+        "icons/win7/Tasks/DxpTaskSync_61.ico",
+        "ecd539390797e6adefee2380776ff6551d85978a"
+      ],
+      "W7-463": [
+        "icons/win7/Tasks/DxpTaskSync_62.ico",
+        "a6986d9047893e905d36a9896fc8a015d95cb2c2"
+      ],
+      "W7-464": [
+        "icons/win7/Tasks/DxpTaskSync_65.ico",
+        "157aec5d896b474570e40f649bc2de307b8a98f9"
+      ],
+      "W7-465": [
+        "icons/win7/Windows Defender/MsMpRes_103.ico",
+        "2e25d7a0a9694768e2c2b0c202b26fabc504601c"
+      ],
+      "W7-466": [
+        "icons/win7/Windows Defender/MsMpRes_132.ico",
+        "ddacd94ca45a522122ef81eb4eade60fdd320fb3"
+      ],
+      "W7-467": [
+        "icons/win7/Windows Defender/MsMpRes_134.ico",
+        "1c4f5bce40eaf47d6cde6869b3588d6853f9c4be"
+      ],
+      "W7-468": [
+        "icons/win7/Windows Defender/MsMpRes_151.ico",
+        "9db0cbaa3c3128d9dbe0ec56a8eb25edbb39a002"
+      ],
+      "W7-469": [
+        "icons/win7/Windows Defender/MsMpRes_334.ico",
+        "c7bc84c0cd54a3dda560b19a6f1d84d840f3a01a"
+      ],
+      "W7-470": [
+        "icons/win7/Windows DVD Maker/DVDMaker_128.ico",
+        "599d6238a99d55a5937a26386fe0557bf6287388"
+      ],
+      "W7-471": [
+        "icons/win7/Windows DVD Maker/DVDMaker_440.ico",
+        "654aec7c06ed5708b145710613f407abe95855bd"
+      ],
+      "W7-472": [
+        "icons/win7/Windows Journal/Journal_104.ico",
+        "2064e9a0ccd74f585d55381626d79ad47df5522d"
+      ],
+      "W7-473": [
+        "icons/win7/Windows Journal/Journal_105.ico",
+        "6a69224978f6875088c6fae4b84b6ba2f0cf717d"
+      ],
+      "W7-474": [
+        "icons/win7/Windows Journal/Journal_127.ico",
+        "98096fa2db95b7cd651befd0fb08eb3d334044da"
+      ],
+      "W7-475": [
+        "icons/win7/Windows Live Messenger/msgsres_1.ico",
+        "15896b8a41dab2ac54d1e68080ee2bd0e56a388c"
+      ],
+      "W7-476": [
+        "icons/win7/Windows Live Messenger/msgsres_712.ico",
+        "65a6f85d75632bd7e4f7a6ee5fb7fa42f25dfa21"
+      ],
+      "W7-477": [
+        "icons/win7/Windows Live Messenger/msgsres_713.ico",
+        "1c394630e15953df48d9adc0cf720914e65e01a0"
+      ],
+      "W7-478": [
+        "icons/win7/Windows Live Messenger/msgsres_714.ico",
+        "bfa32d867b1a020861060b8ccf0c380d34a0f918"
+      ],
+      "W7-479": [
+        "icons/win7/Windows Live Messenger/msgsres_722.ico",
+        "0454c0cfbb6370363ce96d78842e500ef9b268b2"
+      ],
+      "W7-480": [
+        "icons/win7/Windows Live Photo Gallery/WLXPhotoLibraryResources_238.ico",
+        "92f9966094394b96ea20ffad66766e55d1203ec3"
+      ],
+      "W7-481": [
+        "icons/win7/Windows Live Photo Gallery/WLXPhotoLibraryResources_2054.ico",
+        "454d207b9c34441f481911c4af957aed314d78fd"
+      ],
+      "W7-482": [
+        "icons/win7/Windows Live Photo Gallery/WLXPhotoLibraryResources_2057.ico",
+        "cd41329843e4a1feb710bc8a6ebedce1602da095"
+      ],
+      "W7-483": [
+        "icons/win7/Windows Live Photo Gallery/WLXPhotoLibraryResources_2059.ico",
+        "4e64f7099c78cb70104f4dbf0fb422a5114371df"
+      ],
+      "W7-484": [
+        "icons/win7/Windows Mail/MSOERES_2.ico",
+        "c2db00db54da51c6babd3af43e6dcfe1aad5daed"
+      ],
+      "W7-485": [
+        "icons/win7/Windows Mail/MSOERES_7.ico",
+        "84374d912e1edb0a2a0e57d7070bfd48e8bab493"
+      ],
+      "W7-486": [
+        "icons/win7/Windows Mail/MSOERES_15.ico",
+        "3ff679b6aefdd7bc229e6bd38d25ae11a766c4b5"
+      ],
+      "W7-487": [
+        "icons/win7/Windows Mail/MSOERES_19.ico",
+        "411862fca9e4d89aa58e2a70f9b1822027ece574"
+      ],
+      "W7-488": [
+        "icons/win7/Windows Mail/MSOERES_20.ico",
+        "730f9b212abfd55fc1e41963e90aad51c21681cb"
+      ],
+      "W7-489": [
+        "icons/win7/Windows Mail/MSOERES_23.ico",
+        "87cad7a6d7d65e5f8f68973f5b352468c2c92aba"
+      ],
+      "W7-490": [
+        "icons/win7/Windows Mail/MSOERES_41.ico",
+        "3ad0a6d0384af2a1de633fe7af8c7c0b82873340"
+      ],
+      "W7-491": [
+        "icons/win7/Windows Mail/MSOERES_42.ico",
+        "a6327efa57d23ff7dae711b971a5f1a1f0e3fff4"
+      ],
+      "W7-492": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_50.ico",
+        "dfc5da31a37a0efff72f6d191c6ef9f716b97a2f"
+      ],
+      "W7-493": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_141.ico",
+        "8a2667356838e366628cb2c1bec6dc1c5125adad"
+      ],
+      "W7-494": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_142.ico",
+        "7684a23f0c4204e6f4d576246e6fd15483c1829a"
+      ],
+      "W7-495": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_143.ico",
+        "0eed205b8f2c6cb89aa5dbfef604fd6305056ac7"
+      ],
+      "W7-496": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_144.ico",
+        "2de68857b645f98f01c35bca1a50d00d449a55b9"
+      ],
+      "W7-497": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_151.ico",
+        "c3a9ef66e0c3c9f0e44e083f6293ca85f96ff960"
+      ],
+      "W7-498": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_152.ico",
+        "d6ba03202ac9459698d16eebba958656bf393839"
+      ],
+      "W7-499": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_153.ico",
+        "cecfd4e58be7124c9f227c8dc5e7423e5ba063dc"
+      ],
+      "W7-500": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_154.ico",
+        "346f7c424dc414d00b7a969a37d12e1f34c917a4"
+      ],
+      "W7-501": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_155.ico",
+        "7cb0a9517b95d8ed9f582d8cc166adab88e1e091"
+      ],
+      "W7-502": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_156.ico",
+        "0bb44b5093ee8060c2aba3a6c72e865eb49c720a"
+      ],
+      "W7-503": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_157.ico",
+        "fe8b7e6afe6bfcab1a9b3b6757fcb404ea7dbb3a"
+      ],
+      "W7-504": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_161.ico",
+        "8412f4a825105b20a6669dc1eb25ff33a802f0d8"
+      ],
+      "W7-505": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_162.ico",
+        "5fbebb966ba573ead738ac8793a416050715853c"
+      ],
+      "W7-506": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_163.ico",
+        "405dac07a7872b4b1b906f8186afdd72782941c1"
+      ],
+      "W7-507": [
+        "icons/win7/Windows Media Player/DXPTaskRingtone_164.ico",
+        "a8bedee1f5ec18753f722f9adee8cf7b5a34594e"
+      ],
+      "W7-508": [
+        "icons/win7/Windows Media Player/player.ico",
+        "16a7d47a7f20211f7190ccfa41e2f328640b01ae"
+      ],
+      "W7-509": [
+        "icons/win7/Windows Media Player/WMPDMC_107.ico",
+        "04067c56df8b996c541bb9e6938e765a1425c7d9"
+      ],
+      "W7-510": [
+        "icons/win7/Windows Media Player/WMPDMC_116.ico",
+        "76183482f7d276c31d35e5060a7964bd123aa8f1"
+      ],
+      "W7-511": [
+        "icons/win7/Windows Media Player/wmplayer_120.ico",
+        "b12d1d594b0c5c5c66c7206901d6e0120d243473"
+      ],
+      "W7-512": [
+        "icons/win7/Windows Media Player/wmpnscfg_100.ico",
+        "4fa7edc96cb8b9f43c9ff199e7eab8fedb352f4e"
+      ],
+      "W7-513": [
+        "icons/win7/Windows PowerShell/powershell_ise_0.ico",
+        "34764b3b09e74086a0051596401372e77f1e85b4"
+      ],
+      "W7-514": [
+        "icons/win7/Windows PowerShell/powershell_ise_1.ico",
+        "0482e435ab4c45dc43c772d9504a8a6095835b14"
+      ],
+      "W7-515": [
+        "icons/win7/Windows PowerShell/powershell_MSH_MAIN.ico",
+        "86631324f381623388d0fafd2d73c5ae1359fc7b"
+      ],
+      "W7-516": [
+        "icons/win7/Windows PowerShell/powershell_MSH_SECURITY.ico",
+        "0aa11972d82c19a6423badae3aec7de079364260"
+      ],
+      "W7-517": [
+        "icons/win7/Windows Sidebar/sidebar_100.ico",
+        "b0c4575efc93aefacfb8a6dd7d94250e5593ccbc"
+      ],
+      "W7-518": [
+        "icons/win7/Windows Sidebar/sidebar_103.ico",
+        "38a6b6ac9de46cc832b318d606ec2f3e0fa22f54"
+      ],
+      "W7-519": [
+        "icons/win7/WMP12 Icons/WMP 12 1.ico",
+        "c60667e493a6cc2e9560f51307018af59e454026"
+      ],
+      "W7-520": [
+        "icons/win7/WMP12 Icons/WMP 12 2.ico",
+        "f0a55edae710c1bc9fce48361064e7d9ae90a32b"
+      ],
+      "W7-521": [
+        "icons/win7/WMP12 Icons/WMP 12 3.ico",
+        "55286a1806075950f48012c81d4f2c196f3e0169"
+      ],
+      "W7-522": [
+        "icons/win7/WMP12 Icons/WMP 12 4.ico",
+        "20e53a0c48af4a988c90086ae6cccb660c38257a"
+      ],
+      "W7-523": [
+        "icons/win7/WMP12 Icons/WMP 12 5.ico",
+        "94e0689ace358971608f0571e2ffc4f429cb77b8"
+      ],
+      "W7-524": [
+        "icons/win7/WMP12 Icons/WMP 12 6.ico",
+        "ef09de944882577f9da744e0eec06201171399e5"
+      ],
+      "W7-525": [
+        "icons/win7/WMP12 Icons/WMP 12 7.ico",
+        "f8a6078e1f1b613babd20e2e684b155a15fa7c10"
+      ],
+      "W7-526": [
+        "icons/win7/WMP12 Icons/WMP 12 8.ico",
+        "b47a81c26912e27de077733b844e77c27eaced54"
+      ],
+      "W7-527": [
+        "icons/win7/WMP12 Icons/WMP 12 9.ico",
+        "a81f4635ff86527b1ada91b7774e271d75ce6e82"
+      ],
+      "W7-528": [
+        "icons/win7/WMP12 Icons/WMP 12 10.ico",
+        "4c74fb0959e8baf3b1079d68daa665316d287b50"
+      ],
+      "W7-529": [
+        "icons/win7/WMP12 Icons/WMP 12 11.ico",
+        "035f83e1e0dc94ef596e2737c8bff28d4fd31273"
+      ],
+      "W7-530": [
+        "icons/win7/WMP12 Icons/WMP 12 13.ico",
+        "7a188f41308347071ef2c4ab7d3564dbffb878e0"
+      ],
+      "W7-531": [
+        "icons/win7/WMP12 Icons/WMP 12 14.ico",
+        "1a4353ed7cc9ed213d3ad98cd1039dbe2084fd38"
+      ],
+      "W7-532": [
+        "icons/win7/WMP12 Icons/WMP 12 15.ico",
+        "1fcfb9246fa929bcf43a39201f76c00bea15bc72"
+      ],
+      "W7-533": [
+        "icons/win7/WMP12 Icons/WMP 12 16.ico",
+        "b9335b9a2cac4f0efa645d87bc3eaa105f1ee47d"
+      ],
+      "W7-534": [
+        "icons/win7/WMP12 Icons/WMP 12 17.ico",
+        "a451646508d4a98a32e59140032beb67b43bf271"
+      ],
+      "W7-535": [
+        "icons/win7/WMP12 Icons/WMP 12 18.ico",
+        "49c24afed9b06043274d573a6dc1d4644c99d3bc"
+      ],
+      "W7-536": [
+        "icons/win7/WMP12 Icons/WMP 12 19.ico",
+        "984fe59e5f64339362116892a04d78c926c382e7"
+      ],
+      "W7-537": [
+        "icons/win7/WMP12 Icons/WMP 12 20.ico",
+        "095a65d2272ad2162c328551fd51e43412483c48"
+      ],
+      "W7-538": [
+        "icons/win7/WMP12 Icons/WMP 12 21.ico",
+        "4d6f9ee73007ed8ad110826b9a554c3f44b2514f"
+      ],
+      "W7-539": [
+        "icons/win7/WMP12 Icons/WMP 12 22.ico",
+        "f506ec20dbbb188ddab587bb8b4d0b54ce07161e"
+      ],
+      "W7-540": [
+        "icons/win7/WMP12 Icons/WMP 12 23.ico",
+        "52b67e15ae9ebe461d24ba2d6af31071b7da4d82"
+      ],
+      "W7-541": [
+        "icons/win7/WMP12 Icons/WMP 12 24.ico",
+        "0a821883a1d093fa5728b832b7e29a5fe04872e3"
+      ],
+      "W7-542": [
+        "icons/win7/WMP12 Icons/WMP 12 25.ico",
+        "54d934d570c7ef16ac01b1b23d21240160b2d6c1"
+      ],
+      "W7-543": [
+        "icons/win7/WMP12 Icons/WMP 12 26.ico",
+        "7402c1d76f4a1f04cf52bd5a88bd7efc81f2ffc4"
+      ],
+      "W7-544": [
+        "icons/win7/WMP12 Icons/WMP 12 27.ico",
+        "a53fe235a79cbe3bac832e7b1df4dacc70ee4d66"
+      ],
+      "W7-545": [
+        "icons/win7/WMP12 Icons/WMP 12 28.ico",
+        "c532139cf81c53bce03f943c4dff5cb4e4247ba2"
+      ],
+      "W7-546": [
+        "icons/win7/WMP12 Icons/WMP 12 29.ico",
+        "f22f8999b24723397a2b9bc904bc9e6a7c10e7d1"
+      ],
+      "W7-547": [
+        "icons/win7/WMP12 Icons/WMP 12 30.ico",
+        "b1d1606c978389a2718f8b3b4ad6c26eb6cc720d"
+      ],
+      "W7-548": [
+        "icons/win7/WMP12 Icons/WMP 12 31.ico",
+        "87073b8c013dd8963747da86f6539fe6cc490817"
+      ],
+      "W7-549": [
+        "icons/win7/WMP12 Icons/WMP 12 32.ico",
+        "5f54a18e68b5c7fa92c4f25b2935b4285089af59"
+      ],
+      "W7-550": [
+        "icons/win7/WMP12 Icons/WMP 12 33.ico",
+        "525b170416bf8b168233e668c5561b704228f1db"
+      ],
+      "W7-551": [
+        "icons/win7/WMP12 Icons/WMP 12 34.ico",
+        "1ae83e64bf17d1ed36b1d1ab679bd377924b1476"
+      ],
+      "W7-552": [
+        "icons/win7/WMP12 Icons/WMP 12 35.ico",
+        "afcd90a5d90cb044ee38f1863705b57944821d3e"
+      ],
+      "W7-553": [
+        "icons/win7/WMP12 Icons/WMP 12 36.ico",
+        "78c9d56feec58eb7e4a058a3ff09a6278b463d14"
+      ],
+      "W7-554": [
+        "icons/win7/WMP12 Icons/WMP 12 37.ico",
+        "b78cdd8614fab6833a716719a1309542025139f9"
+      ],
+      "W7-555": [
+        "icons/win7/WMP12 Icons/WMP 12 38.ico",
+        "a273208b9c4e8d92ac24840e26344d572d8174f2"
+      ],
+      "W7-556": [
+        "icons/win7/WMP12 Icons/WMP 12 39.ico",
+        "9104e27c8debf9ae604364a3b232b1b8df3eb829"
+      ],
+      "W7-557": [
+        "icons/win7/Wordpad/wordpad_128.ico",
+        "d413d136dea8ebb5bfb1b74fb6191e824da4a3f5"
+      ],
+      "W7-558": [
+        "icons/win7/Wordpad/wordpad_154.ico",
+        "f93bcccb1949eeb5e67d65f24adee4e20012c268"
+      ],
+      "W7-559": [
+        "icons/win7/Wordpad/wordpad_156.ico",
+        "c85fa42e032869eaa00dedcdb4e0f84c6cfb9285"
+      ],
+      "W7-560": [
+        "icons/win7/Wordpad/wordpad_157.ico",
+        "afc1a01464b1ef58a2bade2449e440745d576944"
+      ]
+    }
+  },
+  "XPIcons": {
+    "repo": "softwarehistorysociety/XPIcons",
+    "commit": "3887f20148463a100b2cc6fb053fc620fefd0858",
+    "files": {
+      "XP-AccessibilityWizard": [
+        "XP/AccessibilityWizard.png",
+        "0e32260d65d1084228384cf3dfe0a837968a4a0b"
+      ],
+      "XP-Activation": [
+        "XP/Activation.png",
+        "4e414954a0545b8199bd15be093d32d6cc956e1d"
+      ],
+      "XP-AdditionalSettings": [
+        "XP/AdditionalSettings.png",
+        "b2d1194075cd2764380b815f5a7b4078f4419698"
+      ],
+      "XP-AddressBook": [
+        "XP/AddressBook.png",
+        "d8b05fd7fb935c3ba6689381d0aeb0c1b50dbf2c"
+      ],
+      "XP-AdministrativeTools": [
+        "XP/AdministrativeTools.png",
+        "e29a753bbc1ae7ef7769dcebb12f6bf381152beb"
+      ],
+      "XP-Appearance": [
+        "XP/Appearance.png",
+        "20b48c2a9ac68d35a8ce4a82ec272a6164b397c5"
+      ],
+      "XP-AudioCD": [
+        "XP/AudioCD.png",
+        "e258f0bc4e6473da95e56395140d4fa04818f3a2"
+      ],
+      "XP-BAT": [
+        "XP/BAT.png",
+        "23f2a44f6c4235e105e9880e7875f3de3ab33579"
+      ],
+      "XP-BackupWizard": [
+        "XP/BackupWizard.png",
+        "2be57aaadc4effe82291d79735bc9c0d330de15a"
+      ],
+      "XP-BatteryBackup": [
+        "XP/BatteryBackup.png",
+        "63c1970af8fbac7162dca1f28924ec0ad2c578ab"
+      ],
+      "XP-BluetoothDevices": [
+        "XP/BluetoothDevices.png",
+        "8a959649814ba33e2f14095cf4ee8cb97529987c"
+      ],
+      "XP-CAB": [
+        "XP/CAB.png",
+        "fd5a20380583f570f43e4a66c35ba4af07ec3ece"
+      ],
+      "XP-Calculator": [
+        "XP/Calculator.png",
+        "bed2a4ab4506ceec8ec2c0512bb7067a46b60188"
+      ],
+      "XP-Camcorder": [
+        "XP/Camcorder.png",
+        "516784f9ceb41e60733b2ce5ee6f1c4f2d93ac8e"
+      ],
+      "XP-Certificate": [
+        "XP/Certificate.png",
+        "776b9ca686c1e05fce603b3e897b225031c4c0eb"
+      ],
+      "XP-Charmap": [
+        "XP/Charmap.png",
+        "368323341556df60d6fe4d1cfa9a20976462fed6"
+      ],
+      "XP-Checklist": [
+        "XP/Checklist.png",
+        "679c3a00f54fdfede9a0c116c45784904bd6c940"
+      ],
+      "XP-Chip": [
+        "XP/Chip.png",
+        "2855452ffd312975e7685ed4d7cb3cac83047585"
+      ],
+      "XP-ColorProfile": [
+        "XP/ColorProfile.png",
+        "053fe34f7172d742c840f113e91e40590f74fc16"
+      ],
+      "XP-ColorScan": [
+        "XP/ColorScan.png",
+        "97cbd03371cc800b78b6dd37b7cda8137798e83d"
+      ],
+      "XP-CommandPrompt": [
+        "XP/CommandPrompt.png",
+        "d788da9c5ddfd5521b0aef3f811d452dd9bdba4f"
+      ],
+      "XP-ComponentServices": [
+        "XP/ComponentServices.png",
+        "82d335bb1be0cafb084cd87be80ecba4f4efeb2f"
+      ],
+      "XP-ComputerManagement": [
+        "XP/ComputerManagement.png",
+        "a79074407745542162a023075b743fa59bc9b4b1"
+      ],
+      "XP-ConfigureYourServerWizard": [
+        "XP/ConfigureYourServerWizard.png",
+        "c4d75a4b2dadc6fedb27a665a4b2012dc99dde3b"
+      ],
+      "XP-ControlPanel": [
+        "XP/ControlPanel.png",
+        "3bc1af1b1b811274db2c70a7e144763c0d7b7f57"
+      ],
+      "XP-DLL": [
+        "XP/DLL.png",
+        "c10299bcde9c73a31a9c9381205b43152ae7260e"
+      ],
+      "XP-DateandTime": [
+        "XP/DateandTime.png",
+        "df8ffe77973b82ae1f5a4f47a64614786010bf25"
+      ],
+      "XP-DefaultPrograms": [
+        "XP/DefaultPrograms.png",
+        "526dc10f4de20b524e5c30e2aabe2be48bc7b509"
+      ],
+      "XP-Desktop": [
+        "XP/Desktop.png",
+        "c4d0316aee7ea0dfed1c64bc91781c7f98a057d9"
+      ],
+      "XP-DigitalCamera": [
+        "XP/DigitalCamera.png",
+        "c8b49b9d47a3043d6f76037398ad37083a1c3798"
+      ],
+      "XP-DiskCleanup": [
+        "XP/DiskCleanup.png",
+        "e472039cfb11f29ade2253598f0504a224fcb23b"
+      ],
+      "XP-DisplayAdaptor": [
+        "XP/DisplayAdaptor.png",
+        "09a7fd7f7aded2e5499f88f462e4cca8ed2a310c"
+      ],
+      "XP-DisplayProperties": [
+        "XP/DisplayProperties.png",
+        "54d9a8be864599e4234b12a895b6ce74a4edce4d"
+      ],
+      "XP-DocumentSearch": [
+        "XP/DocumentSearch.png",
+        "21f005f14875545faf3c0b2de5858c8ddbc52696"
+      ],
+      "XP-Email": [
+        "XP/Email.png",
+        "aa8daf32ca449e2cf9b5fd685ea45dd3e1cfcd1e"
+      ],
+      "XP-EventViewer": [
+        "XP/EventViewer.png",
+        "91e3c85dc2e2b2fb9bbac3505910ecdefe2c7f37"
+      ],
+      "XP-Explorer": [
+        "XP/Explorer.png",
+        "4b3af6ce301de946085689b0dc70c5a50190182a"
+      ],
+      "XP-Favorites": [
+        "XP/Favorites.png",
+        "b306797aa8679d801820016f3601986a486f96dd"
+      ],
+      "XP-Fax": [
+        "XP/Fax.png",
+        "41fbecb720c035ccf0cbf65b88fe6450186f5393"
+      ],
+      "XP-Firewall": [
+        "XP/Firewall.png",
+        "cfbd1fa9b871eb7715985041344adecf118b1a71"
+      ],
+      "XP-FolderOptions": [
+        "XP/FolderOptions.png",
+        "2868ba5d8fdaefdb61918218eea845af575107f6"
+      ],
+      "XP-Freecell": [
+        "XP/Freecell.png",
+        "00c9c2b371ba77f074e4fbdcdfe134f9cd3bbaf5"
+      ],
+      "XP-GameController": [
+        "XP/GameController.png",
+        "9628cea158b09a59842e8ca251a7c9496e190813"
+      ],
+      "XP-GenericAudio": [
+        "XP/GenericAudio.png",
+        "27b8e7ca13597f8d937609893a7b49d8466ce951"
+      ],
+      "XP-GraphView": [
+        "XP/GraphView.png",
+        "ce2e02437d4a4a7c29b559af178ccf217848b943"
+      ],
+      "XP-HLP": [
+        "XP/HLP.png",
+        "821e1a419fabd06a137fb2d8a94c85f9add36dc8"
+      ],
+      "XP-HTML": [
+        "XP/HTML.png",
+        "9a1c98e02df3acf8b030dcb34efadc4da7e23e43"
+      ],
+      "XP-HelpandSupport": [
+        "XP/HelpandSupport.png",
+        "bb366abcce1dad9900b70a0cd70d47307938d7b8"
+      ],
+      "XP-HyperTerminal": [
+        "XP/HyperTerminal.png",
+        "febe44883be9e66da496f01b99c3a4ac84975eb0"
+      ],
+      "XP-IEDiscuss": [
+        "XP/IEDiscuss.png",
+        "790cc44bcf08b48214f6b8d071977c83b1487efd"
+      ],
+      "XP-IEEdit": [
+        "XP/IEEdit.png",
+        "759c8f1179aa839c0262ea138e21953420f2ffc8"
+      ],
+      "XP-IEHistory": [
+        "XP/IEHistory.png",
+        "229f54456ea32f65d05e4a69c953befdc4cf0d57"
+      ],
+      "XP-IEHome": [
+        "XP/IEHome.png",
+        "739a89522a70bd27b812c3ce144003ea785276ac"
+      ],
+      "XP-IEMedia": [
+        "XP/IEMedia.png",
+        "a9959cb33d9faeefeb24937daab3d6f639bce13f"
+      ],
+      "XP-IndexingService": [
+        "XP/IndexingService.png",
+        "c7804f59d84e2cbe80a4d3b1b8b1e7ab39d98e54"
+      ],
+      "XP-Information": [
+        "XP/Information.png",
+        "b0c20801ab6304f133fb214d1cf7ca2d9f159eff"
+      ],
+      "XP-InternetConnectionWizard": [
+        "XP/InternetConnectionWizard.png",
+        "41632e18f27b461ec997bc1475ab1a928d3287be"
+      ],
+      "XP-InternetExplorer6": [
+        "XP/InternetExplorer6.png",
+        "c9fc1f5301969393a914e172fd4d87030b89ba34"
+      ],
+      "XP-InternetHearts": [
+        "XP/InternetHearts.png",
+        "05b179627ae3d784473bc688fa99799c50432cd9"
+      ],
+      "XP-InternetOptions": [
+        "XP/InternetOptions.png",
+        "42db7a3e5d081dd32b2882b73a229b7d88c61666"
+      ],
+      "XP-JavaScript": [
+        "XP/JavaScript.png",
+        "d4cddaf45488d0c56e14c17afb02ec4ca48df7ca"
+      ],
+      "XP-JournalNote": [
+        "XP/JournalNote.png",
+        "68147945f4f68ee53c6a24703e15664c1dd98a00"
+      ],
+      "XP-Key": [
+        "XP/Key.png",
+        "1b31a46d15c5ca3a16f3ad8fc4a1f4bf8021a171"
+      ],
+      "XP-Keyboard": [
+        "XP/Keyboard.png",
+        "31adc6d4e86a9fce15d12ee34b003edf51438aed"
+      ],
+      "XP-LocalDisk": [
+        "XP/LocalDisk.png",
+        "1b57bfcb3191de2437de67f475a15fe61998db57"
+      ],
+      "XP-LoginQuestion": [
+        "XP/LoginQuestion.png",
+        "2dcb8b96c895c02da774b94c405bf84fb523bc6f"
+      ],
+      "XP-MSN": [
+        "XP/MSN.png",
+        "bb2bd5644d75186011825b8ef9d374bb7a7d84e5"
+      ],
+      "XP-MSNMessenger": [
+        "XP/MSNMessenger.png",
+        "41951cb74187b758328b8bb100d4dae4bdd68848"
+      ],
+      "XP-Magnifier": [
+        "XP/Magnifier.png",
+        "dfad59ecc5d369047c91e3c5e65377d886afcfbc"
+      ],
+      "XP-MediaCenter": [
+        "XP/MediaCenter.png",
+        "28ed69beb4763f8aa0aeac7881806f166952d995"
+      ],
+      "XP-MediaCenterExtenderManager": [
+        "XP/MediaCenterExtenderManager.png",
+        "e22225b8a965c80733c61c934ef512187485f2f4"
+      ],
+      "XP-MyComputer": [
+        "XP/MyComputer.png",
+        "65cd0ff6ae3caab48f9b08ffbb3d80cfb1dab5e4"
+      ],
+      "XP-MyDocuments": [
+        "XP/MyDocuments.png",
+        "f11f78ac8d1be3acf82e5a15548e2a3c69cb8aa4"
+      ],
+      "XP-MyMusic": [
+        "XP/MyMusic.png",
+        "0204e7f2143cca2a66939cfb454004dc80282941"
+      ],
+      "XP-MyNetworkPlaces": [
+        "XP/MyNetworkPlaces.png",
+        "63188bd8507bd4306bca7faa3534588d627129c3"
+      ],
+      "XP-MyPictures": [
+        "XP/MyPictures.png",
+        "250bf7e46c746af744ccacd9875ba89b22e7567f"
+      ],
+      "XP-MyVideos": [
+        "XP/MyVideos.png",
+        "3f421904c6042b3da624554ec347a1174ff216a1"
+      ],
+      "XP-Netmeeting": [
+        "XP/Netmeeting.png",
+        "73db4cc72606976995cff5eb2577ae3f730b65d6"
+      ],
+      "XP-NetworkConnections": [
+        "XP/NetworkConnections.png",
+        "9758e35b2714a9dc6d53ce6f3506208e303c8590"
+      ],
+      "XP-NetworkSetup": [
+        "XP/NetworkSetup.png",
+        "d57f5175a1e1de151961402c0e971e2ab2ac4bf6"
+      ],
+      "XP-Notepad": [
+        "XP/Notepad.png",
+        "5c65927c9c2e1e2ed9436d2ac1791b8fc731ef7b"
+      ],
+      "XP-ODBCDataSources": [
+        "XP/ODBCDataSources.png",
+        "5bc240c9f6ab498009afce456e20d656efd6a259"
+      ],
+      "XP-OfflineWebPages": [
+        "XP/OfflineWebPages.png",
+        "dcd657662bb9588d807d39ac47b7f55f17ee57bc"
+      ],
+      "XP-On-ScreenKeyboard": [
+        "XP/On-ScreenKeyboard.png",
+        "e0dd684b5005c9b86f203fea599384806f515eb4"
+      ],
+      "XP-OpticalDrive": [
+        "XP/OpticalDrive.png",
+        "c3d2b0437df83ced4c1843b356aa53bda676b84b"
+      ],
+      "XP-OutlookExpress": [
+        "XP/OutlookExpress.png",
+        "37191973f68738b50c4c7b5f39d7c8cb8f7800fa"
+      ],
+      "XP-Padlock": [
+        "XP/Padlock.png",
+        "d94bafbaeb5c849edf37c0215a81aa080b0deac4"
+      ],
+      "XP-Paint": [
+        "XP/Paint.png",
+        "e7b9912d77efb93bae2551001c842014ca1d916a"
+      ],
+      "XP-PerformanceMonitor": [
+        "XP/PerformanceMonitor.png",
+        "58dae96f856bd2d57d290e057c56eb2f595fac1d"
+      ],
+      "XP-Phone": [
+        "XP/Phone.png",
+        "49cec3c3421499941b81ec188a433b34ed02b168"
+      ],
+      "XP-Pinball": [
+        "XP/Pinball.png",
+        "2bfeba7b196f2d8b24ba0e10a1e9f40bc01d3ebe"
+      ],
+      "XP-PowerOptions": [
+        "XP/PowerOptions.png",
+        "0ff518f8cc710f7b4bdfc17f09103cdaea720f88"
+      ],
+      "XP-PrintersandFaxes": [
+        "XP/PrintersandFaxes.png",
+        "afb49b948d9c880b44916a44d11e3cfd15d99fd7"
+      ],
+      "XP-Properties": [
+        "XP/Properties.png",
+        "e8a3566d2fa3cbfae0d5b06708f1dafa682be2e4"
+      ],
+      "XP-RecycleBin(empty)": [
+        "XP/RecycleBin(empty).png",
+        "b3cd323430f3d017a70a9bd7dcc63ec4827b2bd1"
+      ],
+      "XP-RecycleBin(full)": [
+        "XP/RecycleBin(full).png",
+        "d16d8dadec045c77e59cf6131e92900c8ffbf102"
+      ],
+      "XP-RegionalSettings": [
+        "XP/RegionalSettings.png",
+        "0113fdbc23de63147f442b72b232f6b7afe485cd"
+      ],
+      "XP-RegistryEditor": [
+        "XP/RegistryEditor.png",
+        "6d6edb1dcd380859b2291aa8dc808e6c03b3732e"
+      ],
+      "XP-RemoteDesktop": [
+        "XP/RemoteDesktop.png",
+        "1083b4edcf92f49b70a64f20aceb862b32ead7a7"
+      ],
+      "XP-Run": [
+        "XP/Run.png",
+        "4ada72a044077c292927c933b55292a76b72e20f"
+      ],
+      "XP-ScheduledTasks": [
+        "XP/ScheduledTasks.png",
+        "f0d40a56fbfa669826d62edb50be137fc6a6a632"
+      ],
+      "XP-Search": [
+        "XP/Search.png",
+        "09d725be1b0034437d4e58eded55379da141e93e"
+      ],
+      "XP-SecurityCenter": [
+        "XP/SecurityCenter.png",
+        "331341c5b5d995c12fa309b9289084cf04289d18"
+      ],
+      "XP-ServerLicense": [
+        "XP/ServerLicense.png",
+        "50c3363cebc3e41811a46dfbd224ed87e10f2a4d"
+      ],
+      "XP-Services": [
+        "XP/Services.png",
+        "b602c8c01eb4a1e81506dfece17c2c0520b73396"
+      ],
+      "XP-SharedFolder": [
+        "XP/SharedFolder.png",
+        "32cc10f8e4f39de98f4dffeeb8188b52db5d0a8a"
+      ],
+      "XP-SharingHand": [
+        "XP/SharingHand.png",
+        "cc6841c1fb7196320c3a72c94f035c6492d08fd6"
+      ],
+      "XP-Slideshow": [
+        "XP/Slideshow.png",
+        "77e1144681597bb37e26817c6056684b8ecd819a"
+      ],
+      "XP-Solitaire": [
+        "XP/Solitaire.png",
+        "8de71996bf8b5035f52e4bdd8a657dad819faf57"
+      ],
+      "XP-Speech": [
+        "XP/Speech.png",
+        "de78b5d602607755c2b1d61e578df1717ddc57c7"
+      ],
+      "XP-StartMenuPrograms": [
+        "XP/StartMenuPrograms.png",
+        "5618c8a4acb9ef155bdebe0a7258519540de3f4a"
+      ],
+      "XP-StickyNotes": [
+        "XP/StickyNotes.png",
+        "ce2d2ddc4d51a19818fa7e208cbf7d59cf195256"
+      ],
+      "XP-Sync": [
+        "XP/Sync.png",
+        "9c39eac55bc140b1e5047618977c09a259a0dca1"
+      ],
+      "XP-SystemInformation": [
+        "XP/SystemInformation.png",
+        "fcbe9b122ea4470ce13699683a5be71ffe364d93"
+      ],
+      "XP-SystemProperties": [
+        "XP/SystemProperties.png",
+        "7221a4541ab88477d07260a7f4053305273376fe"
+      ],
+      "XP-SystemRestore": [
+        "XP/SystemRestore.png",
+        "e73ad2916a804cab1931bebab59e8aaf4d06a8f6"
+      ],
+      "XP-TaskManager": [
+        "XP/TaskManager.png",
+        "140ae8c2b3d192107c40831144b905ed6f933863"
+      ],
+      "XP-TrueType": [
+        "XP/TrueType.png",
+        "e328e29a17788b8d9c98b53e6e9802fd915676ca"
+      ],
+      "XP-TweakUI": [
+        "XP/TweakUI.png",
+        "985016a420dd5d8778f193dada33d07d1f35c735"
+      ],
+      "XP-UserAccounts": [
+        "XP/UserAccounts.png",
+        "40d568d192edce026d8b3a0325641b32eb4075b2"
+      ],
+      "XP-VBS": [
+        "XP/VBS.png",
+        "90836cddacac16963e7cca38c5aec957c76fc414"
+      ],
+      "XP-VPNConnection": [
+        "XP/VPNConnection.png",
+        "4c41fe593f753855985e5b242c3598a2074b5d1a"
+      ],
+      "XP-VirusProtection": [
+        "XP/VirusProtection.png",
+        "6c1f3473168087d41903a929c260231a525c6e4a"
+      ],
+      "XP-Volume": [
+        "XP/Volume.png",
+        "8488c40f9d60aff80a4d424d3c7459c72bf6cead"
+      ],
+      "XP-WMECaptureAudioorVideo": [
+        "XP/WMECaptureAudioorVideo.png",
+        "1b29a97e7ac14a985893303097b3b2bf0c024bbd"
+      ],
+      "XP-WRI": [
+        "XP/WRI.png",
+        "a37ba6de2a3a8c3b80e96db2efcb34cbf3ed5dba"
+      ],
+      "XP-Webcam": [
+        "XP/Webcam.png",
+        "e1eaff1a98cf40380243b2f213c57f1225b45ba4"
+      ],
+      "XP-WindowsJournal": [
+        "XP/WindowsJournal.png",
+        "a70a7e98a5e415e9dae6ce1c9889d6fff2c1688b"
+      ],
+      "XP-WindowsMediaPlayer10": [
+        "XP/WindowsMediaPlayer10.png",
+        "e4e152d5022c4e342b0d7b6fe61722393108e9b9"
+      ],
+      "XP-WindowsMessenger": [
+        "XP/WindowsMessenger.png",
+        "4cb974dbff385bfed599ceb828132e7cfd470656"
+      ],
+      "XP-WindowsMovieMaker": [
+        "XP/WindowsMovieMaker.png",
+        "5531f15107e46b4ccf0d6ae24b5433d98e670c59"
+      ],
+      "XP-WindowsPictureandFaxViewer": [
+        "XP/WindowsPictureandFaxViewer.png",
+        "945a2446e19630fef100c81b9bd9a1afc06cc852"
+      ],
+      "XP-WindowsUpdate": [
+        "XP/WindowsUpdate.png",
+        "1d2d94d49eddd4f9d7d73a988184490f75106ecb"
+      ],
+      "XP-WirelessNetworkConnection": [
+        "XP/WirelessNetworkConnection.png",
+        "b6ab5e43f4d3aa1e719f822e6f3f43e6769ac536"
+      ],
+      "XP-Wizard": [
+        "XP/Wizard.png",
+        "ade7a42c8ad4f64626ef2766756f4f8566a1187c"
+      ],
+      "XP-Wordpad": [
+        "XP/Wordpad.png",
+        "a214e91afb62cd8b930821f2c3eaa650d1b628c9"
+      ],
+      "XP-XML": [
+        "XP/XML.png",
+        "2d91380824dfdc10db937ba8cdb2c2ee89056d34"
+      ],
+      "XP-XPSViewer": [
+        "XP/XPSViewer.png",
+        "ee81bf56c4f6313f9b5944e4ed0fac8934cc67e1"
+      ],
+      "XP-Zipfolder": [
+        "XP/Zipfolder.png",
+        "e08390e74c013d02015576042775941f461bf1ce"
+      ]
+    }
+  },
+  "WindowsResources": {
+    "repo": "bartekl1/WindowsResources",
+    "commit": "21970f48b8f66b4d44742cb30388c1454512d681",
+    "files": {
+      "Bliss": [
+        "Wallpapers/Windows XP/Desktop/Bliss.bmp",
+        "33cabc66c2fc948cb36bbb26e9df61ada36a2ae6"
+      ],
+      "Harmony": [
+        "Wallpapers/Windows 7/Desktop/Windows/img0.jpg",
+        "a418814680c8a126bec52459e0040702f6983cf9"
+      ]
+    }
+  },
+  "win7-start-orbs": {
+    "repo": "TheRealBYK/win7-start-orbs",
+    "commit": "df15b5112613c0034bcd069b58658e02215a617c",
+    "files": {
+      "orb": [
+        "images/Start_button.svg",
+        "a4aa377808264bc1bdbe355044fcf3415bdeab7c"
+      ]
+    }
+  }
+}

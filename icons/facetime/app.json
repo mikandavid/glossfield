@@ -1,0 +1,6 @@
+{
+  "name": "FaceTime",
+  "bundleIDs": [
+    "com.apple.FaceTime"
+  ]
+}

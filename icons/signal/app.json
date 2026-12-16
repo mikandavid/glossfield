@@ -1,0 +1,6 @@
+{
+  "name": "Signal",
+  "bundleIDs": [
+    "org.whispersystems.signal-desktop"
+  ]
+}

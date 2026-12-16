@@ -1,0 +1,44 @@
+name: macOS checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  checks:
+    runs-on: macos-15
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check icon batch and its contact sheet
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: ./glossfield icons check --base "$BASE"
+      - name: Exercise local workflows and usage sampler
+        run: tools/test
+      - name: Build and verify the app
+        run: |
+          ./glossfield build
+          codesign --verify --strict --verbose .build/Glossfield.app
+      - name: Smoke-test login, restart and removal on a disposable Mac
+        if: github.event_name == 'push' && runner.environment == 'github-hosted'
+        run: |
+          if ! launchctl print "gui/$(id -u)" >/dev/null 2>&1 || ! defaults read com.apple.dock >/dev/null 2>&1; then
+            echo '::notice::No Aqua login session; skipping desktop install smoke test.'
+            exit 0
+          fi
+          test ! -e "$HOME/Applications/Glossfield.app"
+          ./glossfield install --wallpaper keep
+          ./glossfield restart
+          ./glossfield doctor
+          ./glossfield uninstall
+          test ! -e "$HOME/Applications/Glossfield.app"
+          test ! -e "$HOME/Library/LaunchAgents/io.github.glossfield.desktop.plist"

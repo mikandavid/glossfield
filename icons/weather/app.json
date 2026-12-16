@@ -1,0 +1,6 @@
+{
+  "name": "Weather",
+  "bundleIDs": [
+    "com.apple.weather"
+  ]
+}

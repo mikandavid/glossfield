@@ -1,0 +1,6 @@
+{
+  "name": "Screen Sharing",
+  "bundleIDs": [
+    "com.apple.ScreenSharing"
+  ]
+}

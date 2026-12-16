@@ -1,0 +1,6 @@
+{
+  "name": "ChatGPT",
+  "bundleIDs": [
+    "com.openai.chat"
+  ]
+}

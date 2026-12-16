@@ -1,0 +1,6 @@
+{
+  "name": "App Store",
+  "bundleIDs": [
+    "com.apple.AppStore"
+  ]
+}

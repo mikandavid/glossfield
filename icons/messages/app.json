@@ -1,0 +1,6 @@
+{
+  "name": "Messages",
+  "bundleIDs": [
+    "com.apple.MobileSMS"
+  ]
+}
