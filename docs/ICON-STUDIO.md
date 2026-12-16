@@ -9,6 +9,18 @@ A great icon looks like a tiny object you could pick up, not a logo floating on 
 3. Draw one object, optionally with one secondary prop. Use the app's characteristic hue plus one accent. Aim for 80–90% occupancy on the longest axis with clear transparent gutters. Wide objects can be a little larger than dense circular ones. Optically center the weight, not the bounding rectangle.
 4. Light from the upper left: a small bright edge on the light side, a darker contour on the other, a narrow rim, a broad color gradient, one controlled reflection. Think enamel, warm brass or transparent colored plastic. Keep shadows soft, close and inside the image. No sparkles everywhere, sticker borders, muddy airbrushing, baked-in wallpaper, long shadows, generic app tiles, tiny lettering, caption bars or checkerboard backgrounds.
 
+## First choice: Codex image generation
+
+If you have a signed-in Codex subscription with image generation available, open this checkout in Codex and ask:
+
+```text
+Use $glossfield-icons for the missing public apps. Use built-in image_gen
+within my included usage, inspect each at 24–96 pt, and refine weak ones.
+Keep everything local until I approve a PR. No API billing.
+```
+
+[The repository skill](../.agents/skills/glossfield-icons/SKILL.md) gives the full tool selection, prompts, alpha checks and visual critique loop. In Claude Code or another agent, `./glossfield icons provider` checks the Codex CLI's login method without reading token files. Offer to hand the approved brief to Codex when available. Sign-in alone cannot confirm subscription limits. No usable session? Use the painter below. The installer never makes image-generation calls itself.
+
 ## Draw locally, without an image model
 
 Copy [bolt.json](bolt.json) into `.local/` as a syntax reference and replace the composition. Do **not** make a collection of recolored bolts. The painter in [Atelier.swift](../tools/Atelier.swift) accepts a JSON array, painted back-to-front on a 128 × 128 grid with `(0,0)` at **bottom left**. Its output is a 256 px transparent PNG.

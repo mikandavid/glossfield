@@ -1,15 +1,14 @@
-"""Optional, local-only import. Microsoft icons are NOT open-source artwork."""
+"""Reconstruct the original Aero desktop from pinned, separately credited artwork."""
 
 import argparse
 import hashlib
 import json
 import re
 import shutil
-import subprocess as sp
 import tempfile
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from urllib.parse import quote
 
 from build import ROOT, run
 from session import DATA, LABEL, atomic
@@ -18,14 +17,29 @@ from icons import require
 
 SPEC = ROOT / "themes/microsoft"
 NOTICE = (
-    "Microsoft Windows icons and wallpapers © Microsoft and respective authors. "
-    "Start artwork by TheRealBYK. Not open source. No license is granted by Glossfield."
+    "Windows XP and Windows 7 icons and wallpapers © Microsoft and respective authors. "
+    "Start artwork by TheRealBYK. External artwork is not open source or covered by MIT."
 )
+WALLS = {"Bliss.jpg", "Harmony.jpg", "ms.zip"}
+NOSTALGIA = "Microsoft_Nostalgic_Windows_Wallpaper_4k.jpg"
+NOSTALGIA_SHA = "8f9a38bfc0f5670eb8d92e92539719c1086abee4313930f4ad1fd1e7ad6d305e"
+
+
+def load(name):
+    return json.loads((SPEC / name).read_text())
+
+
+def revision():
+    digest = hashlib.sha256()
+    for path in [*sorted(SPEC.glob("*.json")), ROOT / "tools/GlassArt.mm", Path(__file__)]:
+        digest.update(path.read_bytes())
+    return digest.hexdigest()
 
 
 def fetch(url, destination):
     run(
         "/usr/bin/curl",
+        "-q",
         "--fail",
         "--location",
         "--silent",
@@ -33,11 +47,13 @@ def fetch(url, destination):
         "--retry",
         "2",
         "--max-time",
-        "180",
+        "240",
         "--proto",
         "=https",
         "--proto-redir",
         "=https",
+        "--user-agent",
+        "Glossfield/0.2 (https://github.com/mikandavid/glossfield)",
         "--max-filesize",
         "180000000",
         "-o",
@@ -46,52 +62,70 @@ def fetch(url, destination):
     )
 
 
-def save_blob(blob, digest, path):
-    # Compare against the pinned Git object IDs, not mutable branch tips.
-    content = b"blob " + str(len(blob)).encode() + b"\0" + blob
-    require(hashlib.sha1(content).hexdigest() == digest, f"Upstream file mismatch: {path.name}")
-    path.write_bytes(blob)
+def download(temp, wallpapers):
+    urls = {
+        key + ".zip": f"https://codeload.github.com/{entry['repo']}/zip/{entry['commit']}"
+        for key, entry in load("sources.json").items()
+    }
+    for name, (url, _) in load("artwork.json").items():
+        if wallpapers or name not in WALLS:
+            urls[name] = url
+    print(
+        "Fetching Microsoft icons, Start artwork and vintage app icons from pinned sources…",
+        flush=True,
+    )
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        list(pool.map(lambda name: fetch(urls[name], temp / name), urls))
 
 
-def fetch_art(output, temp, wallpapers):
-    sources = json.loads((SPEC / "sources.json").read_text())
-    for tag, source in sources.items():
-        repo, rev = source["repo"], source["commit"]
-        base = f"https://raw.githubusercontent.com/{repo}/{rev}/"
-        if tag in ("WindowsResources", "win7-start-orbs"):
-            if tag == "WindowsResources" and not wallpapers:
-                continue
-            for key, (member, digest) in source["files"].items():
-                raw = temp / "download"
-                fetch(base + quote(member), raw)
-                folder = "Shell" if key == "orb" else "Wallpapers"
-                path = output / folder / (key + Path(member).suffix)
-                save_blob(raw.read_bytes(), digest, path)
-                if key == "orb":
-                    run(
-                        "/usr/bin/sips",
-                        "-s",
-                        "format",
-                        "png",
-                        "-Z",
-                        "180",
-                        path,
-                        "--out",
-                        output / "Shell/orb.png",
-                    )
-            continue
-        print(f"Importing {len(source['files'])} Microsoft icons from {repo}…", flush=True)
-        archive = temp / (tag + ".zip")
-        fetch(f"https://codeload.github.com/{repo}/zip/{rev}", archive)
-        with zipfile.ZipFile(archive) as z:
-            for key, (member, digest) in source["files"].items():
-                item = z.getinfo(f"{tag}-{rev}/{member}")
+def materialize(output, temp, wallpapers):
+    # Never extract arbitrary paths. Verify each selected Git blob rather than
+    # relying on GitHub's generated zip container being byte-for-byte stable.
+    raw = output / "Raw"
+    raw.mkdir()
+    for tag, entry in load("sources.json").items():
+        with zipfile.ZipFile(temp / (tag + ".zip")) as z:
+            for key, (path, sha) in entry["files"].items():
+                item = z.getinfo(f"{tag}-{entry['commit']}/{path}")
                 require(item.file_size < 4_000_000, "Unexpected icon size")
-                save_blob(z.read(item), digest, output / "Art" / (key + Path(member).suffix))
+                data = z.read(item)
+                content = b"blob " + str(len(data)).encode() + b"\0" + data
+                require(
+                    hashlib.sha1(content).hexdigest() == sha, "Unexpected upstream icon: " + key
+                )
+                (raw / (key + Path(path).suffix)).write_bytes(data)
+    for name, (_, sha) in load("artwork.json").items():
+        if name in WALLS and not wallpapers:
+            continue
+        src = temp / name
+        require(
+            hashlib.sha256(src.read_bytes()).hexdigest() == sha, "Unexpected upstream file: " + name
+        )
+        if name == "ms.zip":
+            with zipfile.ZipFile(src) as z:
+                photo = z.read(NOSTALGIA)
+                require(
+                    hashlib.sha256(photo).hexdigest() == NOSTALGIA_SHA, "Nostalgia image mismatch"
+                )
+                (output / "Wallpapers/Nostalgia.jpg").write_bytes(photo)
+        else:
+            shutil.copyfile(src, (output / "Wallpapers" if name in WALLS else raw) / name)
+    renderer = temp / "GlassArt"
+    run(
+        "/usr/bin/clang++",
+        "-std=c++17",
+        "-fobjc-arc",
+        "-framework",
+        "AppKit",
+        ROOT / "tools/GlassArt.mm",
+        "-o",
+        renderer,
+    )
+    run(renderer.resolve(), cwd=output)
+    shutil.rmtree(raw)
 
 
 def local_art(source, output, wallpapers):
-    # Read images individually. Never extract paths or run code from the archive.
     with zipfile.ZipFile(source) as z:
         require(len(z.infolist()) < 1600, "Unexpected collection size")
         total = 0
@@ -105,65 +139,84 @@ def local_art(source, output, wallpapers):
             total += item.file_size
             require(total < 120_000_000 and item.file_size < 15_000_000, "Unexpected artwork size")
             (output / name).write_bytes(z.read(item))
-        shutil.copyfile(output / "Art/Start_button.svg.png", output / "Shell/orb.png")
+    for key in ["Start_button", "Start_Button_hover", "Start_Button_pressed", "chrome2011"]:
+        original = output / "Art" / (key + (".png.png" if key == "chrome2011" else ".svg.png"))
+        if original.exists():
+            original.rename(output / "Art" / (key + ".png"))
 
 
 def catalog(root):
-    mapping = json.loads((SPEC / "mapping.json").read_text())
-    files = {f.stem: f for f in (root / "Art").iterdir()}
-    for shell, key in mapping["shell"].items():
-        if shell == "orb":
-            continue
-        path = files[key]
-        # AppKit sniffs ICO files, but shell images use a consistent PNG format.
-        dest = root / "Shell" / (shell + ".png")
-        if path.suffix == ".ico":
-            run("/usr/bin/sips", "-s", "format", "png", path, "--out", dest, stdout=sp.DEVNULL)
-        else:
-            shutil.copyfile(path, dest)
+    mapping = load("mapping.json")
+
+    def source(key):
+        path = root / "Art" / (key + ".png")
+        require(path.is_file(), f"Incomplete artwork: missing {key}")
+        return path
+
+    for name, key in mapping["shell"].items():
+        shutil.copyfile(source(key), root / "Shell" / (name + ".png"))
     result = {"names": {}, "bundles": {}}
     for name, app in mapping["apps"].items():
-        if not app.get("useByDefault", True):
+        key = app["icons"][0]
+        if key.startswith("library:"):
+            # Keep original illustrations in the normal library. They can be
+            # updated without reinstalling a theme or duplicating the images.
             continue
-        rel = files[app["icons"][0]].relative_to(root).as_posix()
+        rel = source(key).relative_to(root).as_posix()
         result["names"][name.lower()] = rel
-        result["bundles"][app["bundleID"].lower()] = rel
+        if app["bundleID"]:
+            result["bundles"][app["bundleID"].lower()] = rel
     atomic(root / "catalog.json", json.dumps(result, sort_keys=True).encode())
     (root / "NOTICE.txt").write_text(NOTICE + "\n")
-    print(f"Imported {len(files)} images • {len(result['names'])} active mappings")
+    (root / "version").write_text(revision())
+    print(
+        f"Ready: {len(list((root / 'Art').glob('*.png')))} images · {len(mapping['apps'])} app mappings"
+    )
 
 
-def prepare(output, temp, source=None, wallpapers=False):
+def prepare(output, temp, source=None, wallpapers=True, download_files=True):
     for directory in ["Art", "Wallpapers", "Shell"]:
         (output / directory).mkdir(parents=True, exist_ok=True)
     if source:
         local_art(source, output, wallpapers)
     else:
-        fetch_art(output, temp, wallpapers)
+        if download_files:
+            download(temp, wallpapers)
+        materialize(output, temp, wallpapers)
     catalog(output)
+
+
+def ensure(source=None, wallpapers=True):
+    dest = DATA / "Classic"
+    marker = dest / "version"
+    if not source and marker.is_file() and marker.read_text() == revision():
+        required = ["catalog.json", "Shell/orb.png", "Shell/orb-hover.png", "Shell/orb-pressed.png"]
+        if wallpapers:
+            required.extend("Wallpapers/" + n + ".jpg" for n in ("Bliss", "Harmony", "Nostalgia"))
+        if all((dest / k).is_file() for k in required):
+            return
+    print(NOTICE, flush=True)
+    DATA.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=DATA) as work:
+        tmp = Path(work)
+        staged = tmp / "Classic"
+        prepare(staged, tmp, source, wallpapers)
+        # Preserve existing wallpapers and any user's additional files.
+        (staged / "version").unlink()
+        shutil.copytree(staged, dest, dirs_exist_ok=True)
+        atomic(marker, revision().encode())
 
 
 def cli(argv):
     parser = argparse.ArgumentParser(prog="./glossfield classic", description=NOTICE)
-    parser.add_argument("--licensed", action="store_true", help="Confirm you may use these assets")
+    parser.add_argument("--licensed", action="store_true", help=argparse.SUPPRESS)
+    parser.add_argument("--from-zip", type=Path, help="Import a complete Aero art archive offline")
     parser.add_argument(
-        "--from-zip", type=Path, help="Import your own Art/*.png collection, offline"
+        "--wallpapers", action="store_true", help="Include all three original wallpapers"
     )
-    parser.add_argument(
-        "--wallpapers", action="store_true", help="Include Bliss and Harmony in the wallpaper menu"
-    )
-    parser.add_argument("--off", action="store_true", help="Disable the Microsoft icon layer")
+    parser.add_argument("--off", action="store_true", help="Disable Microsoft icons")
     args = parser.parse_args(argv)
-    print(NOTICE)
     if not args.off:
-        require(args.licensed, "Only if authorized, run again with --licensed.")
-        DATA.mkdir(parents=True, exist_ok=True)
-        with tempfile.TemporaryDirectory(dir=DATA) as work:
-            temp = Path(work)
-            output = temp / "Classic"
-            prepare(output, temp, args.from_zip, args.wallpapers)
-            dest = DATA / "Classic"
-            # Keep any existing wallpaper still in use.
-            shutil.copytree(output, dest, dirs_exist_ok=True)
+        ensure(args.from_zip, args.wallpapers)
     run("/usr/bin/defaults", "write", LABEL, "UseClassic", "-bool", str(not args.off))
     print("Restart Glossfield to apply.")

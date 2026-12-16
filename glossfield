@@ -14,6 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
 import build
+import classic
 import session as job
 from session import APP, DATA, EXE, PLIST, atomic
 
@@ -60,11 +61,19 @@ def identity(args):
 def install(args):
     signer = identity(args)
     first = not job.SNAPSHOT.exists()
+    wallpaper = args.wallpaper or ("Bliss" if first and not args.offline else "keep")
+    if args.offline and wallpaper != "keep":
+        raise ValueError("Offline mode keeps your current wallpaper.")
     if args.dry_run:
         doctor()
+        if not args.offline:
+            print(classic.NOTICE)
+            print("First run: download ~220 MB of external artwork. Use --offline to skip.")
         print("Would install:", APP, "\nLogin:", PLIST, "\nDock:", job.PREFS)
-        print("Wallpaper:", args.wallpaper or ("Meadow" if first else "keep"))
+        print("Wallpaper:", wallpaper)
         return
+    if not args.offline:
+        classic.ensure()
     candidate = build.build(signer)
     APP.parent.mkdir(parents=True, exist_ok=True)
     DATA.mkdir(parents=True, exist_ok=True)
@@ -105,7 +114,9 @@ def install(args):
             else:
                 PLIST.unlink(missing_ok=True)
             raise
-    wallpaper = args.wallpaper or ("Meadow" if first else "keep")
+    migrate_legacy = not first and not args.offline and args.wallpaper is None
+    if migrate_legacy and sp.run([EXE, "--upgrade-picture"], check=False).returncode:
+        print("Use the bar to choose a new wallpaper.")
     if wallpaper != "keep" and sp.run([EXE, "--wallpaper", wallpaper], check=False).returncode:
         print("Installed without changing the wallpaper. Choose one from the bar on your desktop.")
     if signer == "-":
@@ -151,8 +162,6 @@ def main(argv):
     if argv[:1] == ["icons"]:
         return icons.cli(argv[1:])
     if argv[:1] == ["classic"]:
-        import classic
-
         return classic.cli(argv[1:])
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -160,13 +169,18 @@ def main(argv):
         "install", help="Install or update the bar, login job, wallpapers and widgets"
     )
     setup.add_argument("--dry-run", action="store_true", help="Show the plan; change nothing")
-    setup.add_argument("--wallpaper", choices=["Meadow", "Afterglow", "Moonrise", "keep"])
+    setup.add_argument("--wallpaper", choices=["Bliss", "Harmony", "Nostalgia", "keep"])
+    setup.add_argument(
+        "--offline",
+        action="store_true",
+        help="Skip artwork downloads and leave your wallpaper alone",
+    )
     compile_app = sub.add_parser("build", help="Build the app only, without installing")
     for cmd in (setup, compile_app):
         cmd.add_argument("--identity", help="Existing macOS signing identity or - for ad hoc")
     sub.add_parser("doctor", help="Check the session without changing it")
     sub.add_parser("icons", help="Local icon workshop (see icons --help)")
-    sub.add_parser("classic", help="Optional Microsoft artwork (not open source)")
+    sub.add_parser("classic", help="Manage Microsoft artwork (not open source)")
     sub.add_parser(
         "weather", help="Optional forecast: City Latitude Longitude, or off"
     ).add_argument("values", nargs="+")

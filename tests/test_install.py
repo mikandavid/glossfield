@@ -49,7 +49,25 @@ class Installer(unittest.TestCase):
         stack.enter_context(patch.object(commands["build"], "verify"))
         stack.enter_context(patch.object(commands["icons"], "sync"))
         self.run = stack.enter_context(patch.object(job.sp, "run"))
-        self.args = argparse.Namespace(identity="-", wallpaper="keep", dry_run=False)
+        self.run.return_value.returncode = 0
+        self.art = stack.enter_context(patch.object(commands["classic"], "ensure"))
+        self.args = argparse.Namespace(identity="-", wallpaper="keep", dry_run=False, offline=False)
+
+    def test_uses_bliss_on_first_install_only(self):
+        self.args.wallpaper = None
+        commands["install"](self.args)
+        self.art.assert_called_once()
+        self.run.assert_called_with([self.exe, "--wallpaper", "Bliss"], check=False)
+        self.run.reset_mock()
+        commands["install"](self.args)
+        self.assertNotIn("--wallpaper", str(self.run.call_args_list))
+
+    def test_offline_skips_art(self):
+        self.args.offline = True
+        self.args.wallpaper = None
+        commands["install"](self.args)
+        self.art.assert_not_called()
+        self.assertNotIn("--wallpaper", str(self.run.call_args_list))
 
     def test_roundtrip(self):
         commands["install"](self.args)

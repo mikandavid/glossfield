@@ -441,7 +441,12 @@ class Desktop: NSObject, NSApplicationDelegate {
         let menu = NSMenu()
         let current = NSScreen.screens.first.flatMap { ws.desktopImageURL(for: $0) }
         for (i, url) in wallpapers.enumerated() {
-            let title = url.deletingPathExtension().lastPathComponent
+            let key = url.deletingPathExtension().lastPathComponent
+            let title =
+                [
+                    "Bliss": "Windows XP • Bliss", "Harmony": "Windows 7 • Harmony",
+                    "Nostalgia": "Bliss • Nostalgia",
+                ][key] ?? key
             _ = entry(menu, title, 100 + i, current?.path == url.path)
         }
 

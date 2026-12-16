@@ -4,7 +4,8 @@ import AppKit
 let app = NSApplication.shared
 app.setActivationPolicy(.accessory)
 let samples = [
-    "Safari", "Terminal", "Visual Studio Code", "Slack", "Music", "Mail", "Photos", "System Settings",
+    "Dia", "Warp", "Microsoft Teams", "Slack", "Google Chrome", "Preview", "QuickTime Player",
+    "System Settings",
     "Calendar", "Xcode", "Ghostty",
 ]
 func draw(_ v: NSView, _ x: CGFloat, _ y: CGFloat) {
@@ -23,8 +24,13 @@ for (w, h) in [(1440, 900), (840, 640)] {
     rep.size = NSSize(width: w, height: h)
     withPaint {
         NSGraphicsContext.current = NSGraphicsContext(bitmapImageRep: rep)!
-        let wall = NSImage(contentsOf: assets.appendingPathComponent("Wallpapers/Meadow.jpg"))!
-        wall.draw(in: R(x: 0, y: 0, width: w, height: h))
+        let background = CommandLine.arguments.count > 2 ? CommandLine.arguments[2] : "Bliss"
+        let wall = NSImage(contentsOf: pack.appendingPathComponent("Wallpapers/" + background + ".jpg"))!
+        let scale = max(CGFloat(w) / wall.size.width, CGFloat(h) / wall.size.height)
+        let width = wall.size.width * scale
+        let height = wall.size.height * scale
+        wall.draw(
+            in: R(x: (CGFloat(w) - width) / 2, y: (CGFloat(h) - height) / 2, width: width, height: height))
         let bar = Taskbar(frame: R(x: 0, y: 0, width: w, height: 56))
         var tasks = [finder]
         for (i, s) in samples.prefix(w > 1000 ? 11 : 8).enumerated() {
@@ -35,10 +41,10 @@ for (w, h) in [(1440, 900), (840, 640)] {
         }
         tasks[0].running = true
         bar.items = tasks + [downloads, bin]
-        bar.active = "Safari"
+        bar.active = "Dia"
         bar.battery = ("Battery", 85, false)
         bar.refresh()
-        bar.updateReadings(["Terminal": AppUsage(cpu: 25, bytes: 1024, memory: 5000, previous: nil)])
+        bar.updateReadings(["Warp": AppUsage(cpu: 25, bytes: 1024, memory: 5000, previous: nil)])
         draw(bar, 0, 0)
         let top = CGFloat(h) - 10
         let x = CGFloat(w) - 177
@@ -51,7 +57,8 @@ for (w, h) in [(1440, 900), (840, 640)] {
         meters.cpu = 0.28
         meters.ram = 0.67
         draw(meters, x - 16, top - 580)
-        for (i, item) in [bin, computer, documents, tasks[1], settings].enumerated() {
+        let internet = Item("Internet Explorer", "browser", "")
+        for (i, item) in [bin, computer, documents, internet, settings].enumerated() {
             let shortcut = Shortcut(frame: R(x: 0, y: 0, width: 132, height: 84))
             shortcut.item = item
             draw(shortcut, 6, top - CGFloat((i + 1) * 89))

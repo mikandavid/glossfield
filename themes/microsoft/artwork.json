@@ -1,0 +1,62 @@
+{
+  "Start_button.svg": [
+    "https://raw.githubusercontent.com/TheRealBYK/win7-start-orbs/df15b5112613c0034bcd069b58658e02215a617c/images/Start_button.svg",
+    "aff213a5cbbac9bffd272728c98b0fbbd85873af8b5f9b760ae40810575894f4"
+  ],
+  "Start_Button_hover.svg": [
+    "https://raw.githubusercontent.com/TheRealBYK/win7-start-orbs/df15b5112613c0034bcd069b58658e02215a617c/images/Start_Button_hover.svg",
+    "62c9f28774e12910c7bbb9232bd41a19aee65e655bf387b643194d9c8d2edcfa"
+  ],
+  "Start_Button_pressed.svg": [
+    "https://raw.githubusercontent.com/TheRealBYK/win7-start-orbs/df15b5112613c0034bcd069b58658e02215a617c/images/Start_Button_pressed.svg",
+    "21ac38e82758f77f5e3254a660250042d8eabbe6c1c5e85939e30e9b4e42bf78"
+  ],
+  "chrome2011.png": [
+    "https://upload.wikimedia.org/wikipedia/commons/8/87/Google_Chrome_icon_%282011%29.png",
+    "c0e62b9671b6186283074a91e262f26ca70714208f2390e00dc438e733931c8e"
+  ],
+  "word07.svg": [
+    "https://upload.wikimedia.org/wikipedia/commons/4/4b/Office_Word_2007_logo.svg",
+    "2e186b43615119be5e507ff54ee98f70125b705a92547a625c682e81d2ab8ff8"
+  ],
+  "excel07.svg": [
+    "https://upload.wikimedia.org/wikipedia/commons/c/cc/Office_Excel_2007_logo.svg",
+    "495572ea466c3ae7436e7e156402bd9939dc0948407009ea7a08b4c09c90bd2e"
+  ],
+  "powerpoint13.svg": [
+    "https://upload.wikimedia.org/wikipedia/commons/1/16/Microsoft_PowerPoint_2013-2019_logo.svg",
+    "a648ae9a0dde70ca47961a116679389902ae537f25434f72ee16c230221ccc06"
+  ],
+  "blender.svg": [
+    "https://upload.wikimedia.org/wikipedia/commons/0/0c/Blender_logo_no_text.svg",
+    "8b6dad151758ef5eb6e76717e3e890c499aa9e91df88eec7264926ffc090c523"
+  ],
+  "whatsapp.svg": [
+    "https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg",
+    "dd6a4db2c394ca11aa8ab087369f2f50a12e6f874e49db7b1d5609d0a8fb28ca"
+  ],
+  "audacity.svg": [
+    "https://upload.wikimedia.org/wikipedia/commons/f/f6/Audacity_Logo.svg",
+    "22001dfc36a4d841eb2e8b73828e2ec863c3b523d96901c5a1870b4e005120c6"
+  ],
+  "python.svg": [
+    "https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg",
+    "94c411b22eebda93241eeb1f752e3a94d12fe504099681064fe11782189e90f3"
+  ],
+  "clippy-map.png": [
+    "https://raw.githubusercontent.com/quinnjr/clippy-desktop/eee3e71fc2ad5fcd404c6e878aa453a7b89e0a39/assets/clippy/map.png",
+    "dc03e47388dbebbb11b76254dfe4e9359c241fd6ec58b467cb2b9152cca43acb"
+  ],
+  "Bliss.jpg": [
+    "https://archive.org/download/theoriginalfilesofsomewindowswallpapers/bliss%20600dpi.jpg",
+    "df6c8738e864e2b9e029d32e0a92c3b38c2c39f18223a05843da7edb4c3fa276"
+  ],
+  "Harmony.jpg": [
+    "https://raw.githubusercontent.com/bartekl1/WindowsResources/21970f48b8f66b4d44742cb30388c1454512d681/Wallpapers/Windows%207/Desktop/Windows/img0.jpg",
+    "6ea9f8468c76aa511a5b3cfc36fb212b86e7abd377f147042d2f25572bf206a2"
+  ],
+  "ms.zip": [
+    "https://microsoft.design/wp-content/uploads/2025/08/microsoft_nostalgic.zip",
+    "41beba8da0aad9b2d1315770390a27ff33dd97b50d7770e2a702986e713dcc97"
+  ]
+}

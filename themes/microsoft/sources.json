@@ -2810,29 +2810,5 @@
         "e08390e74c013d02015576042775941f461bf1ce"
       ]
     }
-  },
-  "WindowsResources": {
-    "repo": "bartekl1/WindowsResources",
-    "commit": "21970f48b8f66b4d44742cb30388c1454512d681",
-    "files": {
-      "Bliss": [
-        "Wallpapers/Windows XP/Desktop/Bliss.bmp",
-        "33cabc66c2fc948cb36bbb26e9df61ada36a2ae6"
-      ],
-      "Harmony": [
-        "Wallpapers/Windows 7/Desktop/Windows/img0.jpg",
-        "a418814680c8a126bec52459e0040702f6983cf9"
-      ]
-    }
-  },
-  "win7-start-orbs": {
-    "repo": "TheRealBYK/win7-start-orbs",
-    "commit": "df15b5112613c0034bcd069b58658e02215a617c",
-    "files": {
-      "orb": [
-        "images/Start_button.svg",
-        "a4aa377808264bc1bdbe355044fcf3415bdeab7c"
-      ]
-    }
   }
 }

@@ -31,10 +31,10 @@ The folder `icons/my-app/` contains `app.json`, `icon.png`, and optionally `vari
 ## Code
 
 - `Sources/` — Swift/AppKit shell, AppKit popups, Core Audio helper and usage sampler. The app deliberately leaves Apple's Dock installed.
-- `Resources/` — original shell artwork and wallpapers. `icons/` is separate data to avoid changing code identity for icon updates.
+- `Resources/` — fallback shell artwork and project logo. `icons/` is separate data to avoid changing code identity for icon updates.
 - `tools/` — standard-library Python installer and catalog, Swift icon workshop. No package resolution at setup.
 - `./glossfield build` — local, host-architecture bundle. `./glossfield install --dry-run` — read-only plan. Never install on a contributor's desktop for a build-only request.
-- `tools/test` — portable workflow tests, mocked installation/rollback, native icon validation and CPU/memory checks. `tools/test --gui` additionally opens a short-lived test fan with a synthetic file and simulates pressure. `tools/render` draws fixture desktops at 1440 and 840 pt under `.build/preview/`; inspect both for visual changes.
+- `tools/test` — portable workflow tests, mocked installation/rollback, native icon validation and CPU/memory checks. `tools/test --gui` additionally opens a short-lived test fan with a synthetic file and simulates pressure. `tools/render` downloads the separately licensed theme on first run (only if you are authorized to use it), then draws fixture desktops at 1440 and 840 pt under `.build/preview/`; inspect both for visual changes.
 - Format Swift with `xcrun swift-format format --in-place --recursive Sources tests` and Python with Ruff (`--target-version py39 --line-length 100`). Keep installation compatible with Apple's `/usr/bin/python3`.
 
 Don't commit build output, signing credentials, user defaults, icon service tokens, real app scans, downloaded themes, development logs or desktop screenshots. Keep tests offline, and report which OS, hardware and permissions you actually tested.

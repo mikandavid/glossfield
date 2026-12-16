@@ -12,7 +12,7 @@ from session import APP, LABEL
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / ".build"
 BUNDLE = BUILD / "Glossfield.app"
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 
 
 def run(*args, **kwargs):

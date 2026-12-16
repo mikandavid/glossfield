@@ -36,7 +36,7 @@ jobs:
             exit 0
           fi
           test ! -e "$HOME/Applications/Glossfield.app"
-          ./glossfield install --wallpaper keep
+          ./glossfield install --offline
           ./glossfield restart
           ./glossfield doctor
           ./glossfield uninstall

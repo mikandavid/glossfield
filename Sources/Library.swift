@@ -12,11 +12,15 @@ let agent = "io.github.glossfield.desktop"
 let pref = UserDefaults.standard
 let pack = base.appendingPathComponent("Classic")
 let hasClassic = fm.fileExists(atPath: pack.appendingPathComponent("catalog.json").path)
-let useClassic = hasClassic && pref.bool(forKey: "UseClassic")
+#if FIXTURES
+    let useClassic = hasClassic
+#else
+    let useClassic = hasClassic && (pref.object(forKey: "UseClassic") as? Bool ?? true)
+#endif
 let wallpapers: [URL] = {
     var result = [URL]()
     let extensions: Set<String> = ["jpeg", "jpg", "png", "heic", "bmp"]
-    for root in [assets, base, pack] {
+    for root in [pack, base, assets] {
         let folder = root.appendingPathComponent("Wallpapers")
         let items =
             (try? fm.contentsOfDirectory(

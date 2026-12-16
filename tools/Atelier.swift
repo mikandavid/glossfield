@@ -140,6 +140,20 @@ case "paint":
     let layers = try JSONDecoder().decode([Layer].self, from: Data(contentsOf: input))
     try render(output, 128, 128, 2) { for layer in layers { layer.draw() } }
 case "normalize":
+    guard let rep = NSBitmapImageRep(data: try Data(contentsOf: input)), rep.hasAlpha else {
+        die("Use a transparent PNG, not an opaque RGB canvas.")
+    }
+    var transparent = 0
+    for y in 0..<32 {
+        for x in 0..<32 {
+            if let c = rep.colorAt(x: x * rep.pixelsWide / 32, y: y * rep.pixelsHigh / 32),
+                c.alphaComponent < 0.08
+            {
+                transparent += 1
+            }
+        }
+    }
+    if transparent < 20 { die("PNG needs real transparent margins before normalization.") }
     let im = image(input.path)
     let scale = 248 / max(im.size.width, im.size.height)
     let w = im.size.width * scale

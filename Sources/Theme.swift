@@ -109,7 +109,7 @@ func icon(_ name: String) -> NSImage {
         }
     }
     let im = image ?? ws.icon(forFile: "/Applications")
-    let side = name == "orb" ? 144 : 100
+    let side = name.hasPrefix("orb") ? 112 : 100
     let tile = smallIcon(im, side: side)
     tileCache.setObject(tile, forKey: name as NSString, cost: side * side * 4)
     return tile
@@ -167,7 +167,9 @@ let computer = Item("Computer", "computer", "/")
 let documents = Item("My Documents", "documents", home.appendingPathComponent("Documents").path)
 let browser: Item = {
     if let url = ws.urlForApplication(toOpen: URL(string: "https://example.org")!) {
-        return Item(url, id: Bundle(url: url)?.bundleIdentifier ?? "")
+        let identifier = Bundle(url: url)?.bundleIdentifier ?? ""
+        if useClassic { return Item("Internet Explorer", "browser", url.path, identifier) }
+        return Item(url, id: identifier)
     }
     return Item(URL(fileURLWithPath: "/Applications/Safari.app"), id: "com.apple.Safari")
 }()

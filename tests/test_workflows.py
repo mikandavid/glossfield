@@ -42,6 +42,22 @@ class Workflows(unittest.TestCase):
             session.configure(restore=True)
             self.assertEqual(state, {"orientation": "left", "tilesize": 48, "other": True})
 
+    def test_subscription_routing(self):
+        with patch.object(icons.shutil, "which", return_value=None):
+            self.assertFalse(icons.codex_login())
+        with (
+            patch.object(icons.shutil, "which", return_value="codex"),
+            patch.object(icons.sp, "run") as probe,
+        ):
+            probe.return_value = sp.CompletedProcess([], 0, b"", b"Logged in using ChatGPT")
+            self.assertTrue(icons.codex_login())
+            probe.return_value = sp.CompletedProcess([], 0, b"Logged in using an API key", b"")
+            self.assertFalse(icons.codex_login())
+            probe.return_value = sp.CompletedProcess([], 1, b"Logged in using ChatGPT", b"")
+            self.assertFalse(icons.codex_login())
+            probe.side_effect = sp.TimeoutExpired("codex", 8)
+            self.assertFalse(icons.codex_login())
+
     def test_batch(self):
         self.assertEqual(len(icons.batch([str(i) for i in range(25)])), 25)
         for batch in [
@@ -99,7 +115,18 @@ class Workflows(unittest.TestCase):
         spec = ROOT / "themes/microsoft"
         data = json.loads((spec / "sources.json").read_text())
         keys = {k for repo in data.values() for k in repo["files"]}
+        keys.update(Path(n).stem for n in json.loads((spec / "artwork.json").read_text()))
+        keys.update(["Clippy", "Desk-Gears", "Desk-Booth", "Desk-Keys"])
+        keys.update("library:" + f.name for f in (ROOT / "icons").iterdir() if f.is_dir())
         mapping = json.loads((spec / "mapping.json").read_text())
+        for app, key in [
+            ("Dia", "W7-297"),
+            ("Warp", "XP-CommandPrompt"),
+            ("Microsoft Teams", "XP-UserAccounts"),
+            ("Slack", "library:slack"),
+            ("Preview", "W7-160"),
+        ]:
+            self.assertEqual(mapping["apps"][app]["icons"][0], key)
         self.assertTrue(set(mapping["shell"].values()).issubset(keys))
         for a in mapping["apps"].values():
             self.assertTrue(set(a["icons"]).issubset(keys))

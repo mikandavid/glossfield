@@ -5,12 +5,16 @@ out="$PWD/.build/preview"
 mkdir -p "$out"
 cp tests/Render.swift "$out/main.swift"
 PYTHONPATH=tools /usr/bin/python3 - "$out" <<'PY'
-import sys, json, icons
+import sys, json, icons, classic
 from pathlib import Path
 root=Path(sys.argv[1]);icons.sync(target=root/'Icons')
+if not (root/'Classic/version').exists() or (root/'Classic/version').read_text()!=classic.revision():
+    import tempfile
+    with tempfile.TemporaryDirectory() as work:
+        classic.prepare(root/'Classic',Path(work))
 (root/'weather.json').write_text(json.dumps(dict(name='Lisbon',latitude=38.7,longitude=-9.1)))
 (root/'forecast.json').write_text(json.dumps(dict(current=dict(temperature_2m=22,is_day=1,weather_code=1,time='12:30'),daily=dict(temperature_2m_max=[24],temperature_2m_min=[17]))))
 PY
 files=(); for file in Sources/*.swift; do [[ $file = Sources/main.swift ]] || files+=("$file"); done
 swiftc -swift-version 5 -D FIXTURES -whole-module-optimization "${files[@]}" "$out/main.swift" -o "$out/render"
-"$out/render" "$out"
+"$out/render" "$out" "${1:-Bliss}"

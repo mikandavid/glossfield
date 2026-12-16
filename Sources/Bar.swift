@@ -312,9 +312,11 @@ class Taskbar: Hover {
         if start.intersects(dirtyRect) {
             withPaint {
                 dropShade(4, -1, 0.6)
-                let diameter = orbOpen || pushed == orb ? s - 5 : hot == orb ? s : s - 2
+                let pressed = orbOpen || pushed == orb
+                let state = pressed ? "orb-pressed" : hot == orb ? "orb-hover" : "orb"
+                let diameter = useClassic ? s : (pressed ? s - 5 : hot == orb ? s : s - 2)
                 picture(
-                    "orb",
+                    useClassic ? state : "orb",
                     R(
                         x: floor(start.midX - diameter / 2), y: floor((h - diameter) / 2), width: diameter,
                         height: diameter))

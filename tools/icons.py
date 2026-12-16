@@ -118,7 +118,7 @@ def scan():
         sp.run(
             ["/usr/bin/defaults", "read", LABEL, "UseClassic"], check=False, capture_output=True
         ).stdout.strip()
-        == b"1"
+        != b"0"
     ):
         catalogs.append(DATA / "Classic/catalog.json")
     for local in [index(DRAFTS), *[json.loads(p.read_text()) for p in catalogs if p.exists()]]:
@@ -189,6 +189,9 @@ def draft(args):
             folder / "icon.png",
         )
         record(folder)
+        listing = Path(temp) / "validate.json"
+        listing.write_text(json.dumps([str(folder / "icon.png")]))
+        atelier("validate", listing, Path(temp) / "ok")
         shutil.copytree(folder, DRAFTS / args.slug, dirs_exist_ok=True)
     print(f"Private draft: .local/icons/{args.slug}")
 
@@ -277,9 +280,42 @@ def check_pr(base):
     )
 
 
+def codex_login():
+    """Detect the CLI auth method only. Do not expose or parse account credentials."""
+    exe = shutil.which("codex")
+    if not exe:
+        return False
+    try:
+        result = sp.run([exe, "login", "status"], capture_output=True, timeout=8, check=False)
+    except (OSError, sp.TimeoutExpired):
+        return False
+    status = result.stdout + b"\n" + result.stderr
+    return result.returncode == 0 and bool(
+        re.search(rb"logged in (?:using|with) chatgpt\b", status, re.IGNORECASE)
+    )
+
+
+def provider():
+    print(
+        "Codex CLI: ChatGPT login detected."
+        if codex_login()
+        else "Codex CLI: no confirmed ChatGPT login."
+    )
+    print(
+        "Prefer built-in image_gen in a signed-in Codex session if included usage is available and approved."
+    )
+    print(
+        "Login does not verify plan or quota. Otherwise use the local painter. No API billing fallback."
+    )
+    print("Instructions: .agents/skills/glossfield-icons/SKILL.md")
+
+
 def cli(argv):
     parser = argparse.ArgumentParser(prog="./glossfield icons")
     sub = parser.add_subparsers(dest="command", required=True)
+    sub.add_parser(
+        "provider", help="Check for Codex ChatGPT login without starting image generation"
+    )
     pick = sub.add_parser("choose", help="Use a bundled variant locally, or select primary")
     pick.add_argument("slug")
     pick.add_argument("variant")
@@ -306,6 +342,8 @@ def cli(argv):
         "--base"
     )
     args = parser.parse_args(argv)
+    if args.command == "provider":
+        provider()
     if args.command == "choose":
         batch([args.slug])
         batch([args.variant])
